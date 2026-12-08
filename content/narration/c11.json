@@ -1,0 +1,155 @@
+{
+  "chapter": "c11",
+  "title": "Thế giới hiện đại",
+  "era": "120 năm trước",
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "-8%",
+  "scenes": [
+    {
+      "id": "c11s01",
+      "title": "Máy bay",
+      "era": "Năm 1903, khoảng 120 năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Hàng nghìn năm, con người ngước nhìn chim bay và mơ được bay như chúng. Khoảng 500 năm trước, Leonardo da Vinci vẽ những cỗ máy có cánh vỗ, nhưng chúng chưa bay được. Năm 1783, một quả khinh khí cầu bay lên, chở một con cừu, một con vịt và một con gà trống. Cả ba đều trở lại mặt đất!",
+          "say": "Hàng nghìn năm, con người ngước nhìn chim bay và mơ được bay như chúng. Khoảng năm trăm năm trước, Lê-ô-na-đô đa Vin-xi vẽ những cỗ máy có cánh vỗ, nhưng chúng chưa bay được. Năm một nghìn bảy trăm tám mươi ba, một quả khinh khí cầu bay lên, chở một con cừu, một con vịt và một con gà trống. Cả ba đều trở lại mặt đất!"
+        },
+        {
+          "id": "b2",
+          "text": "Hai anh em nhà Wright làm và sửa xe đạp. Họ ngắm chim bay, rồi thử một chiếc diều lượn trên đồi cát. Họ tự làm một hầm gió bằng hộp gỗ để thử hàng trăm hình cánh. Rồi họ tự lắp một động cơ nhỏ, nhẹ. Anh tên là Wilbur, em tên là Orville.",
+          "say": "Hai anh em nhà Rai-tơ làm và sửa xe đạp. Họ ngắm chim bay, rồi thử một chiếc diều lượn trên đồi cát. Họ tự làm một hầm gió bằng hộp gỗ để thử hàng trăm hình cánh. Rồi họ tự lắp một động cơ nhỏ, nhẹ. Anh tên là Uyn-bơ, em tên là O-vin."
+        },
+        {
+          "id": "b3",
+          "text": "Ngày 17 tháng 12 năm 1903, trên bãi biển Kitty Hawk lạnh và nhiều gió, chiếc Flyer chạy trên đường ray gỗ. Cánh quạt quay, và máy bay rời mặt đất! Ông Orville lái, bay được 12 giây. Đó là chiếc máy bay có động cơ đầu tiên mà người ta điều khiển được. Cuối ngày, ông Wilbur bay gần một phút.",
+          "say": "Ngày mười bảy tháng mười hai năm một nghìn chín trăm linh ba, trên bãi biển Ki-ti Hóc lạnh và nhiều gió, chiếc Phờ-lai-ơ chạy trên đường ray gỗ. Cánh quạt quay, và máy bay rời mặt đất! Ông O-vin lái, bay được mười hai giây. Đó là chiếc máy bay có động cơ đầu tiên mà người ta điều khiển được. Cuối ngày, ông Uyn-bơ bay gần một phút."
+        },
+        {
+          "id": "b4",
+          "text": "Chuyến bay đầu tiên ấy dài khoảng 37 mét. Nhìn này, một chiếc máy bay chở khách lớn dang cánh ra khoảng 60 mét, vượt cả hai đầu vạch! Em có biết không? Chuyến bay đầu tiên còn ngắn hơn cả sải cánh của một chiếc máy bay chở khách lớn ngày nay!",
+          "say": "Chuyến bay đầu tiên ấy dài khoảng ba mươi bảy mét. Nhìn này, một chiếc máy bay chở khách lớn dang cánh ra khoảng sáu mươi mét, vượt cả hai đầu vạch! Em có biết không? Chuyến bay đầu tiên còn ngắn hơn cả sải cánh của một chiếc máy bay chở khách lớn ngày nay!"
+        },
+        {
+          "id": "b5",
+          "text": "Hơn mười năm sau, máy bay đã bay không nghỉ qua Đại Tây Dương, vào năm 1919. Ngày nay, từ Hà Nội vào Thành phố Hồ Chí Minh bay khoảng 2 giờ, còn đi bộ thì hơn một tháng!",
+          "say": "Hơn mười năm sau, máy bay đã bay không nghỉ qua Đại Tây Dương, vào năm một nghìn chín trăm mười chín. Ngày nay, từ Hà Nội vào Thành phố Hồ Chí Minh bay khoảng hai giờ, còn đi bộ thì hơn một tháng!"
+        },
+        {
+          "id": "b6",
+          "text": "Hai anh em nhà Wright ngắm chim bay, rồi tự làm cánh và động cơ. Năm 1903, chiếc Flyer rời mặt đất. Hơn mười năm sau, máy bay đã vượt Đại Tây Dương. Vậy là giấc mơ bay đã thành sự thật. Nhưng các nước đâu phải lúc nào cũng hiểu nhau. Chuyện gì đã xảy ra nhỉ?",
+          "say": "Hai anh em nhà Rai-tơ ngắm chim bay, rồi tự làm cánh và động cơ. Năm một nghìn chín trăm linh ba, chiếc Phờ-lai-ơ rời mặt đất. Hơn mười năm sau, máy bay đã vượt Đại Tây Dương. Vậy là giấc mơ bay đã thành sự thật. Nhưng các nước đâu phải lúc nào cũng hiểu nhau. Chuyện gì đã xảy ra nhỉ?"
+        }
+      ]
+    },
+    {
+      "id": "c11s02",
+      "title": "Hai cuộc thế chiến",
+      "era": "Năm 1914 đến 1945",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Câu chuyện này hơi buồn, nên ta sẽ kể thật nhẹ nhàng. Hơn 100 năm trước, nhiều nước không đồng ý với nhau và chưa ngồi lại nói chuyện. Họ chia thành hai phe. Có nhiều nước tham gia đến mức người ta gọi đó là chiến tranh thế giới. Đó là Thế chiến thứ nhất, từ năm 1914 đến năm 1918.",
+          "say": "Câu chuyện này hơi buồn, nên ta sẽ kể thật nhẹ nhàng. Hơn một trăm năm trước, nhiều nước không đồng ý với nhau và chưa ngồi lại nói chuyện. Họ chia thành hai phe. Có nhiều nước tham gia đến mức người ta gọi đó là chiến tranh thế giới. Đó là Thế chiến thứ nhất, từ năm một nghìn chín trăm mười bốn đến năm một nghìn chín trăm mười tám."
+        },
+        {
+          "id": "b2",
+          "text": "Nhiều bố và anh trai phải đi rất xa khỏi nhà. Ở nhà, mẹ và các em ngồi chờ, viết thư và đọc thư dưới ánh đèn. Em có biết không? Đêm Giáng sinh năm 1914, ở nhiều nơi, lính hai bên đã tạm dừng lại. Họ cùng hát và tặng quà cho nhau.",
+          "say": "Nhiều bố và anh trai phải đi rất xa khỏi nhà. Ở nhà, mẹ và các em ngồi chờ, viết thư và đọc thư dưới ánh đèn. Em có biết không? Đêm Giáng sinh năm một nghìn chín trăm mười bốn, ở nhiều nơi, lính hai bên đã tạm dừng lại. Họ cùng hát và tặng quà cho nhau."
+        },
+        {
+          "id": "b3",
+          "text": "Năm 1918, chuông reo vang, mọi người ôm nhau vì chiến tranh đã kết thúc. Nhưng khoảng 20 năm sau, một cuộc chiến lớn hơn bắt đầu. Đó là Thế chiến thứ hai, từ năm 1939 đến năm 1945. Rất, rất nhiều người đã mất và nhiều gia đình phải xa nhau. Đêm đến, thành phố tối, chỉ còn một ngọn nến.",
+          "say": "Năm một nghìn chín trăm mười tám, chuông reo vang, mọi người ôm nhau vì chiến tranh đã kết thúc. Nhưng khoảng hai mươi năm sau, một cuộc chiến lớn hơn bắt đầu. Đó là Thế chiến thứ hai, từ năm một nghìn chín trăm ba mươi chín đến năm một nghìn chín trăm bốn mươi lăm. Rất, rất nhiều người đã mất và nhiều gia đình phải xa nhau. Đêm đến, thành phố tối, chỉ còn một ngọn nến."
+        },
+        {
+          "id": "b4",
+          "text": "Năm 1945, chiến tranh kết thúc. Chuông ngân vang khắp nơi. Những người đi xa trở về, ôm chặt gia đình, và có em bé được bế lên vai. Người ta vừa khóc vừa cười, nhảy múa trên đường phố. Một chú chim bồ câu trắng bay lên bầu trời cao.",
+          "say": "Năm một nghìn chín trăm bốn mươi lăm, chiến tranh kết thúc. Chuông ngân vang khắp nơi. Những người đi xa trở về, ôm chặt gia đình, và có em bé được bế lên vai. Người ta vừa khóc vừa cười, nhảy múa trên đường phố. Một chú chim bồ câu trắng bay lên bầu trời cao."
+        },
+        {
+          "id": "b5",
+          "text": "Để chuyện ấy không lặp lại, các nước lập ra Liên Hợp Quốc năm 1945, nơi nói chuyện thay vì đánh nhau. Nay có 193 nước cùng bàn bạc. Ta nhớ chuyện cũ để giữ hòa bình. Như em và bạn bè: khi không đồng ý, ta nói chuyện.",
+          "say": "Để chuyện ấy không lặp lại, các nước lập ra Liên Hợp Quốc năm một nghìn chín trăm bốn mươi lăm, nơi nói chuyện thay vì đánh nhau. Nay có một trăm chín mươi ba nước cùng bàn bạc. Ta nhớ chuyện cũ để giữ hòa bình. Như em và bạn bè: khi không đồng ý, ta nói chuyện."
+        },
+        {
+          "id": "b6",
+          "text": "Có hai cuộc thế chiến, khi các nước chưa ngồi lại nói chuyện. Nhiều gia đình phải xa nhau, rồi chuông reo khi chiến tranh kết thúc. Các nước lập ra Liên Hợp Quốc để bàn bạc. Điều quan trọng là khi không đồng ý, ta nói chuyện. Rồi người ta ngước nhìn Mặt Trăng. Ai sẽ đến được đó?"
+        }
+      ]
+    },
+    {
+      "id": "c11s03",
+      "title": "Lên Mặt Trăng",
+      "era": "Năm 1957 đến 1969",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Năm 1957, một quả cầu bạc nhỏ cỡ quả bóng bãi biển bay vòng quanh Trái Đất. Nó tên là Sputnik, vệ tinh nhân tạo đầu tiên. Cứ 96 phút nó bay hết một vòng và kêu bíp bíp từ vũ trụ. Năm 1961, ông Yuri Gagarin trở thành người đầu tiên bay vào vũ trụ.",
+          "say": "Năm một nghìn chín trăm năm mươi bảy, một quả cầu bạc nhỏ cỡ quả bóng bãi biển bay vòng quanh Trái Đất. Nó tên là Xpút-ních, vệ tinh nhân tạo đầu tiên. Cứ chín mươi sáu phút nó bay hết một vòng và kêu bíp bíp từ vũ trụ. Năm một nghìn chín trăm sáu mươi mốt, ông Du-ri Ga-ga-rin trở thành người đầu tiên bay vào vũ trụ."
+        },
+        {
+          "id": "b2",
+          "text": "Ngày 16 tháng 7 năm 1969, tên lửa Saturn V khổng lồ đứng trên bệ phóng. Nó cao khoảng 110 mét, bằng một tòa nhà 30 tầng! Ba, hai, một! Lửa phụt ra, khói cuồn cuộn, và tên lửa từ từ bay lên. Trên đó có ba phi hành gia: Neil Armstrong, Buzz Aldrin và Michael Collins.",
+          "say": "Ngày mười sáu tháng bảy năm một nghìn chín trăm sáu mươi chín, tên lửa Xa-tơn Năm khổng lồ đứng trên bệ phóng. Nó cao khoảng một trăm mười mét, bằng một tòa nhà ba mươi tầng! Ba, hai, một! Lửa phụt ra, khói cuồn cuộn, và tên lửa từ từ bay lên. Trên đó có ba phi hành gia: Niu Am-xtơ-rông, Bơ-dơ An-đrin và Mai-cơn Cô-lin."
+        },
+        {
+          "id": "b3",
+          "text": "Ngày 20 tháng 7 năm 1969, tàu đổ bộ Đại Bàng đáp xuống Mặt Trăng, bụi bay mờ mịt. Ông Armstrong bước ra trước và nói: một bước nhỏ của một người, một bước nhảy vọt của nhân loại. Ông Aldrin bước theo. Còn ông Collins ở lại trên quỹ đạo, chờ đón họ về nhà.",
+          "say": "Ngày hai mươi tháng bảy năm một nghìn chín trăm sáu mươi chín, tàu đổ bộ Đại Bàng đáp xuống Mặt Trăng, bụi bay mờ mịt. Ông Am-xtơ-rông bước ra trước và nói: một bước nhỏ của một người, một bước nhảy vọt của nhân loại. Ông An-đrin bước theo. Còn ông Cô-lin ở lại trên quỹ đạo, chờ đón họ về nhà."
+        },
+        {
+          "id": "b4",
+          "text": "Dấu chân trên cát ở Trái Đất bị gió mưa xóa sạch. Em có biết không? Dấu chân các nhà du hành vẫn còn trên Mặt Trăng đến hôm nay. Ở đó không có gió, cũng không có mưa! Họ còn để lại một chiếc gương, để các nhà khoa học chiếu tia laser đo Mặt Trăng lùi xa."
+        },
+        {
+          "id": "b5",
+          "text": "Từ Mặt Trăng, Trái Đất trông như một viên bi xanh nhỏ xíu, thật quý giá. Bức ảnh Trái Đất mọc này chụp năm 1968, trên tàu Apollo 8. Có 12 người đã đi bộ trên Mặt Trăng. Máy tính dẫn đường cho họ còn yếu hơn điện thoại ngày nay! Năm 1980, chú Phạm Tuân bay vào vũ trụ trên tàu Soyuz 37. Chú là người Việt Nam và người châu Á đầu tiên bay vào vũ trụ.",
+          "say": "Từ Mặt Trăng, Trái Đất trông như một viên bi xanh nhỏ xíu, thật quý giá. Bức ảnh Trái Đất mọc này chụp năm một nghìn chín trăm sáu mươi tám, trên tàu A-pô-lô tám. Có mười hai người đã đi bộ trên Mặt Trăng. Máy tính dẫn đường cho họ còn yếu hơn điện thoại ngày nay! Năm một nghìn chín trăm tám mươi, chú Phạm Tuân bay vào vũ trụ trên tàu Xô-yút ba mươi bảy. Chú là người Việt Nam và người châu Á đầu tiên bay vào vũ trụ."
+        },
+        {
+          "id": "b6",
+          "text": "Chỉ hơn mười năm sau vệ tinh đầu tiên, con người đã lên Mặt Trăng. Họ để lại dấu chân và một chiếc gương. Năm 1980, chú Phạm Tuân trở thành người Việt Nam đầu tiên bay vào vũ trụ. Điều tuyệt vời là con người cùng nhau đi thật xa. Máy tính đã nhỏ lại và mạnh lên thế nào nhỉ?",
+          "say": "Chỉ hơn mười năm sau vệ tinh đầu tiên, con người đã lên Mặt Trăng. Họ để lại dấu chân và một chiếc gương. Năm một nghìn chín trăm tám mươi, chú Phạm Tuân trở thành người Việt Nam đầu tiên bay vào vũ trụ. Điều tuyệt vời là con người cùng nhau đi thật xa. Máy tính đã nhỏ lại và mạnh lên thế nào nhỉ?"
+        }
+      ]
+    },
+    {
+      "id": "c11s04",
+      "title": "Máy tính & Internet",
+      "era": "Từ năm 1946 đến hôm nay",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Khoảng 80 năm trước có cỗ máy ENIAC, một trong những máy tính điện tử đầu tiên. Nó to bằng cả một căn phòng, nặng khoảng 27 tấn, cỡ 5 con voi! Bên trong là hàng nghìn bóng đèn điện tử nhấp nháy. Sáu người phụ nữ là lập trình viên đầu tiên của nó, họ cắm dây để ra lệnh.",
+          "say": "Khoảng tám mươi năm trước có cỗ máy Ê-ni-ác, một trong những máy tính điện tử đầu tiên. Nó to bằng cả một căn phòng, nặng khoảng hai mươi bảy tấn, cỡ năm con voi! Bên trong là hàng nghìn bóng đèn điện tử nhấp nháy. Sáu người phụ nữ là lập trình viên đầu tiên của nó, họ cắm dây để ra lệnh."
+        },
+        {
+          "id": "b2",
+          "text": "Rồi các nhà phát minh làm các bộ phận nhỏ dần. Bóng đèn điện tử nhường chỗ cho bóng bán dẫn năm 1947. Rồi đến con chip bé xíu chứa cả thành phố mạch điện. Máy tính từ căn phòng lớn lên bàn học, vào cặp sách, rồi vào túi quần. Giờ nó là điện thoại và máy tính bảng.",
+          "say": "Rồi các nhà phát minh làm các bộ phận nhỏ dần. Bóng đèn điện tử nhường chỗ cho bóng bán dẫn năm một nghìn chín trăm bốn mươi bảy. Rồi đến con chip bé xíu chứa cả thành phố mạch điện. Máy tính từ căn phòng lớn lên bàn học, vào cặp sách, rồi vào túi quần. Giờ nó là điện thoại và máy tính bảng."
+        },
+        {
+          "id": "b3",
+          "text": "Rồi máy tính bắt đầu nói chuyện với nhau qua dây, và đó là Internet. Hầu hết tin nhắn giữa các châu chạy qua những sợi cáp nằm dưới đáy biển! Năm 1989, ông Tim Berners-Lee nghĩ ra trang web, và cho cả thế giới dùng miễn phí. Nhờ vậy, các trang web nối nhau như những sợi chỉ.",
+          "say": "Rồi máy tính bắt đầu nói chuyện với nhau qua dây, và đó là In-tơ-nét. Hầu hết tin nhắn giữa các châu chạy qua những sợi cáp nằm dưới đáy biển! Năm một nghìn chín trăm tám mươi chín, ông Tim Bơ-nơ-Li nghĩ ra trang oép, và cho cả thế giới dùng miễn phí. Nhờ vậy, các trang oép nối nhau như những sợi chỉ."
+        },
+        {
+          "id": "b4",
+          "text": "Nhìn kìa, màn hình sáng đang chiếu chính câu chuyện em đang xem! Em có biết không? Chiếc máy tính bảng em đang cầm mạnh hơn cỗ máy ENIAC to bằng căn phòng ấy hàng triệu lần! Khi lên mạng, em nhớ đi cùng bố mẹ nhé.",
+          "say": "Nhìn kìa, màn hình sáng đang chiếu chính câu chuyện em đang xem! Em có biết không? Chiếc máy tính bảng em đang cầm mạnh hơn cỗ máy Ê-ni-ác to bằng căn phòng ấy hàng triệu lần! Khi lên mạng, em nhớ đi cùng bố mẹ nhé."
+        },
+        {
+          "id": "b5",
+          "text": "Mọi thứ bắt đầu cách đây 13,8 tỷ năm, với Vụ Nổ Lớn. Không gian giãn ra từ một chấm sáng bé xíu. Rồi có ngôi sao, Trái Đất, sự sống, khủng long, voi ma mút, loài người, và cả em! Lịch sử vẫn được viết tiếp mỗi ngày.",
+          "say": "Mọi thứ bắt đầu cách đây mười ba phẩy tám tỷ năm, với Vụ Nổ Lớn. Không gian giãn ra từ một chấm sáng bé xíu. Rồi có ngôi sao, Trái Đất, sự sống, khủng long, voi ma mút, loài người, và cả em! Lịch sử vẫn được viết tiếp mỗi ngày."
+        },
+        {
+          "id": "b6",
+          "text": "Máy tính từng to bằng căn phòng, rồi nhỏ thành con chip bé xíu. Máy tính nối nhau thành Internet, và trang web đưa thế giới đến gần em. Điều tuyệt vời là mỗi phát minh đứng trên vai những phát minh trước. Cảm ơn em đã đi cùng ta. Chương tiếp theo là của em!",
+          "say": "Máy tính từng to bằng căn phòng, rồi nhỏ thành con chip bé xíu. Máy tính nối nhau thành In-tơ-nét, và trang oép đưa thế giới đến gần em. Điều tuyệt vời là mỗi phát minh đứng trên vai những phát minh trước. Cảm ơn em đã đi cùng ta. Chương tiếp theo là của em!"
+        }
+      ]
+    }
+  ]
+}

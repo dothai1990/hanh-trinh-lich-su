@@ -1,0 +1,110 @@
+<!doctype html>
+<!--
+  scenes/_demo/selftest.html — player state-machine self-test (engine, T1).
+  Role:    loads the real app (index.html#/s/_demo) in a same-origin iframe, drives it with
+           keyboard events / button clicks and asserts the spec §4 behaviour:
+           intro hint visible -> Space starts beat 1 (hint hidden, dots) -> click while
+           playing is ignored -> beat done shows the next hint (narration falls back to
+           speech/timer: there is no mp3 for _demo) -> "Tiếp ▶" skips -> ◀ goes back ->
+           end card after the last beat -> progress saved under htls.progress.v1 ->
+           M toggles mute -> Esc leaves the scene.
+           Iteration 3 (cards fixture via ?cardsfix=1): finishing beat 1 collects 'test_star'
+           (toast + htls.cards.test); #/s/_demo?at=2 holds beat 2 with explore targets; a tap
+           inside a target opens _demox1 (return point in sessionStorage); its b1 shows the
+           reveal cover, rubbing it with pointer events clears it and the beat plays (once per mount); Esc returns to _demo held
+           at beat 2.
+  Output:  <pre id="check-result"> JSON {ok, steps:[{name, ok, info}]} and
+           document.title 'SELFTEST PASS' / 'SELFTEST FAIL'.
+  Run:     headless Edge --dump-dom --virtual-time-budget=120000 on
+           http://127.0.0.1:<port>/scenes/_demo/selftest.html
+  Failure: any exception -> SELFTEST FAIL with the message.
+-->
+<html lang="vi"><head><meta charset="utf-8"><title>selftest</title>
+<style>body{background:#111;color:#cfe;font:13px Consolas,monospace}iframe{width:960px;height:600px;border:0}</style></head>
+<body>
+<iframe id="f" src="../../index.html?cardsfix=1#/s/_demo"></iframe>
+<pre id="check-result">running…</pre>
+<script type="module">
+const steps = [];
+const f = document.getElementById('f');
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const W = () => f.contentWindow, D = () => f.contentDocument;
+const q = (s) => D().querySelector(s);
+const vis = (s) => { const e = q(s); return !!e && !e.classList.contains('hidden'); };
+const key = (k) => W().dispatchEvent(new (W().KeyboardEvent)('keydown', { key: k, bubbles: true }));
+async function until(pred, ms = 30000, step = 100) {
+  for (let t = 0; t < ms; t += step) { try { if (pred()) return true; } catch (_) { /* */ } await sleep(step); }
+  return false;
+}
+const ok = (name, cond, info = '') => { steps.push({ name, ok: !!cond, info }); };
+const phase = () => q('.scene-screen')?.dataset.phase;
+const dots = () => [...D().querySelectorAll('.beat-dots i')].map((i) => i.className || '-').join(',');
+
+try {
+  await new Promise((r) => f.addEventListener('load', r, { once: true }));
+  try { W().localStorage.removeItem('htls.progress.v1'); W().localStorage.removeItem('htls.cards.test'); } catch (_) { /* */ }
+  ok('scene mounted', await until(() => phase() === 'intro'), phase());
+  ok('intro hint visible', vis('.hotspot') && q('.hotspot .hint').textContent.length > 0, q('.hotspot .hint')?.textContent);
+  key(' ');
+  ok('space starts beat 1', await until(() => phase() === 'playing'), dots());
+  ok('hint hidden while playing', !vis('.hotspot'));
+  ok('subtitle shown', await until(() => vis('.subs') && q('.subs span').textContent.length > 0, 3000), q('.subs span')?.textContent);
+  q('.stage-box').dispatchEvent(new (W().MouseEvent)('click', { bubbles: true, clientX: 100, clientY: 100 }));
+  ok('click while playing ignored', phase() === 'playing' && dots().startsWith('now'), dots());
+  ok('beat 1 done -> hint for beat 2', await until(() => phase() === 'done' && vis('.hotspot'), 40000), q('.hotspot .hint')?.textContent);
+  ok('card toast after beat 1', await until(() => (q('.toast')?.textContent || '').includes('Sao kiểm tra'), 3000), q('.toast')?.textContent);
+  let cards = null; try { cards = JSON.parse(W().localStorage.getItem('htls.cards.test')); } catch (_) { /* */ }
+  ok('card saved', cards && cards.test_star && cards.test_star.at === '_demo', JSON.stringify(cards));
+  q('.c-next').click();
+  ok('Tiếp starts beat 2', await until(() => phase() === 'playing' && dots().startsWith('done,now'), 2000), dots());
+  q('.c-next').click();
+  ok('Tiếp skips while playing', await until(() => dots().startsWith('done,done,now'), 2000), dots());
+  key('ArrowLeft');
+  ok('← goes to previous beat', await until(() => dots().startsWith('done,now'), 2000), dots());
+  q('.c-next').click(); q('.c-next').click(); q('.c-next').click();
+  ok('end card after last beat', await until(() => vis('.endcard'), 30000), q('.endcard h2')?.textContent);
+  let prog = null; try { prog = JSON.parse(W().localStorage.getItem('htls.progress.v1')); } catch (_) { /* */ }
+  ok('progress saved', prog && prog._demo && prog._demo.done === true, JSON.stringify(prog));
+  const m0 = q('.c-mute').textContent; key('m');
+  ok('M toggles mute', q('.c-mute').textContent !== m0, m0 + ' -> ' + q('.c-mute').textContent);
+  key('m');
+  ok('end card lists explores', D().querySelectorAll('.endcard .xp-card').length === 2, D().querySelectorAll('.endcard .xp-card').length);
+  [...D().querySelectorAll('.endcard .end-actions button')][0].click();
+  ok('Xem lại restarts at beat 1', await until(() => phase() === 'playing' && dots().startsWith('now'), 2000) && !vis('.endcard'), dots());
+  key('Escape');
+  ok('Esc leaves the scene', await until(() => W().location.hash === '#/' && D().querySelector('.home-screen'), 5000), W().location.hash);
+
+  // ---- iteration 3: held start, explore target, reveal, return path ----
+  W().location.hash = '#/s/_demo?at=2';
+  ok('?at=2 holds beat 3 end', await until(() => phase() === 'done' && dots().startsWith('done,done,done'), 8000), dots());
+  const cv = q('.stage-canvas').getBoundingClientRect();
+  q('.stage-box').dispatchEvent(new (W().MouseEvent)('click', { bubbles: true,
+    clientX: cv.left + (1540 / 1920) * cv.width, clientY: cv.top + (700 / 1080) * cv.height }));
+  ok('tap in target opens explore', await until(() => W().location.hash === '#/s/_demox1' && phase() === 'intro', 8000), W().location.hash);
+  let ret = null; try { ret = JSON.parse(W().sessionStorage.getItem('htls.return.v1')); } catch (_) { /* */ }
+  ok('return point saved', ret && ret.parent === '_demo' && ret.beat === 2 && ret.from === 'scene', JSON.stringify(ret));
+  ok('breadcrumb shows parent', (q('.crumb-parent')?.textContent || '') === 'Kiểm tra engine', q('.crumb-parent')?.textContent);
+  key(' ');
+  ok('reveal cover on b1', await until(() => phase() === 'reveal' && !!q('.reveal'), 3000), phase());
+  // rub the cover with a pointer (horizontal sweeps), coverage must reach `need` (0.55)
+  const rc = q('.reveal-cover'), rr = rc.getBoundingClientRect();
+  const pe = (type, x, y) => rc.dispatchEvent(new (W().PointerEvent)(type, { bubbles: true, pointerId: 7, pointerType: 'touch', clientX: x, clientY: y }));
+  for (let row = 0; row < 9; row++) {
+    const y = rr.top + rr.height * (0.06 + row * 0.11);
+    pe('pointerdown', rr.left + 2, y);
+    for (let k = 0; k <= 24; k++) pe('pointermove', rr.left + (rr.width * k) / 24, y);
+    pe('pointerup', rr.right - 2, y);
+  }
+  ok('scratching clears the cover, beat plays', await until(() => phase() === 'playing' && !q('.reveal'), 4000), phase());
+  key('ArrowLeft'); key(' ');
+  ok('a revealed beat is not covered again', await until(() => phase() === 'playing' && !q('.reveal'), 2000), phase());
+  key('Escape');
+  ok('Esc returns to parent held at beat 3', await until(() => W().location.hash === '#/s/_demo?at=2' && phase() === 'done', 8000), W().location.hash + ' ' + phase());
+} catch (e) {
+  ok('exception', false, String(e && e.stack || e));
+}
+const all = steps.every((s) => s.ok);
+document.getElementById('check-result').textContent = JSON.stringify({ ok: all, steps }, null, 2);
+document.title = all ? 'SELFTEST PASS' : 'SELFTEST FAIL';
+</script>
+</body></html>

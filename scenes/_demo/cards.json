@@ -1,0 +1,30 @@
+{
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "-8%",
+  "_note": "Engine test fixture (iteration 3), loaded only with ?cardsfix=1. Not real content.",
+  "cards": [
+    {
+      "id": "test_star", "chapter": "_demo", "name": "Ngôi sao thử nghiệm", "nick": "Sao kiểm tra", "kind": "concept",
+      "visual": { "type": "scene", "scene": "_demo", "beat": "b1", "t": 3 },
+      "era": "Hôm nay", "where": "Trong máy tính",
+      "facts": ["Đây là thẻ kiểm tra.", "Hình được vẽ từ một cảnh.", "Không có ở chương thật."],
+      "unlock": { "scene": "_demo", "beat": "b1" }
+    },
+    {
+      "id": "test_dino", "chapter": "_demo", "name": "Khủng long thử nghiệm", "nick": "Dino kiểm tra", "kind": "dinosaur",
+      "visual": { "type": "image", "asset": "_test/dino" },
+      "era": "Hôm nay", "where": "Trong máy tính", "diet": "Ăn điểm ảnh",
+      "size": { "lengthM": 8, "heightM": 3, "massKg": 4200 },
+      "facts": ["Dài 8 m, hơn nửa chiếc xe buýt.", "Được vẽ bằng Pillow.", "Đuôi cong nhờ cắt ảnh thành dải."],
+      "unlock": { "scene": "_demox1", "beat": "b2" }
+    },
+    {
+      "id": "test_flyer", "chapter": "_demo", "name": "Bò sát bay thử nghiệm", "nick": "Cánh kiểm tra", "kind": "pterosaur",
+      "visual": { "type": "image", "asset": "_test/dino" },
+      "era": "Hôm nay", "where": "Trên trời", "diet": "Ăn cá",
+      "size": { "wingspanM": 6 },
+      "facts": ["Thẻ để thử thanh sải cánh.", "Sải cánh 6 m.", "Không phải khủng long."],
+      "unlock": { "scene": "_demox2", "beat": "b1" }
+    }
+  ]
+}

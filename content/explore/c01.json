@@ -1,0 +1,397 @@
+{
+  "chapter": "c01",
+  "title": "Vũ trụ ra đời",
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "-8%",
+  "scenes": [
+    {
+      "id": "c01s01x1",
+      "parent": "c01s01",
+      "title": "Vũ trụ nở như ổ bánh nho",
+      "icon": "🍞",
+      "target": "space_stretch",
+      "cards": [
+        "big_bang"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Em hãy tưởng tượng một ổ bánh mì nho đang nở trong lò. Mỗi quả nho là một thiên hà, còn bột bánh là không gian. Bột nở ra, mọi quả nho đều xa nhau dần. Quả ở gần chỉ xa thêm 1 cm, còn quả ở xa thì xa thêm tới 3 cm!",
+          "say": "Em hãy tưởng tượng một ổ bánh mì nho đang nở trong lò. Mỗi quả nho là một thiên hà, còn bột bánh là không gian. Bột nở ra, mọi quả nho đều xa nhau dần. Quả ở gần chỉ xa thêm một xăng-ti-mét, còn quả ở xa thì xa thêm tới ba xăng-ti-mét!"
+        },
+        {
+          "id": "b2",
+          "text": "Năm 1929, nhà thiên văn Edwin Hubble nhìn qua kính viễn vọng và thấy điều lạ. Gần như thiên hà nào cũng lùi xa ta, càng xa thì lùi càng nhanh. Ánh sáng của chúng bị kéo dãn nên đỏ hơn, như chiếc lò xo bị kéo giãn. Trước đó, ông Georges Lemaître đã đoán ra điều này.",
+          "say": "Năm một nghìn chín trăm hai mươi chín, nhà thiên văn Ét-uyn Háp-bồ nhìn qua kính viễn vọng và thấy điều lạ. Gần như thiên hà nào cũng lùi xa ta, càng xa thì lùi càng nhanh. Ánh sáng của chúng bị kéo dãn nên đỏ hơn, như chiếc lò xo bị kéo giãn. Trước đó, ông Gioóc Lơ-me-trơ đã đoán ra điều này."
+        },
+        {
+          "id": "b3",
+          "text": "Giờ em hãy thổi một quả bóng bay có vẽ nhiều chấm. Bóng phồng lên, các chấm xa nhau dần. Em có biết không? Đứng ở chấm nào, em cũng thấy các chấm khác chạy ra xa mình! Vậy nên vũ trụ không có tâm. Vụ Nổ Lớn xảy ra ở khắp mọi nơi cùng một lúc."
+        }
+      ]
+    },
+    {
+      "id": "c01s01x2",
+      "parent": "c01s01",
+      "title": "Nóng ơi là nóng!",
+      "icon": "🌡️",
+      "target": "heat_card",
+      "cards": [
+        "big_bang"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Cùng leo lên chiếc nhiệt kế khổng lồ này nhé! Nồi nước sôi nóng khoảng 100 độ C. Lò nướng bánh nóng khoảng 250 độ C. Dung nham núi lửa nóng khoảng 1.100 độ C. Còn bề mặt Mặt Trời nóng khoảng 5.500 độ C. Cột đỏ cứ leo lên mãi!",
+          "say": "Cùng leo lên chiếc nhiệt kế khổng lồ này nhé! Nồi nước sôi nóng khoảng một trăm độ xê. Lò nướng bánh nóng khoảng hai trăm năm mươi độ xê. Dung nham núi lửa nóng khoảng một nghìn một trăm độ xê. Còn bề mặt Mặt Trời nóng khoảng năm nghìn năm trăm độ xê. Cột đỏ cứ leo lên mãi!"
+        },
+        {
+          "id": "b2",
+          "text": "Tâm Mặt Trời còn nóng hơn nhiều: khoảng 15 triệu độ C! Em có biết không? Khi vũ trụ mới 1 giây tuổi, nó nóng khoảng 10 tỷ độ C. Nóng đến mức nếu có nguyên tử ở đó, nó cũng vỡ thành những hạt rời, bay loạn xạ.",
+          "say": "Tâm Mặt Trời còn nóng hơn nhiều: khoảng mười lăm triệu độ xê! Em có biết không? Khi vũ trụ mới một giây tuổi, nó nóng khoảng mười tỷ độ xê. Nóng đến mức nếu có nguyên tử ở đó, nó cũng vỡ thành những hạt rời, bay loạn xạ."
+        },
+        {
+          "id": "b3",
+          "text": "Rồi vũ trụ lớn dần và nguội đi. Sau 380.000 năm, nó chỉ còn khoảng 3.000 độ C, và những nguyên tử đầu tiên ra đời. Ngày nay, không gian giữa các sao lạnh khoảng âm 270 độ C. Tủ đá nhà em chỉ khoảng âm 18 độ C thôi!",
+          "say": "Rồi vũ trụ lớn dần và nguội đi. Sau ba trăm tám mươi nghìn năm, nó chỉ còn khoảng ba nghìn độ xê, và những nguyên tử đầu tiên ra đời. Ngày nay, không gian giữa các sao lạnh khoảng âm hai trăm bảy mươi độ xê. Tủ đá nhà em chỉ khoảng âm mười tám độ xê thôi!"
+        }
+      ]
+    },
+    {
+      "id": "c01s01x3",
+      "parent": "c01s01",
+      "title": "Lịch vũ trụ: cả lịch sử trong một năm",
+      "icon": "📅",
+      "target": "sand_grain",
+      "cards": [
+        "big_bang"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Em hãy tưởng tượng 13,8 tỷ năm được ép vào một tờ lịch có 12 tháng. Ngày 1 tháng 1, đúng 0 giờ, là Vụ Nổ Lớn! Mỗi ngày trên lịch dài bằng khoảng 38 triệu năm. Vài ngày sau, những ngôi sao đầu tiên bắt đầu bật sáng.",
+          "say": "Em hãy tưởng tượng mười ba phẩy tám tỷ năm được ép vào một tờ lịch có mười hai tháng. Ngày một tháng một, đúng không giờ, là Vụ Nổ Lớn! Mỗi ngày trên lịch dài bằng khoảng ba mươi tám triệu năm. Vài ngày sau, những ngôi sao đầu tiên bắt đầu bật sáng."
+        },
+        {
+          "id": "b2",
+          "text": "Lật nhanh các trang nào! Đầu tháng 9, Mặt Trời và Trái Đất ra đời. Cuối tháng 9, sự sống tí hon đầu tiên xuất hiện. Ngày 25 tháng 12, khủng long xuất hiện. Ngày 30 tháng 12, một thiên thạch lao xuống và những khủng long khổng lồ biến mất.",
+          "say": "Lật nhanh các trang nào! Đầu tháng chín, Mặt Trời và Trái Đất ra đời. Cuối tháng chín, sự sống tí hon đầu tiên xuất hiện. Ngày hai mươi lăm tháng mười hai, khủng long xuất hiện. Ngày ba mươi tháng mười hai, một thiên thạch lao xuống và những khủng long khổng lồ biến mất."
+        },
+        {
+          "id": "b3",
+          "text": "Còn con người thì sao? Phải đến ngày 31 tháng 12, lúc 23 giờ 48 phút, người hiện đại mới xuất hiện. Nước Văn Lang cách nửa đêm chỉ khoảng 6 giây! Em có biết không? Cả 100 năm cũng chưa tới 1/4 giây trên tờ lịch này thôi.",
+          "say": "Còn con người thì sao? Phải đến ngày ba mươi mốt tháng mười hai, lúc hai mươi ba giờ bốn mươi tám phút, người hiện đại mới xuất hiện. Nước Văn Lang cách nửa đêm chỉ khoảng sáu giây! Em có biết không? Cả một trăm năm cũng chưa tới một phần tư giây trên tờ lịch này thôi."
+        }
+      ]
+    },
+    {
+      "id": "c01s02x1",
+      "parent": "c01s02",
+      "title": "Bên trong một nguyên tử",
+      "icon": "⚛️",
+      "target": "first_atom",
+      "cards": [
+        "first_atoms"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Nguyên tử gần như trống rỗng đấy! Em hãy tưởng tượng một sân bóng đá khổng lồ. Hạt nhân chỉ là một viên bi nhỏ xíu ở chấm giữa sân. Còn electron là làn sương xanh vo ve tận khán đài xa. Ở giữa gần như chẳng có gì cả.",
+          "say": "Nguyên tử gần như trống rỗng đấy! Em hãy tưởng tượng một sân bóng đá khổng lồ. Hạt nhân chỉ là một viên bi nhỏ xíu ở chấm giữa sân. Còn ê-léc-trôn là làn sương xanh vo ve tận khán đài xa. Ở giữa gần như chẳng có gì cả."
+        },
+        {
+          "id": "b2",
+          "text": "Nguyên tử nhỏ cỡ nào nhỉ? Em hãy nhìn vạch 1 mm trên thước kẻ. Khoảng 10 triệu nguyên tử xếp hàng mới dài bằng vạch ấy! Con kiến hay hạt cát đứng cạnh chúng cũng to như núi. Trong một hạt cát có nhiều nguyên tử vô kể.",
+          "say": "Nguyên tử nhỏ cỡ nào nhỉ? Em hãy nhìn vạch một mi-li-mét trên thước kẻ. Khoảng mười triệu nguyên tử xếp hàng mới dài bằng vạch ấy! Con kiến hay hạt cát đứng cạnh chúng cũng to như núi. Trong một hạt cát có nhiều nguyên tử vô kể."
+        },
+        {
+          "id": "b3",
+          "text": "Hãy nhìn ly nước này. Phóng thật to, em sẽ thấy một phân tử nước: một nguyên tử oxy to và hai nguyên tử hydro bé xíu. Em có biết không? Hạt nhân hydro sáng vàng ấy có từ thời Vụ Nổ Lớn! Cứ 4 phần chất thường trong vũ trụ thì có khoảng 3 phần là hydro.",
+          "say": "Hãy nhìn ly nước này. Phóng thật to, em sẽ thấy một phân tử nước: một nguyên tử oxy to và hai nguyên tử hi-đrô bé xíu. Em có biết không? Hạt nhân hi-đrô sáng vàng ấy có từ thời Vụ Nổ Lớn! Cứ bốn phần chất thường trong vũ trụ thì có khoảng ba phần là hi-đrô."
+        }
+      ]
+    },
+    {
+      "id": "c01s02x2",
+      "parent": "c01s02",
+      "title": "Tiếng rè bí ẩn và lũ bồ câu",
+      "icon": "📡",
+      "target": "old_tv",
+      "cards": [
+        "cmb"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Em hãy lau sạch chiếc ăng-ten khổng lồ này đi nào! Năm 1964, ở bang New Jersey nước Mỹ, hai nhà khoa học đeo tai nghe để nghe tín hiệu từ bầu trời. Nhưng trong tai nghe cứ có tiếng rè rè, không lúc nào hết.",
+          "say": "Em hãy lau sạch chiếc ăng-ten khổng lồ này đi nào! Năm một nghìn chín trăm sáu mươi bốn, ở bang Niu Giơ-di nước Mỹ, hai nhà khoa học đeo tai nghe để nghe tín hiệu từ bầu trời. Nhưng trong tai nghe cứ có tiếng rè rè, không lúc nào hết."
+        },
+        {
+          "id": "b2",
+          "text": "Hai ông nghi có bồ câu làm tổ trong ăng-ten. Em có biết không? Họ đuổi bồ câu đi và cọ sạch cả phân chim, vậy mà tiếng rè vẫn còn! Nó đến từ mọi hướng, ngày đêm. Hóa ra đó là ánh sáng đầu tiên của vũ trụ. Penzias và Wilson được giải Nobel năm 1978.",
+          "say": "Hai ông nghi có bồ câu làm tổ trong ăng-ten. Em có biết không? Họ đuổi bồ câu đi và cọ sạch cả phân chim, vậy mà tiếng rè vẫn còn! Nó đến từ mọi hướng, ngày đêm. Hóa ra đó là ánh sáng đầu tiên của vũ trụ. Pen-di-át và Uyn-xân được giải Nô-ben năm một nghìn chín trăm bảy mươi tám."
+        },
+        {
+          "id": "b3",
+          "text": "Sau đó, nhiều vệ tinh bay lên để chụp ảnh ánh sáng ấy. Vệ tinh COBE chụp năm 1989, ảnh còn mờ. Một vệ tinh khác chụp năm 2001, rõ hơn. Vệ tinh Planck chụp năm 2009, thấy cả những đốm li ti. Mỗi lần, bản đồ lại rõ thêm!",
+          "say": "Sau đó, nhiều vệ tinh bay lên để chụp ảnh ánh sáng ấy. Vệ tinh Cô-bê chụp năm một nghìn chín trăm tám mươi chín, ảnh còn mờ. Một vệ tinh khác chụp năm hai nghìn không trăm linh một, rõ hơn. Vệ tinh Plăng chụp năm hai nghìn không trăm linh chín, thấy cả những đốm li ti. Mỗi lần, bản đồ lại rõ thêm!"
+        }
+      ]
+    },
+    {
+      "id": "c01s02x3",
+      "parent": "c01s02",
+      "title": "Heli: tìm thấy trên Mặt Trời trước",
+      "icon": "🎈",
+      "target": "helium_nucleus",
+      "cards": [
+        "first_atoms"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Năm 1868 có nhật thực toàn phần: Mặt Trăng che kín Mặt Trời. Các nhà khoa học tách ánh sáng bằng lăng kính và thấy một vạch vàng lạ. Em có biết không? Họ đặt tên chất ấy là heli, theo tên thần Mặt Trời Helios, vì chỉ thấy nó trên Mặt Trời!",
+          "say": "Năm một nghìn tám trăm sáu mươi tám có nhật thực toàn phần: Mặt Trăng che kín Mặt Trời. Các nhà khoa học tách ánh sáng bằng lăng kính và thấy một vạch vàng lạ. Em có biết không? Họ đặt tên chất ấy là heli, theo tên thần Mặt Trời Hê-li-ốt, vì chỉ thấy nó trên Mặt Trời!"
+        },
+        {
+          "id": "b2",
+          "text": "27 năm sau, năm 1895, một nhà khoa học xử lý một loại đá và thấy khí bay ra. Ánh sáng của khí ấy cũng có vạch vàng đó! Vậy là heli có cả trên Trái Đất. Heli nhẹ hơn không khí nên bóng bay heli bay lên cao. Khoảng 1/4 chất thường trong vũ trụ là heli.",
+          "say": "Hai mươi bảy năm sau, năm một nghìn tám trăm chín mươi lăm, một nhà khoa học xử lý một loại đá và thấy khí bay ra. Ánh sáng của khí ấy cũng có vạch vàng đó! Vậy là heli có cả trên Trái Đất. Heli nhẹ hơn không khí nên bóng bay heli bay lên cao. Khoảng một phần tư chất thường trong vũ trụ là heli."
+        }
+      ]
+    },
+    {
+      "id": "c01s03x1",
+      "parent": "c01s03",
+      "title": "Sao to, sao nhỏ, sao nhiều màu",
+      "icon": "⭐",
+      "target": "bigger_stars_card",
+      "cards": [
+        "first_star"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Mặt Trời rộng gấp khoảng 109 lần Trái Đất. Phải mất khoảng 1,3 triệu Trái Đất mới lấp đầy bên trong nó! Nhưng có những ngôi sao còn to hơn nhiều. Sao đỏ Betelgeuse mà đặt vào chỗ Mặt Trời thì sẽ phình ra quá cả đường đi của sao Hỏa.",
+          "say": "Mặt Trời rộng gấp khoảng một trăm linh chín lần Trái Đất. Phải mất khoảng một phẩy ba triệu Trái Đất mới lấp đầy bên trong nó! Nhưng có những ngôi sao còn to hơn nhiều. Sao đỏ Bê-tên-giơ mà đặt vào chỗ Mặt Trời thì sẽ phình ra quá cả đường đi của sao Hỏa."
+        },
+        {
+          "id": "b2",
+          "text": "Sao có nhiều màu. Sao đỏ nóng khoảng 3.000 độ C. Mặt Trời vàng trắng nóng khoảng 5.500 độ C. Sao xanh còn nóng hơn 10.000 độ C. Em có biết không? Trên bếp ga, phần lửa xanh ở gốc nóng hơn phần lửa cam ở đầu. Sao xanh cũng nóng hơn sao cam!",
+          "say": "Sao có nhiều màu. Sao đỏ nóng khoảng ba nghìn độ xê. Mặt Trời vàng trắng nóng khoảng năm nghìn năm trăm độ xê. Sao xanh còn nóng hơn mười nghìn độ xê. Em có biết không? Trên bếp ga, phần lửa xanh ở gốc nóng hơn phần lửa cam ở đầu. Sao xanh cũng nóng hơn sao cam!"
+        },
+        {
+          "id": "b3",
+          "text": "Sao càng to thì càng cháy nhanh. Sao xanh khổng lồ chỉ sống vài triệu năm, như đồng hồ cát chảy vù vù. Mặt Trời sống khoảng 10 tỷ năm và mới dùng một nửa. Sao lùn đỏ có thể sống hàng nghìn tỷ năm. Các ngôi sao đầu tiên rất to nên nổ sớm, rải ra nhiều chất mới.",
+          "say": "Sao càng to thì càng cháy nhanh. Sao xanh khổng lồ chỉ sống vài triệu năm, như đồng hồ cát chảy vù vù. Mặt Trời sống khoảng mười tỷ năm và mới dùng một nửa. Sao lùn đỏ có thể sống hàng nghìn tỷ năm. Các ngôi sao đầu tiên rất to nên nổ sớm, rải ra nhiều chất mới."
+        }
+      ]
+    },
+    {
+      "id": "c01s03x2",
+      "parent": "c01s03",
+      "title": "Bí mật trong lò Mặt Trời",
+      "icon": "☀️",
+      "target": "fusion_inset",
+      "cards": [
+        "first_star"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Bên trong lõi Mặt Trời, 4 hạt nhân hydro bị ép sát vào nhau. Chúng hợp thành 1 hạt nhân heli và bùng ra một tia sáng. Cứ thế lặp lại mãi! Mỗi giây, Mặt Trời đốt khoảng 600 triệu tấn hydro, nhiều như hàng chục triệu chiếc xe tải chở đầy.",
+          "say": "Bên trong lõi Mặt Trời, bốn hạt nhân hi-đrô bị ép sát vào nhau. Chúng hợp thành một hạt nhân heli và bùng ra một tia sáng. Cứ thế lặp lại mãi! Mỗi giây, Mặt Trời đốt khoảng sáu trăm triệu tấn hi-đrô, nhiều như hàng chục triệu chiếc xe tải chở đầy."
+        },
+        {
+          "id": "b2",
+          "text": "Ánh sáng sinh ra ở lõi phải đi một chặng đường vất vả. Các nhà khoa học ước tính nó đi ngoằn ngoèo hàng chục nghìn năm mới thoát ra ngoài. Rồi chỉ 8 phút 20 giây là tới Trái Đất. Em có biết không? Mặt Trời 4,6 tỷ tuổi, và còn sáng khoảng 5 tỷ năm nữa!",
+          "say": "Ánh sáng sinh ra ở lõi phải đi một chặng đường vất vả. Các nhà khoa học ước tính nó đi ngoằn ngoèo hàng chục nghìn năm mới thoát ra ngoài. Rồi chỉ tám phút hai mươi giây là tới Trái Đất. Em có biết không? Mặt Trời bốn phẩy sáu tỷ tuổi, và còn sáng khoảng năm tỷ năm nữa!"
+        }
+      ]
+    },
+    {
+      "id": "c01s03x3",
+      "parent": "c01s03",
+      "title": "Kính James Webb đi săn sao đầu tiên",
+      "icon": "🔭",
+      "target": "dawn_sky",
+      "cards": [
+        "first_star",
+        "jwst"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Ngày 25 tháng 12 năm 2021, đúng dịp Giáng Sinh, một tên lửa đưa kính viễn vọng James Webb lên vũ trụ. Kính mở ra như tờ giấy gấp. Đầu tiên là tấm che nắng to bằng sân quần vợt. Rồi 18 mảnh gương mạ vàng xòe thành chiếc tổ ong rộng 6,5 mét.",
+          "say": "Ngày hai mươi lăm tháng mười hai năm hai nghìn không trăm hai mươi mốt, đúng dịp Giáng Sinh, một tên lửa đưa kính viễn vọng Giêm Ốp lên vũ trụ. Kính mở ra như tờ giấy gấp. Đầu tiên là tấm che nắng to bằng sân quần vợt. Rồi mười tám mảnh gương mạ vàng xòe thành chiếc tổ ong rộng sáu phẩy năm mét."
+        },
+        {
+          "id": "b2",
+          "text": "Em hãy lau lớp sương trên kính cho sạch nào! Kính James Webb nhìn bằng ánh sáng hồng ngoại, thứ ánh sáng mắt ta không thấy. Em có biết không? Nhìn càng xa là nhìn về quá khứ càng xưa. Đốm đỏ mờ này có ánh sáng đã bay hơn 13 tỷ năm mới đến kính!",
+          "say": "Em hãy lau lớp sương trên kính cho sạch nào! Kính Giêm Ốp nhìn bằng ánh sáng hồng ngoại, thứ ánh sáng mắt ta không thấy. Em có biết không? Nhìn càng xa là nhìn về quá khứ càng xưa. Đốm đỏ mờ này có ánh sáng đã bay hơn mười ba tỷ năm mới đến kính!"
+        },
+        {
+          "id": "b3",
+          "text": "Kính James Webb đậu cách Trái Đất khoảng 1,5 triệu km, xa gấp khoảng 4 lần Mặt Trăng. Nó nấp sau tấm che nắng nên lạnh hơn âm 220 độ C. Còn những ngôi sao đầu tiên thì sao? Các nhà khoa học vẫn đang tìm chúng. Biết đâu một ngày em sẽ góp tay tìm ra!",
+          "say": "Kính Giêm Ốp đậu cách Trái Đất khoảng một phẩy năm triệu km, xa gấp khoảng bốn lần Mặt Trăng. Nó nấp sau tấm che nắng nên lạnh hơn âm hai trăm hai mươi độ xê. Còn những ngôi sao đầu tiên thì sao? Các nhà khoa học vẫn đang tìm chúng. Biết đâu một ngày em sẽ góp tay tìm ra!"
+        }
+      ]
+    },
+    {
+      "id": "c01s04x1",
+      "parent": "c01s04",
+      "title": "Ngân Hà – dòng sông bạc trên trời",
+      "icon": "🌌",
+      "target": "spiral_arm",
+      "cards": [
+        "milky_way"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Đây là dải Ngân Hà nhìn từ trên cao, giống một chiếc chong chóng ánh sáng. Mặt Trời của chúng ta nằm trên một cánh tay xoắn, cách tâm khoảng hai phần ba đường ra rìa. Ánh sáng phải bay khoảng 100.000 năm mới đi hết chiều ngang! Ở đây có từ 100 tỷ đến 400 tỷ ngôi sao.",
+          "say": "Đây là dải Ngân Hà nhìn từ trên cao, giống một chiếc chong chóng ánh sáng. Mặt Trời của chúng ta nằm trên một cánh tay xoắn, cách tâm khoảng hai phần ba đường ra rìa. Ánh sáng phải bay khoảng một trăm nghìn năm mới đi hết chiều ngang! Ở đây có từ một trăm tỷ đến bốn trăm tỷ ngôi sao."
+        },
+        {
+          "id": "b2",
+          "text": "Mặt Trời không đứng yên mà bay vòng quanh tâm Ngân Hà. Một vòng mất khoảng 230 triệu năm! Em có biết không? Lần trước Mặt Trời ở đúng chỗ này, những khủng long đầu tiên vừa xuất hiện. Ở tận tâm Ngân Hà còn có một hố đen nặng khoảng 4 triệu Mặt Trời.",
+          "say": "Mặt Trời không đứng yên mà bay vòng quanh tâm Ngân Hà. Một vòng mất khoảng hai trăm ba mươi triệu năm! Em có biết không? Lần trước Mặt Trời ở đúng chỗ này, những khủng long đầu tiên vừa xuất hiện. Ở tận tâm Ngân Hà còn có một hố đen nặng khoảng bốn triệu Mặt Trời."
+        },
+        {
+          "id": "b3",
+          "text": "Đêm trời trong ở Việt Nam, em có thể thấy một dải sáng mờ vắt ngang trời, gọi là sông Ngân. Hai ngôi sao sáng hai bên bờ là Chức Nữ và Ngưu Lang. Theo truyện xưa, mỗi năm một lần, đàn chim bắc cầu cho họ gặp nhau. Mưa ngâu rơi vào tháng 7 âm lịch.",
+          "say": "Đêm trời trong ở Việt Nam, em có thể thấy một dải sáng mờ vắt ngang trời, gọi là sông Ngân. Hai ngôi sao sáng hai bên bờ là Chức Nữ và Ngưu Lang. Theo truyện xưa, mỗi năm một lần, đàn chim bắc cầu cho họ gặp nhau. Mưa ngâu rơi vào tháng bảy âm lịch."
+        }
+      ]
+    },
+    {
+      "id": "c01s04x2",
+      "parent": "c01s04",
+      "title": "Andromeda – thiên hà hàng xóm",
+      "icon": "🌀",
+      "target": "merging_streams",
+      "cards": [
+        "milky_way"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Đây là Andromeda, thiên hà xoắn ốc lớn gần chúng ta nhất. Nó cách khoảng 2,5 triệu năm ánh sáng. Em có biết không? Ở nơi trời tối và trong, mắt thường thấy nó như một vệt sương mờ. Đó là một trong những vật xa nhất mà mắt em nhìn thấy được!",
+          "say": "Đây là An-đrô-mê-đa, thiên hà xoắn ốc lớn gần chúng ta nhất. Nó cách khoảng hai phẩy năm triệu năm ánh sáng. Em có biết không? Ở nơi trời tối và trong, mắt thường thấy nó như một vệt sương mờ. Đó là một trong những vật xa nhất mà mắt em nhìn thấy được!"
+        },
+        {
+          "id": "b2",
+          "text": "Andromeda đang từ từ lại gần Ngân Hà. Hai thiên hà có thể hòa vào nhau thành một thiên hà tròn. Nhưng phải sau vài tỷ năm, và các nhà khoa học vẫn đang tính lại. Đừng lo, các ngôi sao hầu như không va vào nhau, vì giữa chúng có rất nhiều chỗ trống.",
+          "say": "An-đrô-mê-đa đang từ từ lại gần Ngân Hà. Hai thiên hà có thể hòa vào nhau thành một thiên hà tròn. Nhưng phải sau vài tỷ năm, và các nhà khoa học vẫn đang tính lại. Đừng lo, các ngôi sao hầu như không va vào nhau, vì giữa chúng có rất nhiều chỗ trống."
+        }
+      ]
+    },
+    {
+      "id": "c01s04x3",
+      "parent": "c01s04",
+      "title": "Hubble và mảnh trời trống rỗng",
+      "icon": "🛰️",
+      "target": "udf_photo",
+      "cards": [
+        "deep_field"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Kính viễn vọng Hubble được phóng lên năm 1990. Nó bay quanh Trái Đất, mỗi vòng mất khoảng 95 phút, và dài cỡ một chiếc xe buýt. Ban đầu ảnh của nó bị nhòe. Năm 1993, các nhà du hành bay lên gắn thêm kính sửa, và những ngôi sao liền trở nên sắc nét!",
+          "say": "Kính viễn vọng Háp-bồ được phóng lên năm một nghìn chín trăm chín mươi. Nó bay quanh Trái Đất, mỗi vòng mất khoảng chín mươi lăm phút, và dài cỡ một chiếc xe buýt. Ban đầu ảnh của nó bị nhòe. Năm một nghìn chín trăm chín mươi ba, các nhà du hành bay lên gắn thêm kính sửa, và những ngôi sao liền trở nên sắc nét!"
+        },
+        {
+          "id": "b2",
+          "text": "Năm 1995, các nhà khoa học có một ý tưởng liều lĩnh. Họ chĩa Hubble vào một mảnh trời gần chòm Đại Hùng, trông tối đen. Mảnh trời ấy nhỏ cỡ hạt cát cầm ở đầu cánh tay. Nhìn bằng mắt thường chẳng thấy gì. Máy ảnh cứ thế chụp liền 10 ngày!",
+          "say": "Năm một nghìn chín trăm chín mươi lăm, các nhà khoa học có một ý tưởng liều lĩnh. Họ chĩa Háp-bồ vào một mảnh trời gần chòm Đại Hùng, trông tối đen. Mảnh trời ấy nhỏ cỡ hạt cát cầm ở đầu cánh tay. Nhìn bằng mắt thường chẳng thấy gì. Máy ảnh cứ thế chụp liền mười ngày!"
+        },
+        {
+          "id": "b3",
+          "text": "Và kìa, từng thiên hà hiện ra, hàng trăm, rồi hàng nghìn! Ở bức ảnh sâu hơn chụp năm 2003, có khoảng 10.000 thiên hà trong một mảnh trời bé xíu. Em có biết không? Cả bầu trời có hàng trăm tỷ thiên hà, có thể còn nhiều hơn!",
+          "say": "Và kìa, từng thiên hà hiện ra, hàng trăm, rồi hàng nghìn! Ở bức ảnh sâu hơn chụp năm hai nghìn không trăm linh ba, có khoảng mười nghìn thiên hà trong một mảnh trời bé xíu. Em có biết không? Cả bầu trời có hàng trăm tỷ thiên hà, có thể còn nhiều hơn!"
+        }
+      ]
+    },
+    {
+      "id": "c01s05x1",
+      "parent": "c01s05",
+      "title": "Ngôi sao khách năm 1054",
+      "icon": "📜",
+      "target": "crab_nebula",
+      "cards": [
+        "supernova"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Đêm mùa hè năm 1054, các nhà thiên văn Trung Quốc thấy một ngôi sao rất sáng gần chòm Kim Ngưu. Hôm trước nó chưa có! Họ ghi lại trên giấy cuộn và gọi nó là sao khách. Ban ngày vẫn thấy nó suốt khoảng 23 ngày.",
+          "say": "Đêm mùa hè năm một nghìn không trăm năm mươi bốn, các nhà thiên văn Trung Quốc thấy một ngôi sao rất sáng gần chòm Kim Ngưu. Hôm trước nó chưa có! Họ ghi lại trên giấy cuộn và gọi nó là sao khách. Ban ngày vẫn thấy nó suốt khoảng hai mươi ba ngày."
+        },
+        {
+          "id": "b2",
+          "text": "Nhiều trăm năm sau, các nhà thiên văn chĩa kính vào đúng chỗ ấy. Họ thấy một đám mây khí rực rỡ, gọi là tinh vân Con Cua, phần còn lại của ngôi sao đã nổ. Ngay giữa có một sao neutron, quay khoảng 30 vòng mỗi giây, quét hai chùm sáng như ngọn hải đăng.",
+          "say": "Nhiều trăm năm sau, các nhà thiên văn chĩa kính vào đúng chỗ ấy. Họ thấy một đám mây khí rực rỡ, gọi là tinh vân Con Cua, phần còn lại của ngôi sao đã nổ. Ngay giữa có một sao nơ-tron, quay khoảng ba mươi vòng mỗi giây, quét hai chùm sáng như ngọn hải đăng."
+        },
+        {
+          "id": "b3",
+          "text": "Có một ngôi sao khác cũng đang già đi. Đó là Betelgeuse, vai đỏ của chòm Lạp Hộ. Em có biết không? Một ngày nào đó nó sẽ nổ thành siêu tân tinh, có thể trong 100.000 năm tới. Đừng lo, nó ở rất xa nên Trái Đất vẫn an toàn.",
+          "say": "Có một ngôi sao khác cũng đang già đi. Đó là Bê-tên-giơ, vai đỏ của chòm Lạp Hộ. Em có biết không? Một ngày nào đó nó sẽ nổ thành siêu tân tinh, có thể trong một trăm nghìn năm tới. Đừng lo, nó ở rất xa nên Trái Đất vẫn an toàn."
+        }
+      ]
+    },
+    {
+      "id": "c01s05x2",
+      "parent": "c01s05",
+      "title": "Sao neutron và cơn mưa vàng",
+      "icon": "💍",
+      "target": "neutron_merger_inset",
+      "cards": [
+        "neutron_star"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Sao neutron là lõi còn lại của một ngôi sao đã nổ. Nó chỉ rộng khoảng 20 km, cỡ một thành phố, mà nặng hơn cả Mặt Trời! Em có biết không? Một thìa nhỏ chất của nó nặng hơn cả một ngọn núi. Đặt lên chiếc bập bênh, bên thìa nhỏ sẽ đè xuống đất ngay.",
+          "say": "Sao nơ-tron là lõi còn lại của một ngôi sao đã nổ. Nó chỉ rộng khoảng hai mươi ki-lô-mét, cỡ một thành phố, mà nặng hơn cả Mặt Trời! Em có biết không? Một thìa nhỏ chất của nó nặng hơn cả một ngọn núi. Đặt lên chiếc bập bênh, bên thìa nhỏ sẽ đè xuống đất ngay."
+        },
+        {
+          "id": "b2",
+          "text": "Có khi hai sao neutron xoay quanh nhau, nhanh dần, nhanh dần. Rồi chúng va vào nhau và lóe sáng! Không gian gợn lên như mặt nước. Năm 2017, máy dò trên Trái Đất bắt được tín hiệu của gợn sóng ấy, nghe như tiếng chim hót vút lên.",
+          "say": "Có khi hai sao nơ-tron xoay quanh nhau, nhanh dần, nhanh dần. Rồi chúng va vào nhau và lóe sáng! Không gian gợn lên như mặt nước. Năm hai nghìn không trăm mười bảy, máy dò trên Trái Đất bắt được tín hiệu của gợn sóng ấy, nghe như tiếng chim hót vút lên."
+        },
+        {
+          "id": "b3",
+          "text": "Vụ va chạm tạo ra một cơn mưa vàng! Những hạt vàng bắn tung ra khắp không gian. Vàng trong chiếc nhẫn của mẹ cũng ra đời như thế, từ rất lâu trước khi có Trái Đất. Các nhà khoa học tính rằng một vụ như vậy có thể tạo ra lượng vàng nặng hơn cả Trái Đất."
+        }
+      ]
+    },
+    {
+      "id": "c01s05x3",
+      "parent": "c01s05",
+      "title": "Em được làm từ những gì?",
+      "icon": "🧒",
+      "target": "star_dust_child",
+      "cards": [
+        "stardust"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Em hãy xem cơ thể mình được làm từ gì nhé. Khoảng 65% là oxy. Khoảng 18% là cacbon, 10% là hydro, và 3% là nitơ. Canxi chiếm khoảng 1,5%, còn lại là một ít chất khác.",
+          "say": "Em hãy xem cơ thể mình được làm từ gì nhé. Khoảng sáu mươi lăm phần trăm là oxy. Khoảng mười tám phần trăm là cacbon, mười phần trăm là hi-đrô, và ba phần trăm là nitơ. Canxi chiếm khoảng một phẩy năm phần trăm, còn lại là một ít chất khác."
+        },
+        {
+          "id": "b2",
+          "text": "Trong máu em có những hạt tròn đỏ chở oxy đi khắp người. Chúng có sắt. Em có biết không? Người lớn có khoảng 4 gam sắt, đủ làm một chiếc đinh nhỏ! Còn xương và răng của em trắng và cứng nhờ canxi, giống canxi trong ly sữa.",
+          "say": "Trong máu em có những hạt tròn đỏ chở oxy đi khắp người. Chúng có sắt. Em có biết không? Người lớn có khoảng bốn gam sắt, đủ làm một chiếc đinh nhỏ! Còn xương và răng của em trắng và cứng nhờ canxi, giống canxi trong ly sữa."
+        },
+        {
+          "id": "b3",
+          "text": "Mỗi nguyên tử trong em đều có quê hương. Hydro sinh ra ngay sau Vụ Nổ Lớn, 13,8 tỷ năm trước. Cacbon và oxy được nấu trong những ngôi sao lớn. Sắt và canxi đến từ siêu tân tinh. Vàng đến từ các sao neutron va nhau. Gần như mọi nguyên tử trong em đều già hơn cả Trái Đất!",
+          "say": "Mỗi nguyên tử trong em đều có quê hương. Hi-đrô sinh ra ngay sau Vụ Nổ Lớn, mười ba phẩy tám tỷ năm trước. Cacbon và oxy được nấu trong những ngôi sao lớn. Sắt và canxi đến từ siêu tân tinh. Vàng đến từ các sao nơ-tron va nhau. Gần như mọi nguyên tử trong em đều già hơn cả Trái Đất!"
+        }
+      ]
+    }
+  ]
+}

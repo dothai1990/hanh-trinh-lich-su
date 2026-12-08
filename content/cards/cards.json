@@ -1,0 +1,801 @@
+{
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "-8%",
+  "cards": [
+    {
+      "id": "big_bang",
+      "chapter": "c01",
+      "name": "Vụ Nổ Lớn",
+      "nick": "Khởi đầu của mọi thứ",
+      "kind": "concept",
+      "visual": {
+        "type": "scene",
+        "scene": "c01s01",
+        "beat": "b2",
+        "t": 3.2
+      },
+      "era": "13,8 tỷ năm trước",
+      "where": "Khắp mọi nơi cùng lúc",
+      "facts": [
+        "Không phải quả bom nổ: chính không gian giãn nở ra.",
+        "Lúc 1 giây tuổi, vũ trụ nóng khoảng 10 tỷ độ.",
+        "Vũ trụ vẫn đang giãn ra cho đến hôm nay."
+      ],
+      "say": "Vụ Nổ Lớn. Khởi đầu của mọi thứ. Mười ba phẩy tám tỷ năm trước. Không phải quả bom nổ: chính không gian giãn nở ra. Lúc một giây tuổi, vũ trụ nóng khoảng mười tỷ độ. Vũ trụ vẫn đang giãn ra cho đến hôm nay.",
+      "unlock": {
+        "scene": "c01s01",
+        "beat": "b2"
+      }
+    },
+    {
+      "id": "first_atoms",
+      "chapter": "c01",
+      "name": "Nguyên tử đầu tiên",
+      "nick": "Hydro và heli",
+      "kind": "concept",
+      "visual": {
+        "type": "scene",
+        "scene": "c01s02",
+        "beat": "b2",
+        "t": 8.5
+      },
+      "era": "380.000 năm sau Vụ Nổ Lớn",
+      "where": "Khắp vũ trụ",
+      "facts": [
+        "Hydro và heli là hai chất đầu tiên và nhẹ nhất.",
+        "Khoảng 3/4 chất thường trong vũ trụ là hydro.",
+        "Heli được thấy trên Mặt Trời trước, rồi mới tìm ra trên Trái Đất."
+      ],
+      "say": "Nguyên tử đầu tiên. Hi-đrô và heli. Ba trăm tám mươi nghìn năm sau Vụ Nổ Lớn. Hi-đrô và heli là hai chất đầu tiên và nhẹ nhất. Khoảng ba phần tư chất thường trong vũ trụ là hi-đrô. Heli được thấy trên Mặt Trời trước, rồi mới tìm ra trên Trái Đất.",
+      "unlock": {
+        "scene": "c01s02",
+        "beat": "b2"
+      }
+    },
+    {
+      "id": "cmb",
+      "chapter": "c01",
+      "name": "Ánh sáng đầu tiên",
+      "nick": "Tiếng vang của Vụ Nổ Lớn",
+      "kind": "concept",
+      "visual": {
+        "type": "scene",
+        "scene": "c01s02",
+        "beat": "b3",
+        "t": 5.8
+      },
+      "era": "380.000 năm sau Vụ Nổ Lớn",
+      "where": "Đến từ mọi hướng trên bầu trời",
+      "facts": [
+        "Năm 1965, hai nhà khoa học tình cờ 'nghe' thấy nó bằng một ăng-ten.",
+        "Ngày nay nó chỉ còn lạnh khoảng −270 độ.",
+        "Một phần nhỏ nhiễu hạt trên tivi cũ chính là ánh sáng này."
+      ],
+      "say": "Ánh sáng đầu tiên. Tiếng vang của Vụ Nổ Lớn. Ba trăm tám mươi nghìn năm sau Vụ Nổ Lớn. Năm một nghìn chín trăm sáu mươi lăm, hai nhà khoa học tình cờ 'nghe' thấy nó bằng một ăng-ten. Ngày nay nó chỉ còn lạnh khoảng âm hai trăm bảy mươi độ. Một phần nhỏ nhiễu hạt trên tivi cũ chính là ánh sáng này.",
+      "unlock": {
+        "scene": "c01s02",
+        "beat": "b3"
+      }
+    },
+    {
+      "id": "first_star",
+      "chapter": "c01",
+      "name": "Ngôi sao đầu tiên",
+      "nick": "Bình minh của vũ trụ",
+      "kind": "concept",
+      "visual": {
+        "type": "scene",
+        "scene": "c01s03",
+        "beat": "b3",
+        "t": 4.6
+      },
+      "era": "100–200 triệu năm sau Vụ Nổ Lớn",
+      "where": "Trong những đám mây khí hydro và heli",
+      "facts": [
+        "Có thể nặng hơn Mặt Trời hàng chục lần.",
+        "Sao càng to thì càng nóng và cháy càng nhanh.",
+        "Các nhà khoa học vẫn đang dùng kính James Webb để tìm chúng."
+      ],
+      "say": "Ngôi sao đầu tiên. Bình minh của vũ trụ. Một trăm đến hai trăm triệu năm sau Vụ Nổ Lớn. Có thể nặng hơn Mặt Trời hàng chục lần. Sao càng to thì càng nóng và cháy càng nhanh. Các nhà khoa học vẫn đang dùng kính Giêm Ốp để tìm chúng.",
+      "unlock": {
+        "scene": "c01s03",
+        "beat": "b3"
+      }
+    },
+    {
+      "id": "milky_way",
+      "chapter": "c01",
+      "name": "Dải Ngân Hà",
+      "nick": "Nhà của Mặt Trời",
+      "kind": "concept",
+      "visual": {
+        "type": "scene",
+        "scene": "c01s04",
+        "beat": "b2",
+        "t": 9.0
+      },
+      "era": "Hình thành hơn 10 tỷ năm trước",
+      "where": "Chúng ta đang ở bên trong nó",
+      "facts": [
+        "Có khoảng 100–400 tỷ ngôi sao.",
+        "Ánh sáng phải bay khoảng 100.000 năm mới đi hết chiều ngang.",
+        "Mặt Trời đi hết một vòng quanh tâm mất khoảng 230 triệu năm."
+      ],
+      "say": "Dải Ngân Hà. Nhà của Mặt Trời. Hình thành hơn mười tỷ năm trước. Có khoảng một trăm đến bốn trăm tỷ ngôi sao. Ánh sáng phải bay khoảng một trăm nghìn năm mới đi hết chiều ngang. Mặt Trời đi hết một vòng quanh tâm mất khoảng hai trăm ba mươi triệu năm.",
+      "unlock": {
+        "scene": "c01s04",
+        "beat": "b2"
+      }
+    },
+    {
+      "id": "deep_field",
+      "chapter": "c01",
+      "name": "Ảnh Trường Siêu Sâu Hubble",
+      "nick": "Mảnh trời đầy thiên hà",
+      "kind": "object",
+      "visual": {
+        "type": "image",
+        "asset": "c01/hubble_udf"
+      },
+      "era": "Chụp năm 2003–2004",
+      "where": "Một mảnh trời nhỏ trong chòm Thiên Lò",
+      "facts": [
+        "Mảnh trời này nhỏ như hạt cát cầm ở đầu cánh tay.",
+        "Trong ảnh có khoảng 10.000 thiên hà.",
+        "Kính Hubble dài cỡ một chiếc xe buýt."
+      ],
+      "say": "Ảnh Trường Siêu Sâu Háp-bồ. Mảnh trời đầy thiên hà. Chụp năm hai nghìn không trăm linh ba đến hai nghìn không trăm linh bốn. Mảnh trời này nhỏ như hạt cát cầm ở đầu cánh tay. Trong ảnh có khoảng mười nghìn thiên hà. Kính Háp-bồ dài cỡ một chiếc xe buýt.",
+      "unlock": {
+        "scene": "c01s04",
+        "beat": "b4"
+      }
+    },
+    {
+      "id": "supernova",
+      "chapter": "c01",
+      "name": "Siêu tân tinh",
+      "nick": "Tinh vân Con Cua",
+      "kind": "event",
+      "visual": {
+        "type": "image",
+        "asset": "c01/crab_nebula"
+      },
+      "era": "Người xưa thấy nó nổ năm 1054",
+      "where": "Chòm Kim Ngưu, cách khoảng 6.500 năm ánh sáng",
+      "facts": [
+        "Có thể sáng ngang cả một thiên hà trong nhiều tuần.",
+        "Năm 1054, người xưa thấy nó sáng cả ban ngày.",
+        "Ở giữa có một sao neutron quay khoảng 30 vòng mỗi giây."
+      ],
+      "say": "Siêu tân tinh. Tinh vân Con Cua. Người xưa thấy nó nổ năm một nghìn không trăm năm mươi bốn. Có thể sáng ngang cả một thiên hà trong nhiều tuần. Năm một nghìn không trăm năm mươi bốn, người xưa thấy nó sáng cả ban ngày. Ở giữa có một sao nơ-tron quay khoảng ba mươi vòng mỗi giây.",
+      "unlock": {
+        "scene": "c01s05",
+        "beat": "b3"
+      }
+    },
+    {
+      "id": "neutron_star",
+      "chapter": "c01",
+      "name": "Sao neutron",
+      "nick": "Hòn bi siêu nặng",
+      "kind": "concept",
+      "visual": {
+        "type": "scene",
+        "scene": "c01s05",
+        "beat": "b4",
+        "t": 4.8
+      },
+      "era": "Vẫn đang có trong vũ trụ hôm nay",
+      "where": "Lõi còn lại sau một siêu tân tinh",
+      "facts": [
+        "Chỉ rộng khoảng 20 km, cỡ một thành phố.",
+        "Một thìa nhỏ chất của nó nặng hơn cả một ngọn núi.",
+        "Khi hai sao neutron va nhau, rất nhiều vàng được tạo ra."
+      ],
+      "say": "Sao nơ-tron. Hòn bi siêu nặng. Vẫn đang có trong vũ trụ hôm nay. Chỉ rộng khoảng hai mươi ki-lô-mét, cỡ một thành phố. Một thìa nhỏ chất của nó nặng hơn cả một ngọn núi. Khi hai sao nơ-tron va nhau, rất nhiều vàng được tạo ra.",
+      "unlock": {
+        "scene": "c01s05",
+        "beat": "b4"
+      }
+    },
+    {
+      "id": "stardust",
+      "chapter": "c01",
+      "name": "Bụi sao",
+      "nick": "Chính là em!",
+      "kind": "concept",
+      "visual": {
+        "type": "scene",
+        "scene": "c01s05",
+        "beat": "b5",
+        "t": 10.5
+      },
+      "era": "Hàng tỷ năm trước đến nay",
+      "where": "Trong Mặt Trời, Trái Đất và cơ thể em",
+      "facts": [
+        "Hydro trong cơ thể em có từ thời Vụ Nổ Lớn.",
+        "Cacbon, oxy, canxi và sắt được nấu trong các ngôi sao.",
+        "Người lớn có khoảng 4 gam sắt, đủ làm một chiếc đinh nhỏ."
+      ],
+      "say": "Bụi sao. Chính là em! Hàng tỷ năm trước đến nay. Hi-đrô trong cơ thể em có từ thời Vụ Nổ Lớn. Cacbon, oxy, canxi và sắt được nấu trong các ngôi sao. Người lớn có khoảng bốn gam sắt, đủ làm một chiếc đinh nhỏ.",
+      "unlock": {
+        "scene": "c01s05",
+        "beat": "b5"
+      }
+    },
+    {
+      "id": "jwst",
+      "chapter": "c01",
+      "name": "Kính viễn vọng James Webb",
+      "nick": "Mắt thần săn sao",
+      "kind": "object",
+      "visual": {
+        "type": "image",
+        "asset": "c01/jwst"
+      },
+      "era": "Phóng lên ngày 25/12/2021",
+      "where": "Cách Trái Đất khoảng 1,5 triệu km",
+      "facts": [
+        "Gương chính rộng 6,5 mét, ghép từ 18 mảnh mạ vàng.",
+        "Tấm che nắng to bằng một sân quần vợt.",
+        "Nó nhìn bằng ánh sáng hồng ngoại, thứ ánh sáng mắt ta không thấy."
+      ],
+      "say": "Kính viễn vọng Giêm Ốp. Mắt thần săn sao. Phóng lên ngày hai mươi lăm tháng mười hai năm hai nghìn không trăm hai mươi mốt. Gương chính rộng sáu phẩy năm mét, ghép từ mười tám mảnh mạ vàng. Tấm che nắng to bằng một sân quần vợt. Nó nhìn bằng ánh sáng hồng ngoại, thứ ánh sáng mắt ta không thấy.",
+      "unlock": {
+        "scene": "c01s03x3",
+        "beat": "b3"
+      }
+    },
+    {
+      "id": "pangea",
+      "chapter": "c05",
+      "name": "Pangea",
+      "nick": "Siêu lục địa",
+      "kind": "place",
+      "visual": {
+        "type": "scene",
+        "scene": "c05s01",
+        "beat": "b1",
+        "t": 9.0
+      },
+      "era": "Khoảng 335–175 triệu năm trước",
+      "where": "Cả Trái Đất: mọi châu lục dính liền",
+      "facts": [
+        "Tên Pangea nghĩa là 'toàn bộ đất liền'.",
+        "Bờ biển Nam Mỹ và châu Phi khớp nhau như hai mảnh ghép.",
+        "Các châu lục vẫn trôi, chậm cỡ móng tay mọc."
+      ],
+      "say": "Pan-gê-a. Siêu lục địa. Khoảng ba trăm ba mươi lăm đến một trăm bảy mươi lăm triệu năm trước. Tên Pan-gê-a nghĩa là 'toàn bộ đất liền'. Bờ biển Nam Mỹ và châu Phi khớp nhau như hai mảnh ghép. Các châu lục vẫn trôi, chậm cỡ móng tay mọc.",
+      "unlock": {
+        "scene": "c05s01",
+        "beat": "b1"
+      }
+    },
+    {
+      "id": "herrerasaurus",
+      "chapter": "c05",
+      "name": "Herrerasaurus",
+      "nick": "Thợ săn thời đầu",
+      "kind": "dinosaur",
+      "visual": {
+        "type": "image",
+        "asset": "c05/eoraptor"
+      },
+      "era": "Khoảng 231 triệu năm trước",
+      "where": "Argentina (Nam Mỹ)",
+      "diet": "Ăn thịt",
+      "size": {
+        "lengthM": 4,
+        "massKg": 250
+      },
+      "facts": [
+        "Được đặt theo tên người chăn dê tìm ra nó năm 1959.",
+        "Chạy bằng hai chân sau, dài cỡ một chiếc ô tô.",
+        "Là một trong những khủng long cổ nhất từng được tìm thấy."
+      ],
+      "say": "Hê-rê-ra-xô-rớt. Thợ săn thời đầu. Khoảng hai trăm ba mươi mốt triệu năm trước. Được đặt theo tên người chăn dê tìm ra nó năm một nghìn chín trăm năm mươi chín. Chạy bằng hai chân sau, dài cỡ một chiếc ô tô. Là một trong những khủng long cổ nhất từng được tìm thấy.",
+      "unlock": {
+        "scene": "c05s01",
+        "beat": "b2"
+      }
+    },
+    {
+      "id": "coelophysis",
+      "chapter": "c05",
+      "name": "Coelophysis",
+      "nick": "Khủng long du hành vũ trụ",
+      "kind": "dinosaur",
+      "visual": {
+        "type": "image",
+        "asset": "c05/coelophysis"
+      },
+      "era": "Khoảng 215–200 triệu năm trước",
+      "where": "Bắc Mỹ (bang New Mexico, Mỹ)",
+      "diet": "Ăn thịt (con vật nhỏ)",
+      "size": {
+        "lengthM": 3,
+        "massKg": 20
+      },
+      "facts": [
+        "Xương rỗng nên rất nhẹ, chỉ khoảng 20 kg.",
+        "Người ta tìm thấy hàng trăm bộ xương ở cùng một chỗ.",
+        "Năm 1998, một hộp sọ Coelophysis đã bay lên vũ trụ!"
+      ],
+      "say": "Xê-lô-phi-xít. Khủng long du hành vũ trụ. Khoảng hai trăm mười lăm đến hai trăm triệu năm trước. Xương rỗng nên rất nhẹ, chỉ khoảng hai mươi ki-lô-gam. Người ta tìm thấy hàng trăm bộ xương ở cùng một chỗ. Năm một nghìn chín trăm chín mươi tám, một hộp sọ Xê-lô-phi-xít đã bay lên vũ trụ!",
+      "unlock": {
+        "scene": "c05s01",
+        "beat": "b3"
+      }
+    },
+    {
+      "id": "brachiosaurus",
+      "chapter": "c05",
+      "name": "Brachiosaurus",
+      "nick": "Hươu cao cổ khổng lồ",
+      "kind": "dinosaur",
+      "visual": {
+        "type": "image",
+        "asset": "c05/brachiosaurus"
+      },
+      "era": "Khoảng 154–150 triệu năm trước",
+      "where": "Bắc Mỹ",
+      "diet": "Ăn thực vật (lá cây cao)",
+      "size": {
+        "lengthM": 22,
+        "heightM": 13,
+        "massKg": 40000
+      },
+      "facts": [
+        "Khi ngẩng cổ, đầu cao khoảng 13 mét, bằng tòa nhà 4 tầng.",
+        "Tên nó nghĩa là 'thằn lằn cánh tay' vì chân trước dài hơn chân sau.",
+        "Xương có nhiều lỗ khí nên nhẹ hơn ta tưởng."
+      ],
+      "say": "Bra-ki-ô-sau-rớt. Hươu cao cổ khổng lồ. Khoảng một trăm năm mươi bốn đến một trăm năm mươi triệu năm trước. Khi ngẩng cổ, đầu cao khoảng mười ba mét, bằng tòa nhà bốn tầng. Tên nó nghĩa là 'thằn lằn cánh tay' vì chân trước dài hơn chân sau. Xương có nhiều lỗ khí nên nhẹ hơn ta tưởng.",
+      "unlock": {
+        "scene": "c05s02",
+        "beat": "b2"
+      }
+    },
+    {
+      "id": "stegosaurus",
+      "chapter": "c05",
+      "name": "Stegosaurus",
+      "nick": "Lưng gắn tấm xương",
+      "kind": "dinosaur",
+      "visual": {
+        "type": "image",
+        "asset": "c05/stegosaurus"
+      },
+      "era": "Khoảng 155–150 triệu năm trước",
+      "where": "Bắc Mỹ (và Bồ Đào Nha)",
+      "diet": "Ăn thực vật thấp",
+      "size": {
+        "lengthM": 9,
+        "heightM": 4,
+        "massKg": 5000
+      },
+      "facts": [
+        "Có khoảng 17 tấm xương xếp hai hàng so le trên lưng.",
+        "Bộ gai đuôi được đặt tên theo một tranh vui năm 1982.",
+        "Một chiếc xương đuôi Allosaurus có lỗ tròn khớp vừa khít với gai đuôi của nó."
+      ],
+      "say": "Stê-gô-sau-rớt. Lưng gắn tấm xương. Khoảng một trăm năm mươi lăm đến một trăm năm mươi triệu năm trước. Có khoảng mười bảy tấm xương xếp hai hàng so le trên lưng. Bộ gai đuôi được đặt tên theo một tranh vui năm một nghìn chín trăm tám mươi hai. Một chiếc xương đuôi A-lô-sau-rớt có lỗ tròn khớp vừa khít với gai đuôi của nó.",
+      "unlock": {
+        "scene": "c05s02",
+        "beat": "b3"
+      }
+    },
+    {
+      "id": "allosaurus",
+      "chapter": "c05",
+      "name": "Allosaurus",
+      "nick": "Thợ săn kỷ Jura",
+      "kind": "dinosaur",
+      "visual": {
+        "type": "image",
+        "asset": "c05/allosaurus"
+      },
+      "era": "Khoảng 155–145 triệu năm trước",
+      "where": "Bắc Mỹ (và Bồ Đào Nha)",
+      "diet": "Ăn thịt",
+      "size": {
+        "lengthM": 8.5,
+        "massKg": 2000
+      },
+      "facts": [
+        "Răng có răng cưa như dao cắt bánh mì.",
+        "Răng rụng thì có răng mới mọc thay.",
+        "Một mỏ đá ở Mỹ có xương của ít nhất 46 con Allosaurus."
+      ],
+      "say": "A-lô-sau-rớt. Thợ săn kỷ Giu-ra. Khoảng một trăm năm mươi lăm đến một trăm bốn mươi lăm triệu năm trước. Răng có răng cưa như dao cắt bánh mì. Răng rụng thì có răng mới mọc thay. Một mỏ đá ở Mỹ có xương của ít nhất bốn mươi sáu con A-lô-sau-rớt.",
+      "unlock": {
+        "scene": "c05s02",
+        "beat": "b4"
+      }
+    },
+    {
+      "id": "pteranodon",
+      "chapter": "c05",
+      "name": "Pteranodon",
+      "nick": "Cánh không răng",
+      "kind": "pterosaur",
+      "visual": {
+        "type": "image",
+        "asset": "c05/pteranodon"
+      },
+      "era": "Khoảng 86–84 triệu năm trước",
+      "where": "Bắc Mỹ (trên một biển cổ)",
+      "diet": "Ăn cá",
+      "size": {
+        "wingspanM": 6
+      },
+      "facts": [
+        "Đôi cánh là lớp da căng trên một ngón tay rất dài.",
+        "Tên nó nghĩa là 'cánh không răng': mỏ không có răng.",
+        "Là bò sát biết bay, không phải khủng long."
+      ],
+      "say": "Tê-ra-nô-đôn. Cánh không răng. Khoảng tám mươi sáu đến tám mươi bốn triệu năm trước. Đôi cánh là lớp da căng trên một ngón tay rất dài. Tên nó nghĩa là 'cánh không răng': mỏ không có răng. Là bò sát biết bay, không phải khủng long.",
+      "unlock": {
+        "scene": "c05s03",
+        "beat": "b1"
+      }
+    },
+    {
+      "id": "ichthyosaurus",
+      "chapter": "c05",
+      "name": "Ichthyosaurus",
+      "nick": "Thằn lằn cá",
+      "kind": "marine",
+      "visual": {
+        "type": "image",
+        "asset": "c05/ichthyosaurus"
+      },
+      "era": "Khoảng 200–190 triệu năm trước",
+      "where": "Biển cổ ở châu Âu (nước Anh)",
+      "diet": "Ăn cá và mực cổ",
+      "size": {
+        "lengthM": 3
+      },
+      "facts": [
+        "Mẹ đẻ con ngay dưới nước, giống cá heo.",
+        "Một số loài họ hàng có mắt to cỡ cái đĩa.",
+        "Cô bé Mary Anning cùng anh trai tìm ra một bộ xương năm 1811–1812."
+      ],
+      "say": "Ích-ti-ô-sau-rớt. Thằn lằn cá. Khoảng hai trăm đến một trăm chín mươi triệu năm trước. Mẹ đẻ con ngay dưới nước, giống cá heo. Một số loài họ hàng có mắt to cỡ cái đĩa. Cô bé Me-ri A-ninh cùng anh trai tìm ra một bộ xương năm một nghìn tám trăm mười một đến một nghìn tám trăm mười hai.",
+      "unlock": {
+        "scene": "c05s03",
+        "beat": "b2"
+      }
+    },
+    {
+      "id": "elasmosaurus",
+      "chapter": "c05",
+      "name": "Elasmosaurus",
+      "nick": "Cổ dài dưới biển",
+      "kind": "marine",
+      "visual": {
+        "type": "image",
+        "asset": "c05/elasmosaurus"
+      },
+      "era": "Khoảng 80 triệu năm trước",
+      "where": "Biển cổ giữa Bắc Mỹ",
+      "diet": "Ăn cá",
+      "size": {
+        "lengthM": 10.3,
+        "massKg": 2000
+      },
+      "facts": [
+        "Riêng cái cổ đã dài khoảng 7 mét.",
+        "Nó chèo bốn chân như bốn mái chèo.",
+        "Lần đầu dựng xương, một nhà khoa học đã gắn nhầm đầu vào đuôi!"
+      ],
+      "say": "E-lát-mô-sau-rớt. Cổ dài dưới biển. Khoảng tám mươi triệu năm trước. Riêng cái cổ đã dài khoảng bảy mét. Nó chèo bốn chân như bốn mái chèo. Lần đầu dựng xương, một nhà khoa học đã gắn nhầm đầu vào đuôi!",
+      "unlock": {
+        "scene": "c05s03",
+        "beat": "b3"
+      }
+    },
+    {
+      "id": "mosasaurus",
+      "chapter": "c05",
+      "name": "Mosasaurus",
+      "nick": "Thằn lằn sông Meuse",
+      "kind": "marine",
+      "visual": {
+        "type": "image",
+        "asset": "c05/mosasaurus"
+      },
+      "era": "Khoảng 82–66 triệu năm trước",
+      "where": "Biển khắp thế giới (tìm thấy đầu tiên ở Hà Lan)",
+      "diet": "Ăn thịt (cá, rùa, bò sát biển)",
+      "size": {
+        "lengthM": 12
+      },
+      "facts": [
+        "Vòm miệng có thêm một hàng răng, giống loài rắn.",
+        "Nó phải ngoi lên mặt nước để thở như cá voi.",
+        "Là họ hàng xa của kỳ đà và rắn, không phải khủng long."
+      ],
+      "say": "Mô-za-sau-rớt. Thằn lằn sông Mơ-dơ. Khoảng tám mươi hai đến sáu mươi sáu triệu năm trước. Vòm miệng có thêm một hàng răng, giống loài rắn. Nó phải ngoi lên mặt nước để thở như cá voi. Là họ hàng xa của kỳ đà và rắn, không phải khủng long.",
+      "unlock": {
+        "scene": "c05s03",
+        "beat": "b4"
+      }
+    },
+    {
+      "id": "triceratops",
+      "chapter": "c05",
+      "name": "Triceratops",
+      "nick": "Mặt ba sừng",
+      "kind": "dinosaur",
+      "visual": {
+        "type": "image",
+        "asset": "c05/triceratops"
+      },
+      "era": "Khoảng 68–66 triệu năm trước",
+      "where": "Bắc Mỹ",
+      "diet": "Ăn thực vật",
+      "size": {
+        "lengthM": 9,
+        "heightM": 3,
+        "massKg": 8000
+      },
+      "facts": [
+        "Có thể có tới khoảng 800 chiếc răng, mọc thay liên tục.",
+        "Sừng trên mắt dài khoảng 1 mét.",
+        "Năm 1887, sừng của nó từng bị tưởng là sừng bò rừng!"
+      ],
+      "say": "Tờ-rai-xe-ra-tóp. Mặt ba sừng. Khoảng sáu mươi tám đến sáu mươi sáu triệu năm trước. Có thể có tới khoảng tám trăm chiếc răng, mọc thay liên tục. Sừng trên mắt dài khoảng một mét. Năm một nghìn tám trăm tám mươi bảy, sừng của nó từng bị tưởng là sừng bò rừng!",
+      "unlock": {
+        "scene": "c05s04",
+        "beat": "b1"
+      }
+    },
+    {
+      "id": "trex",
+      "chapter": "c05",
+      "name": "Tyrannosaurus rex",
+      "nick": "Bạo chúa T-rex",
+      "kind": "dinosaur",
+      "visual": {
+        "type": "image",
+        "asset": "c05/tyrannosaurus"
+      },
+      "era": "68–66 triệu năm trước",
+      "where": "Bắc Mỹ",
+      "diet": "Ăn thịt",
+      "size": {
+        "lengthM": 12,
+        "heightM": 4,
+        "massKg": 8500
+      },
+      "facts": [
+        "Răng to cỡ quả chuối.",
+        "Cú cắn mạnh nhất trong các loài vật trên cạn mà ta biết.",
+        "Cánh tay chỉ dài khoảng 1 mét và có 2 ngón."
+      ],
+      "say": "Ti-ran-nô-sau-rớt Réc. Bạo chúa Ti-réc. Sáu mươi tám đến sáu mươi sáu triệu năm trước. Răng to cỡ quả chuối. Cú cắn mạnh nhất trong các loài vật trên cạn mà ta biết. Cánh tay chỉ dài khoảng một mét và có hai ngón.",
+      "unlock": {
+        "scene": "c05s04",
+        "beat": "b2"
+      }
+    },
+    {
+      "id": "velociraptor",
+      "chapter": "c05",
+      "name": "Velociraptor",
+      "nick": "Gà tây có móng vuốt",
+      "kind": "dinosaur",
+      "visual": {
+        "type": "image",
+        "asset": "c05/velociraptor"
+      },
+      "era": "Khoảng 75–71 triệu năm trước",
+      "where": "Mông Cổ (châu Á)",
+      "diet": "Ăn thịt (con vật nhỏ)",
+      "size": {
+        "lengthM": 1.8,
+        "heightM": 0.5,
+        "massKg": 15
+      },
+      "facts": [
+        "Chỉ to cỡ con gà tây.",
+        "Xương tay có những nốt nhỏ nơi lông vũ mọc ra.",
+        "Mỗi chân có một móng vuốt cong thật to."
+      ],
+      "say": "Ve-lô-xi-rap-tơ. Gà tây có móng vuốt. Khoảng bảy mươi lăm đến bảy mươi mốt triệu năm trước. Chỉ to cỡ con gà tây. Xương tay có những nốt nhỏ nơi lông vũ mọc ra. Mỗi chân có một móng vuốt cong thật to.",
+      "unlock": {
+        "scene": "c05s05",
+        "beat": "b1"
+      }
+    },
+    {
+      "id": "archaeopteryx",
+      "chapter": "c05",
+      "name": "Archaeopteryx",
+      "nick": "Chim cổ có răng",
+      "kind": "bird",
+      "visual": {
+        "type": "image",
+        "asset": "c05/archaeopteryx"
+      },
+      "era": "Khoảng 150 triệu năm trước",
+      "where": "Đức (châu Âu)",
+      "diet": "Ăn thịt (côn trùng, thằn lằn nhỏ)",
+      "size": {
+        "lengthM": 0.5,
+        "massKg": 1
+      },
+      "facts": [
+        "To cỡ con quạ.",
+        "Có lông vũ, nhưng miệng có răng và đuôi dài có xương.",
+        "Cả thế giới mới tìm được khoảng một chục bộ xương."
+      ],
+      "say": "A-kê-óp-tê-rích. Chim cổ có răng. Khoảng một trăm năm mươi triệu năm trước. To cỡ con quạ. Có lông vũ, nhưng miệng có răng và đuôi dài có xương. Cả thế giới mới tìm được khoảng một chục bộ xương.",
+      "unlock": {
+        "scene": "c05s05",
+        "beat": "b2"
+      }
+    },
+    {
+      "id": "chicken",
+      "chapter": "c05",
+      "name": "Gà nhà",
+      "nick": "Khủng long thời nay",
+      "kind": "bird",
+      "visual": {
+        "type": "image",
+        "asset": "c05/chicken"
+      },
+      "era": "Ngày nay",
+      "where": "Khắp thế giới",
+      "diet": "Ăn tạp (hạt, sâu bọ)",
+      "size": {
+        "lengthM": 0.6,
+        "massKg": 2.5
+      },
+      "facts": [
+        "Chim là nhánh khủng long duy nhất còn sống.",
+        "Gà có xương chạc ba, giống họ hàng khủng long của nó.",
+        "Tổ tiên của gà nhà là gà rừng châu Á, có cả ở Việt Nam."
+      ],
+      "say": "Gà nhà. Khủng long thời nay. Ngày nay. Chim là nhánh khủng long duy nhất còn sống. Gà có xương chạc ba, giống họ hàng khủng long của nó. Tổ tiên của gà nhà là gà rừng châu Á, có cả ở Việt Nam.",
+      "unlock": {
+        "scene": "c05s05",
+        "beat": "b4"
+      }
+    },
+    {
+      "id": "chicxulub",
+      "chapter": "c05",
+      "name": "Thiên thạch Chicxulub",
+      "nick": "Hòn đá từ trời",
+      "kind": "event",
+      "visual": {
+        "type": "scene",
+        "scene": "c05s06",
+        "beat": "b2",
+        "t": 0.35
+      },
+      "era": "66 triệu năm trước",
+      "where": "Bán đảo Yucatán, Mexico",
+      "facts": [
+        "Rộng khoảng 10 km, cao hơn cả đỉnh Everest.",
+        "Để lại hố rộng khoảng 180 km, nay bị vùi dưới đất và biển.",
+        "Khoảng 3/4 số loài trên Trái Đất đã biến mất sau đó."
+      ],
+      "say": "Thiên thạch Chích-xu-lúp. Hòn đá từ trời. Sáu mươi sáu triệu năm trước. Rộng khoảng mười ki-lô-mét, cao hơn cả đỉnh Ê-vơ-rét. Để lại hố rộng khoảng một trăm tám mươi ki-lô-mét, nay bị vùi dưới đất và biển. Khoảng ba phần tư số loài trên Trái Đất đã biến mất sau đó.",
+      "unlock": {
+        "scene": "c05s06",
+        "beat": "b2"
+      }
+    },
+    {
+      "id": "small_mammal",
+      "chapter": "c05",
+      "name": "Thú nhỏ thời khủng long",
+      "nick": "Kẻ sống sót tí hon",
+      "kind": "mammal",
+      "visual": {
+        "type": "image",
+        "asset": "c05/small_mammal"
+      },
+      "era": "Sống cùng khủng long và vượt qua 66 triệu năm trước",
+      "where": "Nhiều châu lục",
+      "diet": "Ăn sâu bọ, hạt",
+      "size": {
+        "lengthM": 0.12,
+        "massKg": 0.05
+      },
+      "facts": [
+        "Chỉ to cỡ con chuột.",
+        "Trốn trong hang nên sống sót qua thảm họa.",
+        "Con cháu của thú có vú sau này thành voi, cá voi và cả con người."
+      ],
+      "say": "Thú nhỏ thời khủng long. Kẻ sống sót tí hon. Sống cùng khủng long và vượt qua sáu mươi sáu triệu năm trước. Chỉ to cỡ con chuột. Trốn trong hang nên sống sót qua thảm họa. Con cháu của thú có vú sau này thành voi, cá voi và cả con người.",
+      "unlock": {
+        "scene": "c05s06",
+        "beat": "b5"
+      }
+    },
+    {
+      "id": "sinosauropteryx",
+      "chapter": "c05",
+      "name": "Sinosauropteryx",
+      "nick": "Khủng long lông tơ đuôi sọc",
+      "kind": "dinosaur",
+      "visual": {
+        "type": "image",
+        "asset": "c05/sinosauropteryx"
+      },
+      "era": "Khoảng 124 triệu năm trước",
+      "where": "Liêu Ninh, Trung Quốc",
+      "diet": "Ăn thịt (thằn lằn, con vật nhỏ)",
+      "size": {
+        "lengthM": 1,
+        "massKg": 0.6
+      },
+      "facts": [
+        "Khủng long đầu tiên được tìm thấy có lông tơ (năm 1996).",
+        "Lông màu nâu cam, đuôi có sọc như gấu mèo.",
+        "Nó không biết bay: lông có lẽ giúp giữ ấm và làm đẹp."
+      ],
+      "say": "Xi-nô-xau-róp-tê-rích. Khủng long lông tơ đuôi sọc. Khoảng một trăm hai mươi bốn triệu năm trước. Khủng long đầu tiên được tìm thấy có lông tơ (năm một nghìn chín trăm chín mươi sáu). Lông màu nâu cam, đuôi có sọc như gấu mèo. Nó không biết bay: lông có lẽ giúp giữ ấm và làm đẹp.",
+      "unlock": {
+        "scene": "c05s05x1",
+        "beat": "b3"
+      }
+    },
+    {
+      "id": "oviraptor",
+      "chapter": "c05",
+      "name": "Oviraptor",
+      "nick": "Kẻ trộm trứng bị oan",
+      "kind": "dinosaur",
+      "visual": {
+        "type": "image",
+        "asset": "c05/oviraptor"
+      },
+      "era": "Khoảng 75 triệu năm trước",
+      "where": "Sa mạc Gobi, Mông Cổ",
+      "diet": "Có lẽ ăn tạp",
+      "size": {
+        "lengthM": 1.6,
+        "massKg": 35
+      },
+      "facts": [
+        "Tên nó nghĩa là 'kẻ trộm trứng', nhưng thật ra nó không trộm.",
+        "Họ hàng của nó được tìm thấy đang ấp trứng như gà mẹ.",
+        "Miệng là chiếc mỏ không có răng."
+      ],
+      "say": "Ô-vi-ráp-tơ. Kẻ trộm trứng bị oan. Khoảng bảy mươi lăm triệu năm trước. Tên nó nghĩa là 'kẻ trộm trứng', nhưng thật ra nó không trộm. Họ hàng của nó được tìm thấy đang ấp trứng như gà mẹ. Miệng là chiếc mỏ không có răng.",
+      "unlock": {
+        "scene": "c05s05x3",
+        "beat": "b3"
+      }
+    },
+    {
+      "id": "pham_tuan",
+      "chapter": "c11",
+      "name": "Phạm Tuân",
+      "nick": "Người Việt Nam đầu tiên bay vào vũ trụ",
+      "kind": "event",
+      "visual": {
+        "type": "image",
+        "asset": "c11/pham_tuan"
+      },
+      "era": "Năm 1980",
+      "where": "Quanh Trái Đất, trên tàu Soyuz 37",
+      "facts": [
+        "Ngày 23 tháng 7 năm 1980, chú bay lên cùng một phi hành gia Liên Xô trên tàu Soyuz 37.",
+        "Chú là người Việt Nam đầu tiên và cũng là người châu Á đầu tiên bay vào vũ trụ.",
+        "Chuyến bay kéo dài gần tám ngày. Trên trạm vũ trụ, chú làm các thí nghiệm khoa học."
+      ],
+      "say": "Phạm Tuân. Người Việt Nam đầu tiên bay vào vũ trụ. Năm một nghìn chín trăm tám mươi. Ngày hai mươi ba tháng bảy năm một nghìn chín trăm tám mươi, chú bay lên cùng một phi hành gia Liên Xô trên tàu Xô-yút ba mươi bảy. Chú là người Việt Nam đầu tiên và cũng là người châu Á đầu tiên bay vào vũ trụ. Chuyến bay kéo dài gần tám ngày. Trên trạm vũ trụ, chú làm các thí nghiệm khoa học.",
+      "unlock": {
+        "scene": "c11s03",
+        "beat": "b5"
+      }
+    }
+  ]
+}

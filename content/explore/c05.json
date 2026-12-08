@@ -1,0 +1,478 @@
+{
+  "chapter": "c05",
+  "title": "Thời khủng long",
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "-8%",
+  "scenes": [
+    {
+      "id": "c05s01x1",
+      "parent": "c05s01",
+      "title": "Thung lũng Mặt Trăng và Herrerasaurus",
+      "icon": "🌙",
+      "target": "herrerasaurus",
+      "cards": [
+        "herrerasaurus"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Thung lũng Ischigualasto ở Argentina được gọi là Thung lũng Mặt Trăng, vì đá xám đỏ lởm chởm như trên Mặt Trăng. Năm 1959, bác chăn dê Victorino Herrera dắt đàn dê đi qua và thấy một mẩu xương nhô ra khỏi đá. Bác đã tìm ra một khủng long cổ xưa!",
+          "say": "Thung lũng Ít-chi-goa-lát-tô ở Ác-hen-ti-na được gọi là Thung lũng Mặt Trăng, vì đá xám đỏ lởm chởm như trên Mặt Trăng. Năm một nghìn chín trăm năm mươi chín, bác chăn dê Vích-tô-ri-nô Ê-rê-ra dắt đàn dê đi qua và thấy một mẩu xương nhô ra khỏi đá. Bác đã tìm ra một khủng long cổ xưa!"
+        },
+        {
+          "id": "b2",
+          "text": "Làm sao biết nó sống cách đây bao lâu? Trong vách đá có những dải tro núi lửa mỏng. Các nhà khoa học đo tro và biết được khoảng 231 triệu năm. Từng chiếc xương ghép lại thành bộ xương Herrerasaurus. Em có biết không? Tên của nó được đặt theo tên bác chăn dê đấy!",
+          "say": "Làm sao biết nó sống cách đây bao lâu? Trong vách đá có những dải tro núi lửa mỏng. Các nhà khoa học đo tro và biết được khoảng hai trăm ba mươi mốt triệu năm. Từng chiếc xương ghép lại thành bộ xương Hê-rê-ra-xô-rớt. Em có biết không? Tên của nó được đặt theo tên bác chăn dê đấy!"
+        },
+        {
+          "id": "b3",
+          "text": "Hãy xếp hàng đo nào! Herrerasaurus dài khoảng 4 mét, dài hơn ba lần chiều cao của bạn nhỏ 1,2 mét này. Bên cạnh là Eoraptor bé xíu, chỉ dài khoảng 1 mét, được tìm thấy năm 1991, cũng ở thung lũng này. Hai trong những khủng long đầu tiên là hàng xóm của nhau đấy.",
+          "say": "Hãy xếp hàng đo nào! Hê-rê-ra-xô-rớt dài khoảng bốn mét, dài hơn ba lần chiều cao của bạn nhỏ một phẩy hai mét này. Bên cạnh là Ê-ô-ráp-tơ bé xíu, chỉ dài khoảng một mét, được tìm thấy năm một nghìn chín trăm chín mươi mốt, cũng ở thung lũng này. Hai trong những khủng long đầu tiên là hàng xóm của nhau đấy."
+        }
+      ]
+    },
+    {
+      "id": "c05s01x2",
+      "parent": "c05s01",
+      "title": "Coelophysis bay lên vũ trụ!",
+      "icon": "🚀",
+      "target": "coelophysis_pack",
+      "cards": [
+        "coelophysis"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Năm 1947, ở bang New Mexico của Mỹ, người ta đào một sườn đồi đá đỏ. Trong khối đá có rất nhiều bộ xương mảnh khảnh nằm chồng lên nhau, hàng trăm con Coelophysis! Các nhà khoa học cho rằng có thể một trận lũ đã đưa chúng đến và chôn cùng một chỗ.",
+          "say": "Năm một nghìn chín trăm bốn mươi bảy, ở bang Niu Mê-hi-cô của Mỹ, người ta đào một sườn đồi đá đỏ. Trong khối đá có rất nhiều bộ xương mảnh khảnh nằm chồng lên nhau, hàng trăm con Xê-lô-phi-xít! Các nhà khoa học cho rằng có thể một trận lũ đã đưa chúng đến và chôn cùng một chỗ."
+        },
+        {
+          "id": "b2",
+          "text": "Coelophysis dài khoảng 3 mét mà chỉ nặng khoảng 20 kg, có lẽ ngang một bạn 6 tuổi. Em có biết không? Xương nó rỗng như xương chim nên rất nhẹ. Nó còn có đôi mắt to để nhìn thấy con mồi nhỏ. Đặt lên cân, nó thăng bằng với một bạn nhỏ!",
+          "say": "Xê-lô-phi-xít dài khoảng ba mét mà chỉ nặng khoảng hai mươi ki-lô-gam, có lẽ ngang một bạn sáu tuổi. Em có biết không? Xương nó rỗng như xương chim nên rất nhẹ. Nó còn có đôi mắt to để nhìn thấy con mồi nhỏ. Đặt lên cân, nó thăng bằng với một bạn nhỏ!"
+        },
+        {
+          "id": "b3",
+          "text": "Năm 1998, một hộp sọ Coelophysis được đặt trong hộp lót êm và đưa lên tàu con thoi Endeavour. Nó bay cùng các nhà du hành tới trạm vũ trụ, trôi lơ lửng trong không trọng lực. Đây là khủng long thứ hai từng lên vũ trụ!",
+          "say": "Năm một nghìn chín trăm chín mươi tám, một hộp sọ Xê-lô-phi-xít được đặt trong hộp lót êm và đưa lên tàu con thoi En-đe-vơ. Nó bay cùng các nhà du hành tới trạm vũ trụ, trôi lơ lửng trong không trọng lực. Đây là khủng long thứ hai từng lên vũ trụ!"
+        }
+      ]
+    },
+    {
+      "id": "c05s01x3",
+      "parent": "c05s01",
+      "title": "Ghép hình Pangea",
+      "icon": "🧩",
+      "target": "pangea_map",
+      "cards": [
+        "pangea"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Em nhìn bản đồ thế giới này nhé. Hãy đẩy Nam Mỹ và châu Phi lại gần nhau. Khớp như hai mảnh ghép! Năm 1912, nhà khoa học Alfred Wegener nói rằng các châu lục từng dính liền, rồi trôi xa dần. Ông là một trong những người đầu tiên nghĩ ra điều ấy.",
+          "say": "Em nhìn bản đồ thế giới này nhé. Hãy đẩy Nam Mỹ và châu Phi lại gần nhau. Khớp như hai mảnh ghép! Năm một nghìn chín trăm mười hai, nhà khoa học An-phờ-rét Vê-ghê-nơ nói rằng các châu lục từng dính liền, rồi trôi xa dần. Ông là một trong những người đầu tiên nghĩ ra điều ấy."
+        },
+        {
+          "id": "b2",
+          "text": "Còn bằng chứng nữa. Mesosaurus, một loài bò sát nước nhỏ, có hóa thạch ở cả Brazil lẫn Nam Phi. Nó không thể bơi qua đại dương rộng lớn! Em có biết không? Khi ghép các châu lục lại, những hóa thạch cùng loại nằm thẳng hàng. Đó là bằng chứng để người ta tin vào Pangea.",
+          "say": "Còn bằng chứng nữa. Mê-dô-sau-rớt, một loài bò sát nước nhỏ, có hóa thạch ở cả Bra-xin lẫn Nam Phi. Nó không thể bơi qua đại dương rộng lớn! Em có biết không? Khi ghép các châu lục lại, những hóa thạch cùng loại nằm thẳng hàng. Đó là bằng chứng để người ta tin vào Pan-gê-a."
+        },
+        {
+          "id": "b3",
+          "text": "Các châu lục vẫn đang trôi! Đại Tây Dương rộng thêm khoảng 2 đến 3 cm mỗi năm, bằng tốc độ móng tay em mọc. Chậm vậy mà qua hàng trăm triệu năm, nó thành đại dương mênh mông. Biết đâu khoảng 200 triệu năm nữa, các châu lục lại ôm nhau thành một siêu lục địa mới.",
+          "say": "Các châu lục vẫn đang trôi! Đại Tây Dương rộng thêm khoảng hai đến ba xăng-ti-mét mỗi năm, bằng tốc độ móng tay em mọc. Chậm vậy mà qua hàng trăm triệu năm, nó thành đại dương mênh mông. Biết đâu khoảng hai trăm triệu năm nữa, các châu lục lại ôm nhau thành một siêu lục địa mới."
+        }
+      ]
+    },
+    {
+      "id": "c05s02x1",
+      "parent": "c05s02",
+      "title": "Brachiosaurus: cổ dài, chân trước dài",
+      "icon": "🦕",
+      "target": "brach",
+      "cards": [
+        "brachiosaurus"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Hãy đo chiều cao nào! Khi ngẩng cổ, đầu Brachiosaurus cao khoảng 13 mét. Một chú hươu cao cổ cao 5,5 mét. Chồng thêm một chú hươu nữa vẫn còn thấp hơn! Brachiosaurus cao bằng ngôi nhà 4 tầng, còn bạn nhỏ trông bé tí.",
+          "say": "Hãy đo chiều cao nào! Khi ngẩng cổ, đầu Bra-ki-ô-sau-rớt cao khoảng mười ba mét. Một chú hươu cao cổ cao năm phẩy năm mét. Chồng thêm một chú hươu nữa vẫn còn thấp hơn! Bra-ki-ô-sau-rớt cao bằng ngôi nhà bốn tầng, còn bạn nhỏ trông bé tí."
+        },
+        {
+          "id": "b2",
+          "text": "Cái cổ ấy có bao nhiêu đốt xương? Các loài cổ dài họ hàng của nó có khoảng 13 đốt cổ. Mỗi đốt dài gần 1 mét, hơn cả cánh tay em! Xương lại đầy lỗ khí như miếng bọt biển nên nhẹ. Em có biết không? Hươu cao cổ và cả em cũng chỉ có 7 đốt cổ thôi!",
+          "say": "Cái cổ ấy có bao nhiêu đốt xương? Các loài cổ dài họ hàng của nó có khoảng mười ba đốt cổ. Mỗi đốt dài gần một mét, hơn cả cánh tay em! Xương lại đầy lỗ khí như miếng bọt biển nên nhẹ. Em có biết không? Hươu cao cổ và cả em cũng chỉ có bảy đốt cổ thôi!"
+        },
+        {
+          "id": "b3",
+          "text": "Tên Brachiosaurus nghĩa là thằn lằn cánh tay, vì chân trước của nó dài hơn chân sau. Nó dùng cái đầu nhỏ, răng như bút chì, tuốt lá trên ngọn cây thông rồi nuốt luôn mà không nhai. Các nhà khoa học cho rằng một ngày nó có thể ăn hàng trăm ký lá!",
+          "say": "Tên Bra-ki-ô-sau-rớt nghĩa là thằn lằn cánh tay, vì chân trước của nó dài hơn chân sau. Nó dùng cái đầu nhỏ, răng như bút chì, tuốt lá trên ngọn cây thông rồi nuốt luôn mà không nhai. Các nhà khoa học cho rằng một ngày nó có thể ăn hàng trăm ký lá!"
+        }
+      ]
+    },
+    {
+      "id": "c05s02x2",
+      "parent": "c05s02",
+      "title": "Cái đuôi gai mang tên truyện cười",
+      "icon": "🛡️",
+      "target": "stegosaurus",
+      "cards": [
+        "stegosaurus"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Stegosaurus có khoảng 17 tấm xương xếp hai hàng so le trên lưng. Tấm cao nhất khoảng 60 cm. Tấm xương để làm gì? Các nhà khoa học cho rằng có lẽ để khoe với bạn bè, hoặc giúp cơ thể tỏa bớt nóng.",
+          "say": "Stê-gô-sau-rớt có khoảng mười bảy tấm xương xếp hai hàng so le trên lưng. Tấm cao nhất khoảng sáu mươi xăng-ti-mét. Tấm xương để làm gì? Các nhà khoa học cho rằng có lẽ để khoe với bạn bè, hoặc giúp cơ thể tỏa bớt nóng."
+        },
+        {
+          "id": "b2",
+          "text": "Bốn cái gai ở đuôi có tên riêng rất ngộ: thagomizer. Năm 1982, một bức tranh vui vẽ người tiền sử chỉ vào chiếc đuôi và đặt ra cái tên ấy. Em có biết không? Các nhà khoa học thấy vui quá nên dùng luôn tên ấy đến tận hôm nay!",
+          "say": "Bốn cái gai ở đuôi có tên riêng rất ngộ: tha-gô-mai-dơ. Năm một nghìn chín trăm tám mươi hai, một bức tranh vui vẽ người tiền sử chỉ vào chiếc đuôi và đặt ra cái tên ấy. Em có biết không? Các nhà khoa học thấy vui quá nên dùng luôn tên ấy đến tận hôm nay!"
+        },
+        {
+          "id": "b3",
+          "text": "Gai đuôi có phải vũ khí tự vệ thật không? Em hãy xem bằng chứng này. Người ta tìm thấy một chiếc xương đuôi Allosaurus có một lỗ tròn. Khi đặt mũi gai Stegosaurus vào, khớp vừa khít như mảnh ghép! Các nhà khoa học cho rằng gai đuôi dùng để tự vệ.",
+          "say": "Gai đuôi có phải vũ khí tự vệ thật không? Em hãy xem bằng chứng này. Người ta tìm thấy một chiếc xương đuôi A-lô-sau-rớt có một lỗ tròn. Khi đặt mũi gai Stê-gô-sau-rớt vào, khớp vừa khít như mảnh ghép! Các nhà khoa học cho rằng gai đuôi dùng để tự vệ."
+        }
+      ]
+    },
+    {
+      "id": "c05s02x3",
+      "parent": "c05s02",
+      "title": "Mỏ xương Allosaurus",
+      "icon": "⛏️",
+      "target": "allosaurus",
+      "cards": [
+        "allosaurus"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Ở bang Utah, nước Mỹ, có một mỏ đá khổng lồ trên sườn đồi. Các nhà khoa học đã đào lên hơn 12.000 chiếc xương, của ít nhất 46 con Allosaurus! Họ quét bụi bằng cọ, gõ nhẹ bằng cuốc nhỏ. Rồi họ bọc xương trong thạch cao trắng như bó bột, để chở đi cho an toàn.",
+          "say": "Ở bang Diu-ta, nước Mỹ, có một mỏ đá khổng lồ trên sườn đồi. Các nhà khoa học đã đào lên hơn mười hai nghìn chiếc xương, của ít nhất bốn mươi sáu con A-lô-sau-rớt! Họ quét bụi bằng cọ, gõ nhẹ bằng cuốc nhỏ. Rồi họ bọc xương trong thạch cao trắng như bó bột, để chở đi cho an toàn."
+        },
+        {
+          "id": "b2",
+          "text": "Hãy nhìn kỹ răng Allosaurus. Nó có răng cưa như dao cắt bánh mì! Em có biết không? Răng cũ rụng thì răng mới mọc lên thay. Allosaurus dài khoảng 8,5 mét và nặng khoảng 2 tấn. Cùng thời với nó còn có Stegosaurus và Brachiosaurus, làm hàng xóm của nhau.",
+          "say": "Hãy nhìn kỹ răng A-lô-sau-rớt. Nó có răng cưa như dao cắt bánh mì! Em có biết không? Răng cũ rụng thì răng mới mọc lên thay. A-lô-sau-rớt dài khoảng tám phẩy năm mét và nặng khoảng hai tấn. Cùng thời với nó còn có Stê-gô-sau-rớt và Bra-ki-ô-sau-rớt, làm hàng xóm của nhau."
+        }
+      ]
+    },
+    {
+      "id": "c05s03x1",
+      "parent": "c05s03",
+      "title": "Pteranodon: đôi cánh bằng da",
+      "icon": "🪁",
+      "target": "sky_flyers",
+      "cards": [
+        "pteranodon"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Cánh của Pteranodon không có lông. Nó là một lớp da mỏng căng ra như cánh diều! Cánh diều ấy bám vào ngón tay thứ tư, dài ra rất nhiều. Ba ngón tay nhỏ còn lại có móng vuốt, không dính vào cánh.",
+          "say": "Cánh của Tê-ra-nô-đôn không có lông. Nó là một lớp da mỏng căng ra như cánh diều! Cánh diều ấy bám vào ngón tay thứ tư, dài ra rất nhiều. Ba ngón tay nhỏ còn lại có móng vuốt, không dính vào cánh."
+        },
+        {
+          "id": "b2",
+          "text": "Pteranodon sà xuống mặt biển, hớp một con cá bằng chiếc mỏ không có răng. Tên của nó nghĩa là cánh không răng. Trên đầu có cái mào, mỗi con một khác. Em có biết không? Hóa thạch Pteranodon được tìm thấy ở giữa nước Mỹ, nơi xưa kia là biển!",
+          "say": "Tê-ra-nô-đôn sà xuống mặt biển, hớp một con cá bằng chiếc mỏ không có răng. Tên của nó nghĩa là cánh không răng. Trên đầu có cái mào, mỗi con một khác. Em có biết không? Hóa thạch Tê-ra-nô-đôn được tìm thấy ở giữa nước Mỹ, nơi xưa kia là biển!"
+        },
+        {
+          "id": "b3",
+          "text": "Họ hàng khổng lồ Quetzalcoatlus đáp xuống bên một chú hươu cao cổ. Nó đứng cao ngang chú hươu ấy! Sải cánh của nó dài khoảng 10 đến 11 mét, bằng một chiếc máy bay nhỏ. Cả hai đều là bò sát biết bay, không phải khủng long, cũng không phải tổ tiên của loài chim.",
+          "say": "Họ hàng khổng lồ Két-xan-cô-át-lớt đáp xuống bên một chú hươu cao cổ. Nó đứng cao ngang chú hươu ấy! Sải cánh của nó dài khoảng mười đến mười một mét, bằng một chiếc máy bay nhỏ. Cả hai đều là bò sát biết bay, không phải khủng long, cũng không phải tổ tiên của loài chim."
+        }
+      ]
+    },
+    {
+      "id": "c05s03x2",
+      "parent": "c05s03",
+      "title": "Mary Anning, cô bé săn hóa thạch",
+      "icon": "🐚",
+      "target": "ichthyosaurus_school",
+      "cards": [
+        "ichthyosaurus",
+        "elasmosaurus"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Em hãy phủi lớp đất đá đi nào! Dưới đó là vách đá ở thị trấn Lyme Regis, nước Anh, có bộ xương một con thằn lằn cá. Năm 1811, cô bé Mary Anning khoảng 12 tuổi cùng anh trai đã tìm ra nó. Cô mang giỏ và búa nhỏ đi nhặt hóa thạch bên bờ biển.",
+          "say": "Em hãy phủi lớp đất đá đi nào! Dưới đó là vách đá ở thị trấn Lai Ri-dịt, nước Anh, có bộ xương một con thằn lằn cá. Năm một nghìn tám trăm mười một, cô bé Me-ri A-ninh khoảng mười hai tuổi cùng anh trai đã tìm ra nó. Cô mang giỏ và búa nhỏ đi nhặt hóa thạch bên bờ biển."
+        },
+        {
+          "id": "b2",
+          "text": "Hãy nhìn hộp sọ Ichthyosaurus. Quanh mắt có một vòng xương. Em có biết không? Một số loài họ hàng của nó có mắt to cỡ cái đĩa ăn cơm! Đôi mắt to giúp chúng nhìn thấy trong nước tối, nơi chỉ có chút ánh sáng ít ỏi.",
+          "say": "Hãy nhìn hộp sọ Ích-ti-ô-sau-rớt. Quanh mắt có một vòng xương. Em có biết không? Một số loài họ hàng của nó có mắt to cỡ cái đĩa ăn cơm! Đôi mắt to giúp chúng nhìn thấy trong nước tối, nơi chỉ có chút ánh sáng ít ỏi."
+        },
+        {
+          "id": "b3",
+          "text": "Năm 1823, Mary tìm thấy cả một bộ xương thằn lằn cổ rắn. Mọi người ghép từng chiếc xương lại. Nhiều học giả thời ấy nhìn thấy và lắc đầu: có thật không? Nhưng rồi họ gật đầu. Đó là bộ xương thằn lằn cổ rắn hoàn chỉnh đầu tiên được biết đến.",
+          "say": "Năm một nghìn tám trăm hai mươi ba, Me-ri tìm thấy cả một bộ xương thằn lằn cổ rắn. Mọi người ghép từng chiếc xương lại. Nhiều học giả thời ấy nhìn thấy và lắc đầu: có thật không? Nhưng rồi họ gật đầu. Đó là bộ xương thằn lằn cổ rắn hoàn chỉnh đầu tiên được biết đến."
+        }
+      ]
+    },
+    {
+      "id": "c05s03x3",
+      "parent": "c05s03",
+      "title": "Quái vật dưới mỏ đá phấn",
+      "icon": "🦎",
+      "target": "mosasaurus",
+      "cards": [
+        "mosasaurus"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Hơn 200 năm trước, thợ mỏ thắp đèn đào trong hầm đá phấn gần thị trấn Maastricht ở Hà Lan. Họ tìm thấy một chiếc hàm khổng lồ, dài hơn 1 mét. Em có biết không? Nhờ nó, mọi người hiểu rằng loài vật có thể biến mất. Nó được đặt tên Mosasaurus, nghĩa là thằn lằn sông Meuse.",
+          "say": "Hơn hai trăm năm trước, thợ mỏ thắp đèn đào trong hầm đá phấn gần thị trấn Ma-xtríc ở Hà Lan. Họ tìm thấy một chiếc hàm khổng lồ, dài hơn một mét. Em có biết không? Nhờ nó, mọi người hiểu rằng loài vật có thể biến mất. Nó được đặt tên Mô-za-sau-rớt, nghĩa là thằn lằn sông Mơ-dơ."
+        },
+        {
+          "id": "b2",
+          "text": "Ở vòm miệng Mosasaurus có thêm một hàng răng nữa, giống loài rắn. Nó phải ngoi lên mặt nước để thở bằng phổi như cá voi. Đuôi nó có lẽ có vây. Nó dài khoảng 12 mét, có thể hơn, cỡ một chiếc xe buýt. Nó là họ hàng xa của kỳ đà, không phải khủng long.",
+          "say": "Ở vòm miệng Mô-za-sau-rớt có thêm một hàng răng nữa, giống loài rắn. Nó phải ngoi lên mặt nước để thở bằng phổi như cá voi. Đuôi nó có lẽ có vây. Nó dài khoảng mười hai mét, có thể hơn, cỡ một chiếc xe buýt. Nó là họ hàng xa của kỳ đà, không phải khủng long."
+        }
+      ]
+    },
+    {
+      "id": "c05s04x1",
+      "parent": "c05s04",
+      "title": "Sue – bộ xương T-rex nổi tiếng nhất",
+      "icon": "🦴",
+      "target": "trex",
+      "cards": [
+        "trex"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Em hãy đào lớp cát đi nào! Dưới đó là vách đá nắng cháy ở bang Nam Dakota, nước Mỹ, có hộp sọ và xương sống khổng lồ. Năm 1990, bà Sue Hendrickson đã tìm ra bộ xương T-rex này. Vì thế người ta đặt tên cho nó là Sue.",
+          "say": "Em hãy đào lớp cát đi nào! Dưới đó là vách đá nắng cháy ở bang Nam Đa-cô-ta, nước Mỹ, có hộp sọ và xương sống khổng lồ. Năm một nghìn chín trăm chín mươi, bà Su Hen-đríc-xơn đã tìm ra bộ xương Ti-réc này. Vì thế người ta đặt tên cho nó là Su."
+        },
+        {
+          "id": "b2",
+          "text": "Sue có những con số thật đặc biệt. Khoảng 90% bộ xương còn nguyên. Hộp sọ dài gần 1,5 mét, dài hơn cả bạn nhỏ này! Cả thân dài khoảng 12,3 mét. Em có biết không? Sue sống được khoảng 28 năm.",
+          "say": "Su có những con số thật đặc biệt. Khoảng chín mươi phần trăm bộ xương còn nguyên. Hộp sọ dài gần một phẩy năm mét, dài hơn cả bạn nhỏ này! Cả thân dài khoảng mười hai phẩy ba mét. Em có biết không? Su sống được khoảng hai mươi tám năm."
+        },
+        {
+          "id": "b3",
+          "text": "Bây giờ Sue đứng trong một bảo tàng ở Chicago, nước Mỹ. Khách đến thăm ngẩng đầu nhìn lên. Hộp sọ thật của Sue nặng quá nên được đặt riêng trong tủ kính. Trên bộ xương dựng đứng là một hộp sọ bản sao nhẹ hơn. Em hãy ghé thăm nếu có dịp nhé!",
+          "say": "Bây giờ Su đứng trong một bảo tàng ở Si-ca-gô, nước Mỹ. Khách đến thăm ngẩng đầu nhìn lên. Hộp sọ thật của Su nặng quá nên được đặt riêng trong tủ kính. Trên bộ xương dựng đứng là một hộp sọ bản sao nhẹ hơn. Em hãy ghé thăm nếu có dịp nhé!"
+        }
+      ]
+    },
+    {
+      "id": "c05s04x2",
+      "parent": "c05s04",
+      "title": "Tay bé xíu, mũi siêu thính",
+      "icon": "👃",
+      "target": "trex_stage",
+      "cards": [
+        "trex"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Cánh tay T-rex chỉ dài khoảng 1 mét và có 2 ngón. Nghe bé tí, nhưng có lẽ rất khỏe, nâng nổi khoảng 200 kg! Nó không với tới miệng đâu, nên gãi mũi cũng không được. Tay dùng để làm gì thì chưa ai biết chắc. Em có biết không? Các nhà khoa học vẫn đang tìm hiểu đấy.",
+          "say": "Cánh tay Ti-réc chỉ dài khoảng một mét và có hai ngón. Nghe bé tí, nhưng có lẽ rất khỏe, nâng nổi khoảng hai trăm ki-lô-gam! Nó không với tới miệng đâu, nên gãi mũi cũng không được. Tay dùng để làm gì thì chưa ai biết chắc. Em có biết không? Các nhà khoa học vẫn đang tìm hiểu đấy."
+        },
+        {
+          "id": "b2",
+          "text": "T-rex có mũi cực thính, vì phần não ngửi mùi của nó rất lớn. Hai mắt nhìn thẳng ra phía trước nên đoán khoảng cách giỏi. Lúc mới nở, T-rex có thể có lớp lông tơ mịn. Tuổi thiếu niên, nó có thể lớn thêm khoảng 2 kg mỗi ngày, bằng một túi gạo nhỏ!",
+          "say": "Ti-réc có mũi cực thính, vì phần não ngửi mùi của nó rất lớn. Hai mắt nhìn thẳng ra phía trước nên đoán khoảng cách giỏi. Lúc mới nở, Ti-réc có thể có lớp lông tơ mịn. Tuổi thiếu niên, nó có thể lớn thêm khoảng hai ki-lô-gam mỗi ngày, bằng một túi gạo nhỏ!"
+        }
+      ]
+    },
+    {
+      "id": "c05s04x3",
+      "parent": "c05s04",
+      "title": "Triceratops và tám trăm chiếc răng",
+      "icon": "🦷",
+      "target": "triceratops_herd",
+      "cards": [
+        "triceratops"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Năm 1887, người ta tìm thấy hai chiếc sừng hóa thạch lớn, tưởng là sừng bò rừng khổng lồ! Nhưng khi tìm thêm xương, các nhà khoa học nhận ra đó là sừng Triceratops, con vật mặt ba sừng. Nhìn xem, bò rừng đổi thành Triceratops!",
+          "say": "Năm một nghìn tám trăm tám mươi bảy, người ta tìm thấy hai chiếc sừng hóa thạch lớn, tưởng là sừng bò rừng khổng lồ! Nhưng khi tìm thêm xương, các nhà khoa học nhận ra đó là sừng Tờ-rai-xe-ra-tóp, con vật mặt ba sừng. Nhìn xem, bò rừng đổi thành Tờ-rai-xe-ra-tóp!"
+        },
+        {
+          "id": "b2",
+          "text": "Triceratops có chiếc mỏ như mỏ vẹt để cắt cây dương xỉ. Phía sau là những hàng răng xếp chồng như băng chuyền. Răng mòn thì rụng, răng mới mọc lên thay. Em có biết không? Nó có thể có tới khoảng 800 chiếc răng, dù chỉ một ít răng được dùng cùng lúc.",
+          "say": "Tờ-rai-xe-ra-tóp có chiếc mỏ như mỏ vẹt để cắt cây dương xỉ. Phía sau là những hàng răng xếp chồng như băng chuyền. Răng mòn thì rụng, răng mới mọc lên thay. Em có biết không? Nó có thể có tới khoảng tám trăm chiếc răng, dù chỉ một ít răng được dùng cùng lúc."
+        },
+        {
+          "id": "b3",
+          "text": "Hai con Triceratops chạm sừng nhau và đẩy nhau như hai con trâu đang thi sức. Sừng trên mắt dài khoảng 1 mét, còn cái diềm cổ để khoe. Ở xa trong làn sương mờ còn có một bóng T-rex. Đúng vậy, Triceratops sống cùng thời, cùng nơi với T-rex.",
+          "say": "Hai con Tờ-rai-xe-ra-tóp chạm sừng nhau và đẩy nhau như hai con trâu đang thi sức. Sừng trên mắt dài khoảng một mét, còn cái diềm cổ để khoe. Ở xa trong làn sương mờ còn có một bóng Ti-réc. Đúng vậy, Tờ-rai-xe-ra-tóp sống cùng thời, cùng nơi với Ti-réc."
+        }
+      ]
+    },
+    {
+      "id": "c05s05x1",
+      "parent": "c05s05",
+      "title": "Lông vũ có trước khi biết bay",
+      "icon": "🪶",
+      "target": "velociraptor",
+      "cards": [
+        "velociraptor",
+        "sinosauropteryx"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Năm 1996, ở Liêu Ninh, Trung Quốc, một bác nông dân bổ đôi phiến đá như mở một cuốn sách. Bên trong có hình một khủng long nhỏ, quanh người có lớp lông tơ! Đó là Sinosauropteryx, dài khoảng 1 mét, khủng long có lông tơ đầu tiên được tìm thấy.",
+          "say": "Năm một nghìn chín trăm chín mươi sáu, ở Liêu Ninh, Trung Quốc, một bác nông dân bổ đôi phiến đá như mở một cuốn sách. Bên trong có hình một khủng long nhỏ, quanh người có lớp lông tơ! Đó là Xi-nô-xau-róp-tê-rích, dài khoảng một mét, khủng long có lông tơ đầu tiên được tìm thấy."
+        },
+        {
+          "id": "b2",
+          "text": "Soi lớp lông hóa thạch dưới kính hiển vi, các nhà khoa học thấy những hạt màu li ti. Em có biết không? Nhờ đó ta biết màu của khủng long! Sinosauropteryx lông nâu cam, đuôi sọc như đuôi gấu mèo. Còn Microraptor đen óng như quạ, ánh lên sắc cầu vồng.",
+          "say": "Soi lớp lông hóa thạch dưới kính hiển vi, các nhà khoa học thấy những hạt màu li ti. Em có biết không? Nhờ đó ta biết màu của khủng long! Xi-nô-xau-róp-tê-rích lông nâu cam, đuôi sọc như đuôi gấu mèo. Còn Mai-crô-rap-tơ đen óng như quạ, ánh lên sắc cầu vồng."
+        },
+        {
+          "id": "b3",
+          "text": "Lông vũ có trước khi khủng long biết bay. Lông có lẽ giữ ấm như áo phao, để khoe như đuôi công, và che cho trứng. Xương tay Velociraptor còn có những nốt nhỏ nơi lông bám. Ngay cả Yutyrannus, dài khoảng 9 mét, cũng có lông!",
+          "say": "Lông vũ có trước khi khủng long biết bay. Lông có lẽ giữ ấm như áo phao, để khoe như đuôi công, và che cho trứng. Xương tay Ve-lô-xi-rap-tơ còn có những nốt nhỏ nơi lông bám. Ngay cả Diu-ti-ran-nớt, dài khoảng chín mét, cũng có lông!"
+        }
+      ]
+    },
+    {
+      "id": "c05s05x2",
+      "parent": "c05s05",
+      "title": "Hòn đá giữ chú chim cổ",
+      "icon": "🪨",
+      "target": "archaeopteryx",
+      "cards": [
+        "archaeopteryx"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Em hãy phủi lớp bụi đá đi nào! Dưới bụi là một phiến đá vôi có bộ xương Archaeopteryx dang cánh. Nhìn kìa, từng chiếc lông vũ hiện lên và sáng dần! Đây là một trong những loài giống chim cổ nhất mà ta biết.",
+          "say": "Em hãy phủi lớp bụi đá đi nào! Dưới bụi là một phiến đá vôi có bộ xương A-kê-óp-tê-rích dang cánh. Nhìn kìa, từng chiếc lông vũ hiện lên và sáng dần! Đây là một trong những loài giống chim cổ nhất mà ta biết."
+        },
+        {
+          "id": "b2",
+          "text": "Cách đây khoảng 150 triệu năm, ở đầm nước nông gần Solnhofen, nước Đức, một Archaeopteryx lượn qua. Rồi bùn mịn lặng lẽ phủ lên, lớp này chồng lớp khác. Năm 1861, người ta tìm thấy một chiếc lông, rồi cả bộ xương. Chỉ 2 năm trước đó, ông Darwin vừa viết cuốn sách nổi tiếng về tiến hóa.",
+          "say": "Cách đây khoảng một trăm năm mươi triệu năm, ở đầm nước nông gần Dôn-hô-phen, nước Đức, một A-kê-óp-tê-rích lượn qua. Rồi bùn mịn lặng lẽ phủ lên, lớp này chồng lớp khác. Năm một nghìn tám trăm sáu mươi mốt, người ta tìm thấy một chiếc lông, rồi cả bộ xương. Chỉ hai năm trước đó, ông Đa-uyn vừa viết cuốn sách nổi tiếng về tiến hóa."
+        },
+        {
+          "id": "b3",
+          "text": "Archaeopteryx chỉ to cỡ con quạ, gần bằng một con gà, bé hơn bạn nhỏ rất nhiều. Em có biết không? Cả thế giới chỉ có khoảng một chục bộ xương như thế. Người ta kể rằng có một bộ từng được đổi lấy cả một con bò!",
+          "say": "A-kê-óp-tê-rích chỉ to cỡ con quạ, gần bằng một con gà, bé hơn bạn nhỏ rất nhiều. Em có biết không? Cả thế giới chỉ có khoảng một chục bộ xương như thế. Người ta kể rằng có một bộ từng được đổi lấy cả một con bò!"
+        }
+      ]
+    },
+    {
+      "id": "c05s05x3",
+      "parent": "c05s05",
+      "title": "Oviraptor bị oan",
+      "icon": "🥚",
+      "target": "hen",
+      "cards": [
+        "chicken",
+        "oviraptor"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Năm 1923, các nhà khoa học đi xe và lạc đà vào sa mạc Gobi ở Mông Cổ. Họ tìm thấy một bộ xương nằm trên ổ trứng khủng long. Họ nghĩ nó đang ăn trộm trứng, nên năm 1924 đặt tên là Oviraptor, nghĩa là kẻ trộm trứng!",
+          "say": "Năm một nghìn chín trăm hai mươi ba, các nhà khoa học đi xe và lạc đà vào sa mạc Gô-bi ở Mông Cổ. Họ tìm thấy một bộ xương nằm trên ổ trứng khủng long. Họ nghĩ nó đang ăn trộm trứng, nên năm một nghìn chín trăm hai mươi bốn đặt tên là Ô-vi-ráp-tơ, nghĩa là kẻ trộm trứng!"
+        },
+        {
+          "id": "b2",
+          "text": "Mấy chục năm sau, người ta tìm thấy bên trong một quả trứng cùng loại một khủng long con cuộn tròn. Rồi họ tìm thấy hóa thạch Citipati, họ hàng của Oviraptor. Nó ngồi trên tổ, dang tay che trứng như gà mẹ. Em có biết không? Nó không trộm trứng, mà đang ấp trứng của mình!",
+          "say": "Mấy chục năm sau, người ta tìm thấy bên trong một quả trứng cùng loại một khủng long con cuộn tròn. Rồi họ tìm thấy hóa thạch Xi-ti-pa-ti, họ hàng của Ô-vi-ráp-tơ. Nó ngồi trên tổ, dang tay che trứng như gà mẹ. Em có biết không? Nó không trộm trứng, mà đang ấp trứng của mình!"
+        },
+        {
+          "id": "b3",
+          "text": "Nhiều khủng long có điểm giống chim. Chúng có xương chạc ba như gà, xương rỗng và nhẹ, có loài mỏ không có răng. Có loài ngủ rúc đầu vào dưới cánh, như khủng long Mei long, nghĩa là rồng ngủ say. Nhiều loài chim ngày nay cũng ngủ như vậy!",
+          "say": "Nhiều khủng long có điểm giống chim. Chúng có xương chạc ba như gà, xương rỗng và nhẹ, có loài mỏ không có răng. Có loài ngủ rúc đầu vào dưới cánh, như khủng long Mây Long, nghĩa là rồng ngủ say. Nhiều loài chim ngày nay cũng ngủ như vậy!"
+        }
+      ]
+    },
+    {
+      "id": "c05s06x1",
+      "parent": "c05s06",
+      "title": "Thám tử tìm hố thiên thạch",
+      "icon": "🕵️",
+      "target": "crater_circle",
+      "cards": [
+        "chicxulub"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Em hãy phủi lớp tro đi nào! Dưới tro là vách đá ở Gubbio, nước Ý, có nhiều lớp đá, và ở giữa là một lằn mỏng sẫm màu. Năm 1980, hai cha con nhà Alvarez thấy lớp đất sét mỏng này đầy iridi. Iridi rất hiếm trên Trái Đất, nhưng có nhiều trong thiên thạch.",
+          "say": "Em hãy phủi lớp tro đi nào! Dưới tro là vách đá ở Gu-bi-ô, nước Ý, có nhiều lớp đá, và ở giữa là một lằn mỏng sẫm màu. Năm một nghìn chín trăm tám mươi, hai cha con nhà An-va-rết thấy lớp đất sét mỏng này đầy i-ri-đi. I-ri-đi rất hiếm trên Trái Đất, nhưng có nhiều trong thiên thạch."
+        },
+        {
+          "id": "b2",
+          "text": "Các nhà khoa học tìm thấy lớp đất sét mỏng ấy ở khắp các châu lục! Quả địa cầu quay, mỗi chấm sáng là một nơi tìm thấy. Soi kỹ lớp đất, họ thấy hạt thủy tinh tí hon và tinh thể nứt vỡ. Em có biết không? Những thứ ấy chỉ có sau các vụ va chạm khổng lồ!"
+        },
+        {
+          "id": "b3",
+          "text": "Vậy thiên thạch rơi ở đâu? Các thám tử nhìn bản đồ Mexico, bán đảo Yucatán. Họ thấy một vòng tròn rộng khoảng 180 km, nửa trên đất liền, nửa dưới biển, bị vùi sâu dưới lòng đất. Năm 2016, người ta khoan lấy một lõi đá dài từ đó lên để nghiên cứu.",
+          "say": "Vậy thiên thạch rơi ở đâu? Các thám tử nhìn bản đồ Mê-hi-cô, bán đảo Du-ca-tan. Họ thấy một vòng tròn rộng khoảng một trăm tám mươi ki-lô-mét, nửa trên đất liền, nửa dưới biển, bị vùi sâu dưới lòng đất. Năm hai nghìn không trăm mười sáu, người ta khoan lấy một lõi đá dài từ đó lên để nghiên cứu."
+        }
+      ]
+    },
+    {
+      "id": "c05s06x2",
+      "parent": "c05s06",
+      "title": "Ai đã sống sót?",
+      "icon": "🐢",
+      "target": "mammal_burrow",
+      "cards": [
+        "small_mammal"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Sau thảm họa, ai còn sống? Hãy xem đoàn diễu hành của những kẻ sống sót nhé. Có cá sấu, rùa, ếch, thằn lằn nhỏ, rắn, và cả một loài chim nhỏ biết đi trên đất. Dưới nước còn có cá mập. Những khủng long khổng lồ chỉ còn là bóng mờ trong sương."
+        },
+        {
+          "id": "b2",
+          "text": "Vì sao những con vật này sống sót? Vì chúng nhỏ nên ăn ít. Chúng trốn được trong hang. Có con sống ở nước ngọt. Có con ăn hạt, sâu và đồ vụn. Em có biết không? Hầu như không con vật nào trên cạn to hơn một con chó vừa sống sót!"
+        },
+        {
+          "id": "b3",
+          "text": "Rồi thời gian trôi thật nhanh. Từ những con thú nhỏ, con cháu lớn dần: có loài to bằng mèo, bằng ngựa, bằng voi. Chim bay khắp bầu trời. Cá sấu thì hầu như vẫn giống xưa, và là họ hàng còn sống gần nhất của khủng long và chim. Câu chuyện của loài thú sắp bắt đầu!"
+        }
+      ]
+    },
+    {
+      "id": "c05s06x3",
+      "parent": "c05s06",
+      "title": "Thiên thạch to và nhanh cỡ nào?",
+      "icon": "☄️",
+      "target": "asteroid_chips",
+      "cards": [
+        "chicxulub"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Thiên thạch rộng khoảng 10 km. Hãy đặt nó cạnh núi Everest, cao 8,8 km, ngọn núi cao nhất thế giới. Thiên thạch còn cao hơn! Cả một thành phố đứng cạnh nó chỉ như một vệt mỏng nhỏ xíu.",
+          "say": "Thiên thạch rộng khoảng mười ki-lô-mét. Hãy đặt nó cạnh núi Ê-vơ-rét, cao tám phẩy tám ki-lô-mét, ngọn núi cao nhất thế giới. Thiên thạch còn cao hơn! Cả một thành phố đứng cạnh nó chỉ như một vệt mỏng nhỏ xíu."
+        },
+        {
+          "id": "b2",
+          "text": "Thiên thạch lao nhanh khoảng 20 km mỗi giây! Em hãy nhìn bản đồ Việt Nam nhé. Từ Hà Nội vào Thành phố Hồ Chí Minh, nó chỉ mất khoảng 1 phút. Em có biết không? Máy bay thì phải bay khoảng 2 giờ mới tới nơi.",
+          "say": "Thiên thạch lao nhanh khoảng hai mươi ki-lô-mét mỗi giây! Em hãy nhìn bản đồ Việt Nam nhé. Từ Hà Nội vào Thành phố Hồ Chí Minh, nó chỉ mất khoảng một phút. Em có biết không? Máy bay thì phải bay khoảng hai giờ mới tới nơi."
+        },
+        {
+          "id": "b3",
+          "text": "Em đừng lo nhé! Kính thiên văn luôn canh chừng thiên thạch trên bầu trời. Năm 2022, tàu vũ trụ DART đâm nhẹ vào mặt trăng tí hon của tiểu hành tinh. Quỹ đạo của nó ngắn lại chút xíu. Đó là buổi tập bảo vệ Trái Đất. Hiện chưa thấy thiên thạch lớn nào sắp đâm vào Trái Đất.",
+          "say": "Em đừng lo nhé! Kính thiên văn luôn canh chừng thiên thạch trên bầu trời. Năm hai nghìn không trăm hai mươi hai, tàu vũ trụ Đát đâm nhẹ vào mặt trăng tí hon của tiểu hành tinh. Quỹ đạo của nó ngắn lại chút xíu. Đó là buổi tập bảo vệ Trái Đất. Hiện chưa thấy thiên thạch lớn nào sắp đâm vào Trái Đất."
+        }
+      ]
+    }
+  ]
+}

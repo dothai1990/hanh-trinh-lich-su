@@ -1,0 +1,131 @@
+{
+  "chapter": "c02",
+  "title": "Mặt Trời & Trái Đất",
+  "era": "4,6 tỷ năm trước",
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "-8%",
+  "scenes": [
+    {
+      "id": "c02s01",
+      "title": "Mặt Trời ra đời",
+      "era": "4,6 tỷ năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Chúng ta quay về 4,6 tỷ năm trước. Ở một góc vắng của dải Ngân Hà có một đám mây khí và bụi sao, lạnh lẽo và tối om. Em còn nhớ bụi sao không? Đó là bụi do những ngôi sao già để lại. Đám mây lặng lẽ trôi, chưa có gì xảy ra cả.",
+          "say": "Chúng ta quay về bốn phẩy sáu tỷ năm trước. Ở một góc vắng của dải Ngân Hà có một đám mây khí và bụi sao, lạnh lẽo và tối om. Em còn nhớ bụi sao không? Đó là bụi do những ngôi sao già để lại. Đám mây lặng lẽ trôi, chưa có gì xảy ra cả."
+        },
+        {
+          "id": "b2",
+          "text": "Bỗng có một cú rung truyền tới từ xa. Các nhà khoa học cho rằng đó có thể là sóng của một ngôi sao nổ tung gần đó. Sóng ấy ép đám mây lại. Đám mây bắt đầu co dần vào giữa và xoay tròn, xoay tròn."
+        },
+        {
+          "id": "b3",
+          "text": "Càng co lại, đám mây càng xoay nhanh. Giống như khi em ngồi trên ghế xoay rồi co tay lại, ghế sẽ quay nhanh hơn. Đám mây dẹt ra thành một chiếc đĩa lớn. Ở giữa đĩa, khí dồn lại, nóng dần lên và sáng rực lên."
+        },
+        {
+          "id": "b4",
+          "text": "Và rồi bùng lên! Ở tâm đĩa, phản ứng nhiệt hạch bắt đầu, và Mặt Trời của chúng ta ra đời. Gió Mặt Trời thổi bay phần khí còn thừa. Em có biết không? Mặt Trời chiếm tới 99,8% sức nặng của cả hệ Mặt Trời! Chỗ bụi còn lại trong đĩa sẽ làm nên gì nhỉ?",
+          "say": "Và rồi bùng lên! Ở tâm đĩa, phản ứng nhiệt hạch bắt đầu, và Mặt Trời của chúng ta ra đời. Gió Mặt Trời thổi bay phần khí còn thừa. Em có biết không? Mặt Trời chiếm tới chín mươi chín phẩy tám phần trăm sức nặng của cả hệ Mặt Trời! Chỗ bụi còn lại trong đĩa sẽ làm nên gì nhỉ?"
+        }
+      ]
+    },
+    {
+      "id": "c02s02",
+      "title": "Các hành tinh ra đời",
+      "era": "Vài chục triệu năm sau khi Mặt Trời ra đời",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Quanh Mặt Trời non trẻ, chiếc đĩa bụi vẫn quay tròn. Hãy nhìn thật gần nhé! Những hạt bụi li ti chạm vào nhau và dính lại. Hạt bụi thành viên sỏi nhỏ, rồi viên sỏi lớn dần thành tảng đá."
+        },
+        {
+          "id": "b2",
+          "text": "Những tảng đá cứ va vào nhau rồi nhập lại. Càng to, chúng càng hút thêm được nhiều đá khác. Sau hàng triệu năm, chúng lớn thành những quả cầu khổng lồ. Đó chính là mầm của các hành tinh."
+        },
+        {
+          "id": "b3",
+          "text": "Hãy nhìn đường ranh giới mờ này. Gần Mặt Trời rất nóng, chỉ có đá và kim loại chịu được. Vì thế ở đó có các hành tinh nhỏ bằng đá. Ở xa hơn, trời lạnh buốt, băng và khí tụ lại thành những hành tinh khổng lồ."
+        },
+        {
+          "id": "b4",
+          "text": "Đây là gia đình tám hành tinh, xếp từ gần đến xa Mặt Trời. Đó là sao Thủy, sao Kim, Trái Đất, sao Hỏa, sao Mộc, sao Thổ, sao Thiên Vương và sao Hải Vương. Em có biết không? Sao Mộc to đến mức chứa vừa khoảng 1.300 Trái Đất! Trái Đất sắp có một vị khách bất ngờ!",
+          "say": "Đây là gia đình tám hành tinh, xếp từ gần đến xa Mặt Trời. Đó là sao Thủy, sao Kim, Trái Đất, sao Hỏa, sao Mộc, sao Thổ, sao Thiên Vương và sao Hải Vương. Em có biết không? Sao Mộc to đến mức chứa vừa khoảng một nghìn ba trăm Trái Đất! Trái Đất sắp có một vị khách bất ngờ!"
+        }
+      ]
+    },
+    {
+      "id": "c02s03",
+      "title": "Va chạm tạo Mặt Trăng",
+      "era": "Khoảng 4,5 tỷ năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Lúc này Trái Đất còn rất trẻ, nóng rực như một quả cầu lửa. Bỗng có một hành tinh khác, to cỡ sao Hỏa, đang lao tới. Các nhà khoa học gọi nó là Theia. Nó cứ lớn dần, lớn dần trên bầu trời.",
+          "say": "Lúc này Trái Đất còn rất trẻ, nóng rực như một quả cầu lửa. Bỗng có một hành tinh khác, to cỡ sao Hỏa, đang lao tới. Các nhà khoa học gọi nó là Thê-i-a. Nó cứ lớn dần, lớn dần trên bầu trời."
+        },
+        {
+          "id": "b2",
+          "text": "Rầm! Theia đâm sầm vào Trái Đất. Đây là ý tưởng được nhiều nhà khoa học tin nhất. Một tia sáng chói lòa bùng lên. Đá nóng chảy bắn tung vào vũ trụ, và cả Trái Đất rung chuyển dữ dội!",
+          "say": "Rầm! Thê-i-a đâm sầm vào Trái Đất. Đây là ý tưởng được nhiều nhà khoa học tin nhất. Một tia sáng chói lòa bùng lên. Đá nóng chảy bắn tung vào vũ trụ, và cả Trái Đất rung chuyển dữ dội!"
+        },
+        {
+          "id": "b3",
+          "text": "Đám đá nóng bỏng ấy không bay đi mất. Trái Đất giữ chúng lại, và chúng quay quanh Trái Đất thành một chiếc vòng sáng rực. Trông Trái Đất lúc này như có một vòng đai lửa, giống sao Thổ vậy."
+        },
+        {
+          "id": "b4",
+          "text": "Dần dần, các mảnh đá trong vòng đai dính lại và thành Mặt Trăng. Lúc đầu, Mặt Trăng ở gần hơn nhiều, nên trông to hơn bây giờ rất nhiều. Em có biết không? Mặt Trăng vẫn đang trôi xa dần, mỗi năm khoảng 3,8 cm, bằng tốc độ móng tay em mọc!",
+          "say": "Dần dần, các mảnh đá trong vòng đai dính lại và thành Mặt Trăng. Lúc đầu, Mặt Trăng ở gần hơn nhiều, nên trông to hơn bây giờ rất nhiều. Em có biết không? Mặt Trăng vẫn đang trôi xa dần, mỗi năm khoảng ba phẩy tám xăng-ti-mét, bằng tốc độ móng tay em mọc!"
+        }
+      ]
+    },
+    {
+      "id": "c02s04",
+      "title": "Trái Đất lửa",
+      "era": "4,5 đến 4 tỷ năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Bây giờ ta nhìn xuống Trái Đất non trẻ. Cả mặt đất là một biển đá nóng chảy đỏ rực, núi lửa phun khắp nơi. Hồi ấy chưa có oxy để thở. Nếu em đứng ở đó, em sẽ không hít thở nổi đâu."
+        },
+        {
+          "id": "b2",
+          "text": "Trên trời, thiên thạch cứ rơi xuống như mưa. Mỗi lần chạm đất, chúng lóe lên một tia sáng và để lại một cái hố tròn thật to. Cú đập này nối tiếp cú đập kia, Trái Đất khi ấy chẳng được yên."
+        },
+        {
+          "id": "b3",
+          "text": "Hãy cắt đôi Trái Đất ra xem nhé. Sắt nặng chìm xuống tâm, đá nhẹ nổi lên trên, nên Trái Đất có ba lớp: lõi, lớp phủ và vỏ. Em có biết không? Lõi sắt ấy nóng cỡ bề mặt Mặt Trời. Sau này nó còn tạo ra một tấm khiên vô hình che chở cho Trái Đất."
+        },
+        {
+          "id": "b4",
+          "text": "Rồi bề mặt nguội dần và đông lại thành một lớp vỏ đen mỏng, giống lớp váng trên bát canh nguội. Núi lửa vẫn phì phò thở ra hơi nước và khí. Đó là bầu không khí đầu tiên của Trái Đất. Hơi nước ấy sắp làm nên một phép màu!"
+        }
+      ]
+    },
+    {
+      "id": "c02s05",
+      "title": "Mưa thành đại dương",
+      "era": "Khoảng 4 tỷ năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Thời gian trôi đi, Trái Đất nguội dần. Hơi nước bốc lên cao, gặp lạnh thì tụ lại thành những đám mây dày đen kịt, che kín cả bầu trời. Trời tối sầm, không còn thấy Mặt Trời nữa."
+        },
+        {
+          "id": "b2",
+          "text": "Rồi mưa bắt đầu rơi. Mưa rơi ào ào, kèm theo sấm chớp, và kéo dài rất, rất lâu, có thể tới hàng nghìn năm. Em thử tưởng tượng một cơn mưa không bao giờ tạnh!"
+        },
+        {
+          "id": "b3",
+          "text": "Nước mưa chảy xuống những chỗ trũng và đọng lại thành những đại dương đầu tiên. Các nhà khoa học cho rằng một phần nước còn đến từ vũ trụ. Đó là những thiên thạch và sao chổi chứa băng, rơi xuống Trái Đất."
+        },
+        {
+          "id": "b4",
+          "text": "Bây giờ hãy nhìn Trái Đất từ ngoài vũ trụ. Một hành tinh xanh thẳm! Ngày nay đại dương phủ khoảng 71% bề mặt Trái Đất. Em có biết không? Trong hệ Mặt Trời, chỉ có Trái Đất mới có biển nước lỏng trên mặt. Và trong làn nước ấy, sự sống sắp bắt đầu!",
+          "say": "Bây giờ hãy nhìn Trái Đất từ ngoài vũ trụ. Một hành tinh xanh thẳm! Ngày nay đại dương phủ khoảng bảy mươi mốt phần trăm bề mặt Trái Đất. Em có biết không? Trong hệ Mặt Trời, chỉ có Trái Đất mới có biển nước lỏng trên mặt. Và trong làn nước ấy, sự sống sắp bắt đầu!"
+        }
+      ]
+    }
+  ]
+}

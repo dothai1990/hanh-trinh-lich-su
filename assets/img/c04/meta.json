@@ -1,0 +1,235 @@
+{
+ "jawless_fish": {
+  "file": "jawless_fish.png",
+  "w": 506,
+  "h": 183,
+  "kind": "fish",
+  "facing": "left",
+  "ground": 0.5,
+  "tail": [
+   0.7,
+   1
+  ],
+  "head": [
+   0,
+   0.3
+  ],
+  "mouth": [
+   0.02,
+   0.8
+  ],
+  "realLengthM": 0.15,
+  "note": "Arandaspis",
+  "credit": "c04/jawless_fish"
+ },
+ "dunkleosteus": {
+  "file": "dunkleosteus.png",
+  "w": 1400,
+  "h": 491,
+  "kind": "fish",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": [
+   0,
+   0.35
+  ],
+  "head": [
+   0.78,
+   1
+  ],
+  "mouth": [
+   0.98,
+   0.5
+  ],
+  "realLengthM": 6,
+  "note": "armoured placoderm, mouth open",
+  "credit": "c04/dunkleosteus"
+ },
+ "shark": {
+  "file": "shark.png",
+  "w": 1400,
+  "h": 484,
+  "kind": "fish",
+  "facing": "left",
+  "ground": 0.5,
+  "tail": [
+   0.75,
+   1
+  ],
+  "head": [
+   0,
+   0.25
+  ],
+  "mouth": [
+   0.03,
+   0.55
+  ],
+  "realLengthM": 2,
+  "note": "drawing is modern-shark-like (Cladoselache had no such tail/body); fine as 'ancient shark' icon",
+  "credit": "c04/shark"
+ },
+ "eusthenopteron": {
+  "file": "eusthenopteron.png",
+  "w": 709,
+  "h": 185,
+  "kind": "fish",
+  "facing": "left",
+  "ground": 0.5,
+  "tail": [
+   0.8,
+   1
+  ],
+  "head": [
+   0,
+   0.2
+  ],
+  "mouth": [
+   0.01,
+   0.3
+  ],
+  "realLengthM": 1,
+  "credit": "c04/eusthenopteron"
+ },
+ "tiktaalik": {
+  "file": "tiktaalik.png",
+  "w": 1400,
+  "h": 192,
+  "kind": "fish",
+  "facing": "left",
+  "ground": 0.9,
+  "tail": [
+   0.6,
+   1
+  ],
+  "head": [
+   0,
+   0.2
+  ],
+  "mouth": [
+   0.01,
+   0.3
+  ],
+  "realLengthM": 2.5,
+  "note": "very elongated; flat head with eyes on top",
+  "credit": "c04/tiktaalik"
+ },
+ "acanthostega": {
+  "file": "acanthostega.png",
+  "w": 1400,
+  "h": 333,
+  "kind": "tetrapod",
+  "facing": "right",
+  "ground": 0.9,
+  "tail": [
+   0,
+   0.4
+  ],
+  "head": [
+   0.8,
+   1
+  ],
+  "mouth": [
+   0.99,
+   0.5
+  ],
+  "realLengthM": 0.6,
+  "note": "mouth open; four limbs with fingers",
+  "credit": "c04/acanthostega"
+ },
+ "meganeura": {
+  "file": "meganeura.png",
+  "w": 692,
+  "h": 475,
+  "kind": "insect",
+  "facing": "up",
+  "ground": 0.5,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": 0.7,
+  "view": "dorsal",
+  "realLengthKind": "wingspan",
+  "note": "top view, head at top; translucent wings, soft edges; wings span the width",
+  "credit": "c04/meganeura"
+ },
+ "arthropleura": {
+  "file": "arthropleura.png",
+  "w": 1400,
+  "h": 433,
+  "kind": "arthropod",
+  "facing": "right",
+  "ground": 0.9,
+  "tail": [
+   0,
+   0.4
+  ],
+  "head": [
+   0.8,
+   1
+  ],
+  "mouth": null,
+  "realLengthM": 2,
+  "note": "front of body raised on the right",
+  "credit": "c04/arthropleura"
+ },
+ "dimetrodon": {
+  "file": "dimetrodon.png",
+  "w": 1400,
+  "h": 800,
+  "kind": "synapsid",
+  "facing": "right",
+  "ground": 0.97,
+  "tail": [
+   0,
+   0.3
+  ],
+  "head": [
+   0.75,
+   1
+  ],
+  "mouth": [
+   0.99,
+   0.62
+  ],
+  "realLengthM": 3,
+  "note": "sail on the back; NOT a dinosaur",
+  "credit": "c04/dimetrodon"
+ },
+ "lystrosaurus": {
+  "file": "lystrosaurus.png",
+  "w": 1400,
+  "h": 602,
+  "kind": "synapsid",
+  "facing": "left",
+  "ground": 0.97,
+  "tail": [
+   0.85,
+   1
+  ],
+  "head": [
+   0,
+   0.25
+  ],
+  "mouth": [
+   0.02,
+   0.5
+  ],
+  "realLengthM": 1,
+  "note": "two tusks, plant-eater; pale drawing",
+  "credit": "c04/lystrosaurus"
+ },
+ "lepidodendron": {
+  "file": "lepidodendron.png",
+  "w": 587,
+  "h": 1400,
+  "kind": "plant",
+  "facing": "right",
+  "ground": 0.99,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": 30,
+  "note": "realLengthM = height; trunk base at the bottom, crown at the top",
+  "credit": "c04/lepidodendron"
+ }
+}

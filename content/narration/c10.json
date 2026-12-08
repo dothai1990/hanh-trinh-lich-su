@@ -1,0 +1,174 @@
+{
+  "chapter": "c10",
+  "title": "Thế giới trung – cận đại",
+  "era": "1.500 năm trước",
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "-8%",
+  "scenes": [
+    {
+      "id": "c10s01",
+      "title": "Con đường tơ lụa",
+      "era": "Khoảng 2.000 đến 600 năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Ta nhảy một bước thật xa, tới lúc con người đã xây thành phố. Khoảng 2.000 năm trước, thương nhân bắt đầu nối Trung Quốc với những vùng đất phía tây. Đó là cả mạng lưới đường qua sa mạc và núi cao, dài hơn 6.000 km. Mới khoảng 150 năm nay, nó được gọi là Con đường tơ lụa.",
+          "say": "Ta nhảy một bước thật xa, tới lúc con người đã xây thành phố. Khoảng hai nghìn năm trước, thương nhân bắt đầu nối Trung Quốc với những vùng đất phía tây. Đó là cả mạng lưới đường qua sa mạc và núi cao, dài hơn sáu nghìn ki-lô-mét. Mới khoảng một trăm năm mươi năm nay, nó được gọi là Con đường tơ lụa."
+        },
+        {
+          "id": "b2",
+          "text": "Hoàng hôn xuống trên sa mạc. Một đoàn lạc đà hai bướu đi chậm rãi, chuông leng keng, chở đầy hàng. Chúng đi nhiều ngày mà chỉ cần uống ít nước. Em có biết không? Bướu lạc đà không chứa nước đâu, mà chứa mỡ để dành làm năng lượng!"
+        },
+        {
+          "id": "b3",
+          "text": "Lụa làm từ đâu nhỉ? Từ con tằm! Tằm ăn lá dâu rồi nhả tơ làm kén, mỗi kén là một sợi tơ dài hàng trăm mét. Người ta dệt tơ thành lụa óng ánh, và Trung Quốc giữ bí mật ấy rất lâu. Lụa, giấy, đồ sứ đi sang tây; thủy tinh, ngựa, len đi sang đông."
+        },
+        {
+          "id": "b4",
+          "text": "Cùng với hàng hóa, giấy, la bàn và chuyện kể cũng lên đường, chuyền tay qua nhiều thương nhân. Khoảng 750 năm trước, ông Marco Polo từ thành Venice, nay thuộc nước Ý, đi xa gần 24 năm. Theo cuốn sách kể lại, ông làm người châu Âu mơ về phương đông.",
+          "say": "Cùng với hàng hóa, giấy, la bàn và chuyện kể cũng lên đường, chuyền tay qua nhiều thương nhân. Khoảng bảy trăm năm mươi năm trước, ông Mác-cô Pô-lô từ thành Ve-ni-xơ, nay thuộc nước Ý, đi xa gần hai mươi bốn năm. Theo cuốn sách kể lại, ông làm người châu Âu mơ về phương đông."
+        },
+        {
+          "id": "b5",
+          "text": "Con đường tơ lụa là mạng lưới đường qua sa mạc và núi cao. Lạc đà chở hàng, tằm nhả tơ làm nên lụa óng ánh. Giấy, la bàn và chuyện kể cũng lên đường theo hàng hóa. Điều tuyệt vời là ý tưởng cũng biết đi xa. Còn ở châu Âu, người ta xây những lâu đài đá khổng lồ!"
+        }
+      ]
+    },
+    {
+      "id": "c10s02",
+      "title": "Lâu đài và hiệp sĩ",
+      "era": "Châu Âu, khoảng 1.000 đến 500 năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Khoảng 1.000 năm trước ở châu Âu, các lãnh chúa xây lâu đài bằng đá. Tường thành thật dày, quanh lâu đài có hào nước. Ban đêm, người ta kéo cầu lên. Nhìn kìa, cầu hạ xuống, cổng nâng lên! Có những lâu đài thật vẫn còn đến hôm nay.",
+          "say": "Khoảng một nghìn năm trước ở châu Âu, các lãnh chúa xây lâu đài bằng đá. Tường thành thật dày, quanh lâu đài có hào nước. Ban đêm, người ta kéo cầu lên. Nhìn kìa, cầu hạ xuống, cổng nâng lên! Có những lâu đài thật vẫn còn đến hôm nay."
+        },
+        {
+          "id": "b2",
+          "text": "Bên trong, lâu đài giống một ngôi làng nhỏ. Có phòng ăn với lò sưởi, nhà bếp có nồi to, chuồng ngựa và cái giếng. Bác đầu bếp khuấy nồi, bác thợ rèn gõ đe, em bé xách giỏ. Buồn cười nhất là nhà vệ sinh. Đó chỉ là một cái lỗ trên tường, và mọi thứ rơi tõm xuống hào nước!"
+        },
+        {
+          "id": "b3",
+          "text": "Cậu bé phụ việc giúp hiệp sĩ mặc áo giáp từng mảnh một. Cả bộ thép nặng khoảng 20 kg, gần bằng em! Sức nặng chia đều khắp người, nên hiệp sĩ vẫn chạy và tự leo lên ngựa được. Em có biết không? Cậu bé muốn làm hiệp sĩ thường bắt đầu học từ khoảng 7 tuổi, khi còn rất nhỏ!",
+          "say": "Cậu bé phụ việc giúp hiệp sĩ mặc áo giáp từng mảnh một. Cả bộ thép nặng khoảng hai mươi ki-lô-gam, gần bằng em! Sức nặng chia đều khắp người, nên hiệp sĩ vẫn chạy và tự leo lên ngựa được. Em có biết không? Cậu bé muốn làm hiệp sĩ thường bắt đầu học từ khoảng bảy tuổi, khi còn rất nhỏ!"
+        },
+        {
+          "id": "b4",
+          "text": "Hôm nay có hội lớn! Lều sọc đầy màu, cờ bay phấp phới, mọi người reo hò. Tiếng kèn vang lên. Một hiệp sĩ phi ngựa như gió, luồn mũi giáo qua chiếc vòng nhỏ treo trên cột. Lấy được vòng rồi! Mọi người tung hoa và vỗ tay. Đó là trò thi tài cưỡi ngựa."
+        },
+        {
+          "id": "b5",
+          "text": "Đôi khi lâu đài bị tấn công, nên tường phải thật dày. Người ta chế máy ném đá khổng lồ. Quả nặng rơi, cánh tay quay lên, hòn đá bay vút tới đập vào tường! Bụi tung mù, tường vẫn vững. Ngày nay, lâu đài là nơi bình yên cho gia đình đến thăm."
+        },
+        {
+          "id": "b6",
+          "text": "Lâu đài xây bằng đá dày, có hào nước và cầu kéo. Bên trong, nó như một ngôi làng nhỏ với bếp, chuồng ngựa và cái giếng. Hiệp sĩ mặc áo giáp, và hội thi tài có trò lấy chiếc vòng. Vậy là lâu đài xưa vừa là nhà, vừa là nơi vui hội. Ngoài đại dương, tàu lớn sắp ra khơi!"
+        }
+      ]
+    },
+    {
+      "id": "c10s03",
+      "title": "Vượt đại dương",
+      "era": "Năm 1405 đến 1522",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Giữa biển khơi, đêm xuống, không thấy bờ đâu cả. Thủy thủ nhìn sao để tìm đường, và dùng la bàn, phát minh của Trung Quốc. Chiếc kim nhỏ luôn quay về hướng bắc nam. Bản đồ thời ấy còn nhiều chỗ trống, nơi nào chưa biết thì vẽ dấu hỏi và vài con vật ngộ nghĩnh."
+        },
+        {
+          "id": "b2",
+          "text": "Năm 1405, ông Trịnh Hòa dẫn hạm đội hàng trăm thuyền ra khơi. Ông đi bảy chuyến, tới tận châu Phi. Sách xưa kể tàu châu báu rất lớn, các nhà sử học còn tranh luận. Em có biết không? Hạm đội mang về cho hoàng đế một con hươu cao cổ, người ta tưởng đó là kỳ lân!",
+          "say": "Năm một nghìn bốn trăm linh năm, ông Trịnh Hòa dẫn hạm đội hàng trăm thuyền ra khơi. Ông đi bảy chuyến, tới tận châu Phi. Sách xưa kể tàu châu báu rất lớn, các nhà sử học còn tranh luận. Em có biết không? Hạm đội mang về cho hoàng đế một con hươu cao cổ, người ta tưởng đó là kỳ lân!"
+        },
+        {
+          "id": "b3",
+          "text": "Năm 1492, ông Cô-lôm-bô dẫn ba con tàu nhỏ đi về phía tây, mong tới châu Á. Ông không biết rằng giữa đường có cả một vùng đất lớn. Ông tới những hòn đảo của châu Mỹ, nơi người ta đã sống từ rất lâu. Ông tưởng mình đã tới châu Á. Người dân trên bãi biển nhìn những con tàu lạ.",
+          "say": "Năm một nghìn bốn trăm chín mươi hai, ông Cô-lôm-bô dẫn ba con tàu nhỏ đi về phía tây, mong tới châu Á. Ông không biết rằng giữa đường có cả một vùng đất lớn. Ông tới những hòn đảo của châu Mỹ, nơi người ta đã sống từ rất lâu. Ông tưởng mình đã tới châu Á. Người dân trên bãi biển nhìn những con tàu lạ."
+        },
+        {
+          "id": "b4",
+          "text": "Năm 1519, ông Ma-gien-lăng dẫn năm chiếc tàu đi một chuyến thật xa. Họ tìm được một lối hẹp giữa hai vách đá, rồi ra một đại dương rộng mênh mông. Biển yên ả đến nỗi ông đặt tên là Thái Bình Dương, nghĩa là biển bình yên. Nhưng nó rộng đến mức họ đi mấy tháng liền không thấy bờ.",
+          "say": "Năm một nghìn năm trăm mười chín, ông Ma-gien-lăng dẫn năm chiếc tàu đi một chuyến thật xa. Họ tìm được một lối hẹp giữa hai vách đá, rồi ra một đại dương rộng mênh mông. Biển yên ả đến nỗi ông đặt tên là Thái Bình Dương, nghĩa là biển bình yên. Nhưng nó rộng đến mức họ đi mấy tháng liền không thấy bờ."
+        },
+        {
+          "id": "b5",
+          "text": "Ông Ma-gien-lăng đã mất dọc đường, không về được nhà. Ông En-ca-nô lái con tàu cuối cùng, tàu Victoria, về Tây Ban Nha năm 1522. Đó là chuyến đi vòng quanh Trái Đất đầu tiên! Người ta biết Trái Đất lớn thế nào và vẽ lại bản đồ.",
+          "say": "Ông Ma-gien-lăng đã mất dọc đường, không về được nhà. Ông En-ca-nô lái con tàu cuối cùng, tàu Vích-to-ri-a, về Tây Ban Nha năm một nghìn năm trăm hai mươi hai. Đó là chuyến đi vòng quanh Trái Đất đầu tiên! Người ta biết Trái Đất lớn thế nào và vẽ lại bản đồ."
+        },
+        {
+          "id": "b6",
+          "text": "Thủy thủ nhìn sao và dùng la bàn để tìm đường. Ông Trịnh Hòa tới châu Phi, ông Cô-lôm-bô tới châu Mỹ. Con tàu Victoria đã đi trọn một vòng quanh Trái Đất. Điều tuyệt vời là họ dám đi xa dù bản đồ còn nhiều chỗ trống. Tàu buồm cần gió, nhưng sắp có sức mạnh mới: hơi nước!",
+          "say": "Thủy thủ nhìn sao và dùng la bàn để tìm đường. Ông Trịnh Hòa tới châu Phi, ông Cô-lôm-bô tới châu Mỹ. Con tàu Vích-to-ri-a đã đi trọn một vòng quanh Trái Đất. Điều tuyệt vời là họ dám đi xa dù bản đồ còn nhiều chỗ trống. Tàu buồm cần gió, nhưng sắp có sức mạnh mới: hơi nước!"
+        }
+      ]
+    },
+    {
+      "id": "c10s04",
+      "title": "Máy hơi nước",
+      "era": "Khoảng 300 đến 200 năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Em từng thấy nắp ấm nhảy lách cách khi nước sôi chưa? Nước sôi biến thành hơi, hơi cần nhiều chỗ hơn nên đẩy rất mạnh. Khoảng 300 năm trước, người ta chế ra máy cho hơi đẩy pít-tông lên xuống, để bơm nước ra khỏi hầm mỏ.",
+          "say": "Em từng thấy nắp ấm nhảy lách cách khi nước sôi chưa? Nước sôi biến thành hơi, hơi cần nhiều chỗ hơn nên đẩy rất mạnh. Khoảng ba trăm năm trước, người ta chế ra máy cho hơi đẩy pít-tông lên xuống, để bơm nước ra khỏi hầm mỏ."
+        },
+        {
+          "id": "b2",
+          "text": "Ông James Watt không phát minh ra máy hơi nước, nhưng ông làm nó tốt hơn nhiều. Ông thêm một bình ngưng riêng. Nhờ vậy máy tốn ít than hơn hẳn và còn quay được bánh xe. Em có biết không? Chữ W trên bóng đèn nhà em, đọc là oát, chính là tên của ông James Watt!",
+          "say": "Ông Giêm Oát không phát minh ra máy hơi nước, nhưng ông làm nó tốt hơn nhiều. Ông thêm một bình ngưng riêng. Nhờ vậy máy tốn ít than hơn hẳn và còn quay được bánh xe. Em có biết không? Chữ vê kép trên bóng đèn nhà em, đọc là oát, chính là tên của ông Giêm Oát!"
+        },
+        {
+          "id": "b3",
+          "text": "Máy hơi nước làm quay những cỗ máy trong nhà máy lớn. Chúng kéo sợi và dệt vải nhanh gấp nhiều lần tay người. Cuộn vải chất cao dần, trong khi một người kéo sợi bằng tay chỉ làm được một cuộn nhỏ. Người ta gọi đó là Cách mạng công nghiệp, bắt đầu ở nước Anh."
+        },
+        {
+          "id": "b4",
+          "text": "Năm 1829, đầu máy xe lửa Rocket của cha con ông Stephenson thắng một cuộc đua nổi tiếng. Nó chạy gần 50 km/giờ, nhanh hơn xe ngựa. Đường ray lan ra nối các thành phố, chuyến đi từng mất nhiều ngày giờ chỉ còn vài giờ.",
+          "say": "Năm một nghìn tám trăm hai mươi chín, đầu máy xe lửa Rốc-kít của cha con ông Xti-phen-xơn thắng một cuộc đua nổi tiếng. Nó chạy gần năm mươi ki-lô-mét một giờ, nhanh hơn xe ngựa. Đường ray lan ra nối các thành phố, chuyến đi từng mất nhiều ngày giờ chỉ còn vài giờ."
+        },
+        {
+          "id": "b5",
+          "text": "Hơi nước đẩy pít-tông, và ông Watt làm máy tốt hơn nhiều. Máy quay những cỗ máy trong nhà máy, rồi kéo cả đầu máy xe lửa. Điều tuyệt vời là sức đẩy của hơi nước, như nắp ấm nhảy lên, đã đổi thay cả thế giới. Nhưng một sức mạnh khác, vô hình mà mạnh, đang ẩn trong tia chớp!",
+          "say": "Hơi nước đẩy pít-tông, và ông Oát làm máy tốt hơn nhiều. Máy quay những cỗ máy trong nhà máy, rồi kéo cả đầu máy xe lửa. Điều tuyệt vời là sức đẩy của hơi nước, như nắp ấm nhảy lên, đã đổi thay cả thế giới. Nhưng một sức mạnh khác, vô hình mà mạnh, đang ẩn trong tia chớp!"
+        }
+      ]
+    },
+    {
+      "id": "c10s05",
+      "title": "Điện",
+      "era": "Khoảng 270 đến 150 năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Trong đêm giông, tia chớp xẹt ngang bầu trời. Tia chớp là một tia lửa điện khổng lồ, nóng hơn cả bề mặt Mặt Trời! Em cọ quả bóng bay vào tóc, tóc dựng lên và kêu tí tách. Đó cũng là điện, chỉ là rất bé."
+        },
+        {
+          "id": "b2",
+          "text": "Người ta kể rằng, năm 1752, ông Benjamin Franklin thả diều trong cơn giông để xem sét có phải là điện. Việc ấy rất nguy hiểm! Em đừng bao giờ thả diều khi trời giông hay gần dây điện nhé. Ông còn phát minh ra cột thu lôi: sét đánh vào cột sẽ chạy xuống đất, và nhà được an toàn.",
+          "say": "Người ta kể rằng, năm một nghìn bảy trăm năm mươi hai, ông Ben-gia-min Phranh-klin thả diều trong cơn giông để xem sét có phải là điện. Việc ấy rất nguy hiểm! Em đừng bao giờ thả diều khi trời giông hay gần dây điện nhé. Ông còn phát minh ra cột thu lôi: sét đánh vào cột sẽ chạy xuống đất, và nhà được an toàn."
+        },
+        {
+          "id": "b3",
+          "text": "Năm 1800, ông Alessandro Volta xếp chồng đĩa kẽm, đĩa đồng và vải tẩm nước muối. Ông làm ra chiếc pin đầu tiên! Từ đó điện chảy đều đặn, như nước chảy trong ống. Pin trong điều khiển và cả máy tính bảng của em là con cháu của nó. Đơn vị vôn mang tên ông.",
+          "say": "Năm một nghìn tám trăm, ông A-lét-xan-đrô Vôn-ta xếp chồng đĩa kẽm, đĩa đồng và vải tẩm nước muối. Ông làm ra chiếc pin đầu tiên! Từ đó điện chảy đều đặn, như nước chảy trong ống. Pin trong điều khiển và cả máy tính bảng của em là con cháu của nó. Đơn vị vôn mang tên ông."
+        },
+        {
+          "id": "b4",
+          "text": "Nhiều nhà phát minh đã thử làm đèn điện, như ông Davy và ông Swan. Bóng đèn cứ chớp lên rồi tắt. Năm 1879, ông Edison cùng đội của ông làm được bóng đèn sáng lâu, và đêm bừng sáng! Em có biết không? Đội của Edison đã thử hàng nghìn thứ, kể cả sợi tre, để làm dây tóc bóng đèn!",
+          "say": "Nhiều nhà phát minh đã thử làm đèn điện, như ông Đê-vi và ông Xoan. Bóng đèn cứ chớp lên rồi tắt. Năm một nghìn tám trăm bảy mươi chín, ông Ê-đi-xơn cùng đội của ông làm được bóng đèn sáng lâu, và đêm bừng sáng! Em có biết không? Đội của Ê-đi-xơn đã thử hàng nghìn thứ, kể cả sợi tre, để làm dây tóc bóng đèn!"
+        },
+        {
+          "id": "b5",
+          "text": "Năm 1876, ông Alexander Graham Bell, một trong những người làm ra điện thoại, nói câu đầu tiên. Ông gọi người phụ tá Watson ở phòng bên! Tiếng nói chạy theo dây thành sóng điện. Dây điện lan khắp thành phố, đêm đến Trái Đất lấp lánh ánh đèn.",
+          "say": "Năm một nghìn tám trăm bảy mươi sáu, ông A-lếch-xan-đơ Gra-ham Ben, một trong những người làm ra điện thoại, nói câu đầu tiên. Ông gọi người phụ tá Oát-xơn ở phòng bên! Tiếng nói chạy theo dây thành sóng điện. Dây điện lan khắp thành phố, đêm đến Trái Đất lấp lánh ánh đèn."
+        },
+        {
+          "id": "b6",
+          "text": "Ta đã thấy điện trong tia chớp và tiếng tí tách của quả bóng bay. Ông Volta làm ra chiếc pin, nên điện chảy đều trong dây. Rồi có bóng đèn và điện thoại. Vậy là điện làm đêm sáng lên và nối mọi người lại. Nhưng loài người còn một giấc mơ xưa: bay như chim!",
+          "say": "Ta đã thấy điện trong tia chớp và tiếng tí tách của quả bóng bay. Ông Vôn-ta làm ra chiếc pin, nên điện chảy đều trong dây. Rồi có bóng đèn và điện thoại. Vậy là điện làm đêm sáng lên và nối mọi người lại. Nhưng loài người còn một giấc mơ xưa: bay như chim!"
+        }
+      ]
+    }
+  ]
+}

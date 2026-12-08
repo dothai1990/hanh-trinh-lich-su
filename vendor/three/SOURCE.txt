@@ -1,0 +1,12 @@
+three.js r180 (Three.js Authors), MIT licence (SPDX-License-Identifier: MIT, stated in the
+@license header of both files; header kept unmodified).
+
+Vendored files (byte-for-byte copies, unmodified):
+  three.module.js  sha256 c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a
+  three.core.js    sha256 eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20
+three.module.js imports './three.core.js', so both must stay side by side.
+Copied 2026-10-15 from the user's own project D:/Users/thaidv/PycharmProjects/fun-3d-game/vendor/
+(REVISION = '180' in three.core.js). Upstream: https://github.com/mrdoob/three.js (build/).
+LICENSE here is the standard MIT text of the three.js repository.
+Used only by js/core/three3d.js (lazy dynamic import for scenes with mode: '3d', iteration 5);
+2D chapters never load it. Never loaded from a CDN.

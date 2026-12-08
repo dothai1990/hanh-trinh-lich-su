@@ -1,0 +1,15 @@
+{
+  "id": "c08/proto_cuneiform",
+  "title": "Bảng đất sét ghi số và dấu chữ đầu tiên",
+  "author": "Daderot (ảnh bảng đất sét của Viện Đông phương, Chicago)",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Numerical_and_proto_cuneiforms_tablets_-_Oriental_Institute.jpg",
+  "changes": "",
+  "templates": [
+    "int:license-header",
+    "cc-zero"
+  ],
+  "file_title": "File:Numerical and proto cuneiforms tablets - Oriental Institute.jpg",
+  "src_file": "c08-proto_cuneiform.jpg"
+}

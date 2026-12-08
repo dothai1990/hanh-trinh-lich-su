@@ -1,0 +1,451 @@
+{
+ "eoraptor": {
+  "file": "eoraptor.png",
+  "w": 1400,
+  "h": 445,
+  "kind": "dinosaur",
+  "facing": "right",
+  "ground": 0.99,
+  "tail": [
+   0,
+   0.42
+  ],
+  "head": [
+   0.78,
+   1
+  ],
+  "mouth": [
+   0.995,
+   0.12
+  ],
+  "realLengthM": 1.8,
+  "credit": "c05/eoraptor"
+ },
+ "coelophysis": {
+  "file": "coelophysis.png",
+  "w": 1400,
+  "h": 536,
+  "kind": "dinosaur",
+  "facing": "right",
+  "ground": 0.99,
+  "tail": [
+   0,
+   0.5
+  ],
+  "head": [
+   0.82,
+   1
+  ],
+  "mouth": [
+   0.995,
+   0.1
+  ],
+  "realLengthM": 3,
+  "credit": "c05/coelophysis"
+ },
+ "brachiosaurus": {
+  "file": "brachiosaurus.png",
+  "w": 1400,
+  "h": 896,
+  "kind": "dinosaur",
+  "facing": "right",
+  "ground": 0.99,
+  "tail": [
+   0,
+   0.3
+  ],
+  "head": [
+   0.74,
+   1
+  ],
+  "mouth": [
+   0.995,
+   0.05
+  ],
+  "realLengthM": 22,
+  "credit": "c05/brachiosaurus"
+ },
+ "stegosaurus": {
+  "file": "stegosaurus.png",
+  "w": 1400,
+  "h": 646,
+  "kind": "dinosaur",
+  "facing": "right",
+  "ground": 0.99,
+  "tail": [
+   0,
+   0.28
+  ],
+  "head": [
+   0.86,
+   1
+  ],
+  "mouth": [
+   0.995,
+   0.58
+  ],
+  "realLengthM": 9,
+  "credit": "c05/stegosaurus"
+ },
+ "allosaurus": {
+  "file": "allosaurus.png",
+  "w": 1400,
+  "h": 468,
+  "kind": "dinosaur",
+  "facing": "right",
+  "ground": 0.99,
+  "tail": [
+   0,
+   0.48
+  ],
+  "head": [
+   0.82,
+   1
+  ],
+  "mouth": [
+   0.995,
+   0.2
+  ],
+  "realLengthM": 8.5,
+  "credit": "c05/allosaurus"
+ },
+ "pteranodon": {
+  "file": "pteranodon.png",
+  "w": 1400,
+  "h": 590,
+  "kind": "pterosaur",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": null,
+  "head": [
+   0.8,
+   1
+  ],
+  "mouth": [
+   0.995,
+   0.95
+  ],
+  "realLengthM": 6,
+  "credit": "c05/pteranodon"
+ },
+ "ichthyosaurus": {
+  "file": "ichthyosaurus.png",
+  "w": 1400,
+  "h": 405,
+  "kind": "marine",
+  "facing": "left",
+  "ground": 0.5,
+  "tail": [
+   0.8,
+   1
+  ],
+  "head": [
+   0,
+   0.2
+  ],
+  "mouth": [
+   0.005,
+   0.44
+  ],
+  "realLengthM": 3,
+  "credit": "c05/ichthyosaurus"
+ },
+ "elasmosaurus": {
+  "file": "elasmosaurus.png",
+  "w": 1400,
+  "h": 492,
+  "kind": "marine",
+  "facing": "left",
+  "ground": 0.5,
+  "tail": [
+   0.88,
+   1
+  ],
+  "head": [
+   0,
+   0.3
+  ],
+  "mouth": [
+   0.005,
+   0.1
+  ],
+  "realLengthM": 10,
+  "credit": "c05/elasmosaurus"
+ },
+ "mosasaurus": {
+  "file": "mosasaurus.png",
+  "w": 1400,
+  "h": 272,
+  "kind": "marine",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": [
+   0,
+   0.22
+  ],
+  "head": [
+   0.85,
+   1
+  ],
+  "mouth": [
+   0.995,
+   0.3
+  ],
+  "realLengthM": 12,
+  "credit": "c05/mosasaurus"
+ },
+ "tyrannosaurus": {
+  "file": "tyrannosaurus.png",
+  "w": 1400,
+  "h": 485,
+  "kind": "dinosaur",
+  "facing": "right",
+  "ground": 0.99,
+  "tail": [
+   0,
+   0.45
+  ],
+  "head": [
+   0.82,
+   1
+  ],
+  "mouth": [
+   0.995,
+   0.2
+  ],
+  "realLengthM": 12,
+  "credit": "c05/tyrannosaurus"
+ },
+ "triceratops": {
+  "file": "triceratops.png",
+  "w": 1400,
+  "h": 574,
+  "kind": "dinosaur",
+  "facing": "right",
+  "ground": 0.99,
+  "tail": [
+   0,
+   0.25
+  ],
+  "head": [
+   0.72,
+   1
+  ],
+  "mouth": [
+   0.89,
+   0.68
+  ],
+  "realLengthM": 9,
+  "credit": "c05/triceratops"
+ },
+ "velociraptor": {
+  "file": "velociraptor.png",
+  "w": 1400,
+  "h": 462,
+  "kind": "dinosaur",
+  "facing": "right",
+  "ground": 0.99,
+  "tail": [
+   0,
+   0.55
+  ],
+  "head": [
+   0.86,
+   1
+  ],
+  "mouth": [
+   0.995,
+   0.17
+  ],
+  "realLengthM": 1.8,
+  "credit": "c05/velociraptor"
+ },
+ "archaeopteryx": {
+  "file": "archaeopteryx.png",
+  "w": 1400,
+  "h": 736,
+  "kind": "bird",
+  "facing": "right",
+  "ground": 0.99,
+  "tail": [
+   0,
+   0.45
+  ],
+  "head": [
+   0.8,
+   1
+  ],
+  "mouth": [
+   0.995,
+   0.13
+  ],
+  "realLengthM": 0.5,
+  "credit": "c05/archaeopteryx"
+ },
+ "chicken": {
+  "file": "chicken.png",
+  "w": 1292,
+  "h": 1103,
+  "kind": "bird",
+  "facing": "left",
+  "ground": 0.99,
+  "tail": [
+   0.7,
+   1
+  ],
+  "head": [
+   0,
+   0.25
+  ],
+  "mouth": [
+   0.005,
+   0.06
+  ],
+  "realLengthM": 0.65,
+  "credit": "c05/chicken"
+ },
+ "small_mammal": {
+  "file": "small_mammal.png",
+  "w": 772,
+  "h": 352,
+  "kind": "mammal",
+  "facing": "left",
+  "ground": 0.98,
+  "tail": [
+   0.75,
+   1
+  ],
+  "head": [
+   0,
+   0.25
+  ],
+  "mouth": [
+   0.005,
+   0.72
+  ],
+  "realLengthM": 0.12,
+  "credit": "c05/small_mammal"
+ },
+ "sinosauropteryx": {
+  "file": "sinosauropteryx.png",
+  "w": 1400,
+  "h": 492,
+  "kind": "dinosaur",
+  "facing": "left",
+  "ground": 0.99,
+  "tail": [
+   0.3,
+   1
+  ],
+  "head": [
+   0,
+   0.15
+  ],
+  "mouth": [
+   0.005,
+   0.09
+  ],
+  "realLengthM": 1.2,
+  "credit": "c05/sinosauropteryx"
+ },
+ "oviraptor": {
+  "file": "oviraptor.png",
+  "w": 1400,
+  "h": 810,
+  "kind": "dinosaur",
+  "facing": "right",
+  "ground": 0.99,
+  "tail": [
+   0,
+   0.3
+  ],
+  "head": [
+   0.84,
+   1
+  ],
+  "mouth": [
+   0.995,
+   0.1
+  ],
+  "realLengthM": 1.6,
+  "credit": "c05/oviraptor"
+ },
+ "citipati_nest": {
+  "file": "citipati_nest.jpg",
+  "w": 1536,
+  "h": 1024,
+  "kind": "photo",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": null,
+  "credit": "c05/citipati_nest"
+ },
+ "mary_anning": {
+  "file": "mary_anning.jpg",
+  "w": 1857,
+  "h": 2400,
+  "kind": "photo",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": null,
+  "credit": "c05/mary_anning"
+ },
+ "archaeopteryx_fossil": {
+  "file": "archaeopteryx_fossil.jpg",
+  "w": 1776,
+  "h": 2400,
+  "kind": "photo",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": null,
+  "credit": "c05/archaeopteryx_fossil"
+ },
+ "sue_skeleton": {
+  "file": "sue_skeleton.jpg",
+  "w": 1920,
+  "h": 1280,
+  "kind": "photo",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": null,
+  "credit": "c05/sue_skeleton"
+ },
+ "kpg_boundary": {
+  "file": "kpg_boundary.jpg",
+  "w": 1556,
+  "h": 1122,
+  "kind": "photo",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": null,
+  "credit": "c05/kpg_boundary"
+ },
+ "endeavour_launch": {
+  "file": "endeavour_launch.jpg",
+  "w": 1824,
+  "h": 2280,
+  "kind": "photo",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": null,
+  "credit": "c05/endeavour_launch"
+ }
+}

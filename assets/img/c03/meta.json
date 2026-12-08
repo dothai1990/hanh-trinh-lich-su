@@ -1,0 +1,205 @@
+{
+ "black_smoker": {
+  "file": "black_smoker.jpg",
+  "w": 600,
+  "h": 800,
+  "kind": "photo",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": null,
+  "note": "portrait 600x800, low resolution: use as inset or heavily scaled backdrop",
+  "credit": "c03/black_smoker"
+ },
+ "vent_life": {
+  "file": "vent_life.jpg",
+  "w": 1863,
+  "h": 2400,
+  "kind": "photo",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": null,
+  "note": "vent chimney with tube worms; portrait",
+  "credit": "c03/vent_life"
+ },
+ "stromatolites": {
+  "file": "stromatolites.jpg",
+  "w": 1920,
+  "h": 1429,
+  "kind": "photo",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": null,
+  "note": "living stromatolites, Shark Bay, Australia",
+  "credit": "c03/stromatolites"
+ },
+ "banded_iron": {
+  "file": "banded_iron.jpg",
+  "w": 1920,
+  "h": 1440,
+  "kind": "photo",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": null,
+  "note": "banded iron formation, polished/closeup rock",
+  "credit": "c03/banded_iron"
+ },
+ "dickinsonia_fossil": {
+  "file": "dickinsonia_fossil.jpg",
+  "w": 1800,
+  "h": 2400,
+  "kind": "fossil",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": null,
+  "note": "fossil impression in grey rock, portrait",
+  "credit": "c03/dickinsonia_fossil"
+ },
+ "charnia_fossil": {
+  "file": "charnia_fossil.jpg",
+  "w": 1600,
+  "h": 2400,
+  "kind": "fossil",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": null,
+  "note": "museum slab with Charnia fronds on a grey wall; portrait",
+  "credit": "c03/charnia_fossil"
+ },
+ "dickinsonia": {
+  "file": "dickinsonia.png",
+  "w": 1354,
+  "h": 699,
+  "kind": "ediacaran",
+  "facing": "right",
+  "ground": 0.95,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": 0.4,
+  "view": "dorsal-oblique",
+  "note": "flat oval body, no head/tail; wobble the whole image",
+  "credit": "c03/dickinsonia"
+ },
+ "trilobite": {
+  "file": "trilobite.png",
+  "w": 600,
+  "h": 432,
+  "kind": "arthropod",
+  "facing": "left",
+  "ground": 0.5,
+  "tail": [
+   0.7,
+   1
+  ],
+  "head": [
+   0,
+   0.35
+  ],
+  "mouth": null,
+  "realLengthM": 0.08,
+  "view": "dorsal",
+  "note": "Olenelloides, seen from above; head with long spines on the left",
+  "credit": "c03/trilobite"
+ },
+ "anomalocaris": {
+  "file": "anomalocaris.png",
+  "w": 1400,
+  "h": 721,
+  "kind": "arthropod",
+  "facing": "left",
+  "ground": 0.5,
+  "tail": [
+   0.7,
+   1
+  ],
+  "head": [
+   0,
+   0.3
+  ],
+  "mouth": [
+   0.12,
+   0.55
+  ],
+  "realLengthM": 0.6,
+  "note": "three-quarter view from above-side; two grasping appendages at front",
+  "credit": "c03/anomalocaris"
+ },
+ "hallucigenia": {
+  "file": "hallucigenia.png",
+  "w": 941,
+  "h": 373,
+  "kind": "arthropod",
+  "facing": "left",
+  "ground": 0.9,
+  "tail": [
+   0.8,
+   1
+  ],
+  "head": [
+   0,
+   0.25
+  ],
+  "mouth": [
+   0.04,
+   0.5
+  ],
+  "realLengthM": 0.03,
+  "note": "reconstruction of H. fortis; spines up, legs down (walks on legs)",
+  "credit": "c03/hallucigenia"
+ },
+ "opabinia": {
+  "file": "opabinia.png",
+  "w": 1400,
+  "h": 487,
+  "kind": "arthropod",
+  "facing": "left",
+  "ground": 0.5,
+  "tail": [
+   0.75,
+   1
+  ],
+  "head": [
+   0,
+   0.28
+  ],
+  "mouth": [
+   0.03,
+   0.85
+  ],
+  "realLengthM": 0.07,
+  "note": "proboscis hangs from the head at left; five eyes",
+  "credit": "c03/opabinia"
+ },
+ "pikaia": {
+  "file": "pikaia.png",
+  "w": 1002,
+  "h": 1006,
+  "kind": "chordate",
+  "facing": "left",
+  "ground": 0.5,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": 0.05,
+  "note": "body is curved in a U; head tip at bottom-left, flat tail end top-left; treat as rigid, wobble only",
+  "credit": "c03/pikaia"
+ }
+}

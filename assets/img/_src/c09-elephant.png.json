@@ -1,0 +1,15 @@
+{
+  "id": "c09/elephant",
+  "title": "Voi châu Á",
+  "author": "Tiia Monto",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Elephas_maximus.png",
+  "changes": "",
+  "templates": [
+    "int:license-header",
+    "self|cc-by-4.0"
+  ],
+  "file_title": "File:Elephas maximus.png",
+  "src_file": "c09-elephant.png"
+}

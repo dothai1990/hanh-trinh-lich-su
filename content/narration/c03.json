@@ -1,0 +1,138 @@
+{
+  "chapter": "c03",
+  "title": "Sự sống đầu tiên",
+  "era": "4 tỷ năm trước",
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "-8%",
+  "scenes": [
+    {
+      "id": "c03s01",
+      "title": "Miệng phun dưới đáy biển",
+      "era": "Khoảng 4 tỷ năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Chúng ta lặn xuống đáy đại dương, nơi tối đen như mực, không có chút nắng nào. Nhưng nhìn kìa, có những ống khói đá đang phun ra nước nóng đen kịt. Người ta gọi chúng là miệng phun dưới đáy biển."
+        },
+        {
+          "id": "b2",
+          "text": "Quanh miệng phun, trong những hốc đá bé xíu, nhiều chất hóa học trộn lẫn với nhau. Theo một giả thuyết của các nhà khoa học, ở đây những mảnh nhỏ xíu nối vào nhau. Chúng thành những chuỗi dài, như xâu hạt vòng."
+        },
+        {
+          "id": "b3",
+          "text": "Giả sử có một chuỗi biết tự sao chép chính mình. Rồi một lớp màng mỏng, như bong bóng xà phòng, bọc lấy nó. Thế là một tế bào đầu tiên có thể đã ra đời, sáng nhẹ trong bóng tối."
+        },
+        {
+          "id": "b4",
+          "text": "Những tế bào sống đầu tiên bé đến mức mắt em không nhìn thấy được. Mỗi tế bào tách làm đôi, rồi lại tách đôi, cứ thế mãi. Em có biết không? Các nhà khoa học vẫn chưa biết chắc sự sống bắt đầu thế nào. Họ vẫn đang tìm câu trả lời!"
+        }
+      ]
+    },
+    {
+      "id": "c03s02",
+      "title": "Vi khuẩn lam tạo ra oxy",
+      "era": "Khoảng 2,7 đến 2,4 tỷ năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Sau rất lâu, ở những vùng biển nông đầy nắng, có những sinh vật bé xíu gọi là vi khuẩn lam. Chúng dùng ánh nắng để tự làm ra thức ăn, giống như cây cối. Và chúng thở ra một chất khí mới là oxy. Bong bóng oxy nổi lên lăn tăn!"
+        },
+        {
+          "id": "b2",
+          "text": "Vi khuẩn lam xây nên những gò đá xếp thành từng lớp, gọi là stromatolite. Em có biết không? Ở vùng Shark Bay, nước Úc, những gò như thế vẫn còn sống đến hôm nay! Trông chúng như những chiếc bánh nhiều tầng.",
+          "say": "Vi khuẩn lam xây nên những gò đá xếp thành từng lớp, gọi là xtrô-ma-tô-lít. Em có biết không? Ở vùng Sác Bây, nước Úc, những gò như thế vẫn còn sống đến hôm nay! Trông chúng như những chiếc bánh nhiều tầng."
+        },
+        {
+          "id": "b3",
+          "text": "Lúc đầu, oxy mới tạo ra gặp ngay sắt hòa tan trong nước biển. Sắt bị gỉ, rơi xuống đáy và xếp thành những lớp đá có sọc đỏ. Những tảng đá ấy vẫn còn nằm trong lòng đất, kể lại chuyện xưa."
+        },
+        {
+          "id": "b4",
+          "text": "Khi sắt trong biển gỉ hết, oxy bắt đầu tràn ra bầu không khí, khoảng 2,4 tỷ năm trước. Về sau, ở trên cao, oxy còn tạo thành tầng ozon, như một tấm khiên che bớt ánh nắng gắt. Nhưng Trái Đất sắp trải qua một cơn lạnh buốt!",
+          "say": "Khi sắt trong biển gỉ hết, oxy bắt đầu tràn ra bầu không khí, khoảng hai phẩy bốn tỷ năm trước. Về sau, ở trên cao, oxy còn tạo thành tầng ô-dôn, như một tấm khiên che bớt ánh nắng gắt. Nhưng Trái Đất sắp trải qua một cơn lạnh buốt!"
+        }
+      ]
+    },
+    {
+      "id": "c03s03",
+      "title": "Trái Đất quả cầu tuyết",
+      "era": "Khoảng 700 triệu năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Cách đây khoảng 700 triệu năm, Trái Đất bắt đầu lạnh đi. Băng phủ trắng ở hai cực rồi lan dần ra. Băng trắng như tấm gương, phản chiếu ánh nắng đi mất, nên Trái Đất lại càng lạnh hơn.",
+          "say": "Cách đây khoảng bảy trăm triệu năm, Trái Đất bắt đầu lạnh đi. Băng phủ trắng ở hai cực rồi lan dần ra. Băng trắng như tấm gương, phản chiếu ánh nắng đi mất, nên Trái Đất lại càng lạnh hơn."
+        },
+        {
+          "id": "b2",
+          "text": "Các nhà khoa học cho rằng có lúc băng phủ gần như cả Trái Đất. Nó thành một quả cầu tuyết khổng lồ! Gió buốt thổi, trắng xóa khắp nơi. Em có biết không? Các nhà khoa học nghĩ rằng chuyện này đã xảy ra hơn một lần!"
+        },
+        {
+          "id": "b3",
+          "text": "Nhưng sự sống vẫn bám trụ. Một số sinh vật nhỏ trốn dưới lớp băng mỏng, nơi ánh nắng còn lọt qua. Số khác sống gần các núi lửa và miệng phun dưới biển, nơi vẫn còn hơi ấm."
+        },
+        {
+          "id": "b4",
+          "text": "Trong lúc ấy, núi lửa vẫn lặng lẽ thở ra những khí giữ nhiệt. Qua hàng triệu năm, Trái Đất ấm dần lên và băng bắt đầu tan. Đại dương xanh lại hiện ra. Sự sống thoát khỏi cái lạnh, và sắp có những đổi thay lớn!"
+        }
+      ]
+    },
+    {
+      "id": "c03s04",
+      "title": "Sinh vật đa bào",
+      "era": "Khoảng 600 đến 540 triệu năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Từ rất lâu, mỗi sinh vật chỉ là một tế bào lẻ loi. Nhưng rồi có những tế bào bắt đầu sống chung với nhau và chia việc. Tế bào này lo ăn, tế bào kia giữ hình dạng. Những sinh vật nhiều tế bào đầu tiên đã ra đời!"
+        },
+        {
+          "id": "b2",
+          "text": "Đây là đáy biển thời Ê-đi-a-ca-ra, hơn 540 triệu năm trước. Nhìn kìa, những sinh vật mềm mại, lạ lẫm! Dickinsonia dẹt, hình bầu dục, giống tấm thảm chùi chân. Charnia giống chiếc lá dương xỉ. Spriggina có thân dài chia đốt.",
+          "say": "Đây là đáy biển thời Ê-đi-a-ca-ra, hơn năm trăm bốn mươi triệu năm trước. Nhìn kìa, những sinh vật mềm mại, lạ lẫm! Đi-kin-xô-ni-a dẹt, hình bầu dục, giống tấm thảm chùi chân. Sác-ni-a giống chiếc lá dương xỉ. Xpri-gi-na có thân dài chia đốt."
+        },
+        {
+          "id": "b3",
+          "text": "Những sinh vật này có thể không có mắt, không có chân, cũng không có cái miệng như chúng ta biết. Chúng nằm yên trên lớp màng vi khuẩn mềm trải dưới đáy biển. Có lẽ chúng hút thức ăn từ nước. Một cuộc sống thật chậm rãi!"
+        },
+        {
+          "id": "b4",
+          "text": "Làm sao chúng ta biết được? Nhờ những hình in trong đá! Thân mềm của chúng để lại dấu trên đá, và đá giữ lại hàng trăm triệu năm. Em có biết không? Có hóa thạch Dickinsonia dài hơn một mét, cỡ một chiếc bàn học! Nhưng đáy biển sắp náo nhiệt hơn nhiều!",
+          "say": "Làm sao chúng ta biết được? Nhờ những hình in trong đá! Thân mềm của chúng để lại dấu trên đá, và đá giữ lại hàng trăm triệu năm. Em có biết không? Có hóa thạch Đi-kin-xô-ni-a dài hơn một mét, cỡ một chiếc bàn học! Nhưng đáy biển sắp náo nhiệt hơn nhiều!"
+        }
+      ]
+    },
+    {
+      "id": "c03s05",
+      "title": "Bùng nổ kỷ Cambri",
+      "era": "Khoảng 538 triệu năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Rồi khoảng 538 triệu năm trước, kỷ Cambri bắt đầu. Trong một thời gian ngắn, nếu so với tuổi của Trái Đất, rất nhiều loài vật mới xuất hiện! Chúng có mắt, có vỏ cứng, có chân. Người ta gọi đó là vụ bùng nổ Cambri.",
+          "say": "Rồi khoảng năm trăm ba mươi tám triệu năm trước, kỷ Cam-bri bắt đầu. Trong một thời gian ngắn, nếu so với tuổi của Trái Đất, rất nhiều loài vật mới xuất hiện! Chúng có mắt, có vỏ cứng, có chân. Người ta gọi đó là vụ bùng nổ Cam-bri."
+        },
+        {
+          "id": "b2",
+          "text": "Đây là Trilobite, hay còn gọi là bọ ba thùy, đang bò lổm ngổm trên đáy biển. Chúng có đôi mắt kỳ lạ làm bằng những tinh thể trong suốt như pha lê. Thân chúng có lớp vỏ cứng chia thành nhiều đốt, như một bộ áo giáp.",
+          "say": "Đây là Tri-lô-bai, hay còn gọi là bọ ba thùy, đang bò lổm ngổm trên đáy biển. Chúng có đôi mắt kỳ lạ làm bằng những tinh thể trong suốt như pha lê. Thân chúng có lớp vỏ cứng chia thành nhiều đốt, như một bộ áo giáp."
+        },
+        {
+          "id": "b3",
+          "text": "Nhưng cẩn thận! Anomalocaris, thợ săn khổng lồ của thời ấy, đang bơi tới. Nó có thể dài khoảng nửa mét, bằng cả cánh tay em. Nó dùng hai cánh tay trước có gai để quắp con mồi, và vẫy những tấm vây hai bên mình để bơi. Con mồi nhanh chóng lẩn trốn vào khe đá.",
+          "say": "Nhưng cẩn thận! A-nô-mô-ca-ris, thợ săn khổng lồ của thời ấy, đang bơi tới. Nó có thể dài khoảng nửa mét, bằng cả cánh tay em. Nó dùng hai cánh tay trước có gai để quắp con mồi, và vẫy những tấm vây hai bên mình để bơi. Con mồi nhanh chóng lẩn trốn vào khe đá."
+        },
+        {
+          "id": "b4",
+          "text": "Có những con còn kỳ quặc hơn nữa. Hallucigenia có gai nhọn trên lưng. Em có biết không? Lúc đầu các nhà khoa học vẽ nó ngược, nhầm gai thành chân! Còn Opabinia có tới năm con mắt và một chiếc vòi dài ở trước đầu.",
+          "say": "Có những con còn kỳ quặc hơn nữa. Ha-lu-xi-giê-ni-a có gai nhọn trên lưng. Em có biết không? Lúc đầu các nhà khoa học vẽ nó ngược, nhầm gai thành chân! Còn Ô-pa-bi-ni-a có tới năm con mắt và một chiếc vòi dài ở trước đầu."
+        },
+        {
+          "id": "b5",
+          "text": "Cuối cùng, hãy gặp Pikaia, một sinh vật bé nhỏ, mảnh như dải ruy băng. Dọc lưng nó có một sợi cứng như thanh que. Các nhà khoa học cho rằng Pikaia là họ hàng xa xưa của các loài có xương sống: cá, khủng long... và cả chúng ta! Vậy các loài ấy sẽ bò lên đất liền thế nào nhỉ?",
+          "say": "Cuối cùng, hãy gặp Pi-kai-a, một sinh vật bé nhỏ, mảnh như dải ruy băng. Dọc lưng nó có một sợi cứng như thanh que. Các nhà khoa học cho rằng Pi-kai-a là họ hàng xa xưa của các loài có xương sống: cá, khủng long... và cả chúng ta! Vậy các loài ấy sẽ bò lên đất liền thế nào nhỉ?"
+        }
+      ]
+    }
+  ]
+}

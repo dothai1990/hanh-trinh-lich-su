@@ -1,0 +1,259 @@
+{
+ "eohippus": {
+  "file": "eohippus.png",
+  "w": 778,
+  "h": 439,
+  "kind": "mammal",
+  "facing": "left",
+  "ground": 0.97,
+  "tail": [
+   0.85,
+   1
+  ],
+  "head": [
+   0,
+   0.2
+  ],
+  "mouth": [
+   0.01,
+   0.28
+  ],
+  "realLengthM": 0.6,
+  "note": "early horse, fox-sized; Sifrhippus-style restoration",
+  "credit": "c06/eohippus"
+ },
+ "gastornis": {
+  "file": "gastornis.png",
+  "w": 1400,
+  "h": 1258,
+  "kind": "bird",
+  "facing": "right",
+  "ground": 0.99,
+  "tail": [
+   0,
+   0.2
+  ],
+  "head": [
+   0.8,
+   1
+  ],
+  "mouth": [
+   0.97,
+   0.2
+  ],
+  "realLengthM": 2.2,
+  "note": "flightless bird; realLengthM = image width, standing height about 2 m",
+  "credit": "c06/gastornis"
+ },
+ "early_primate": {
+  "file": "early_primate.png",
+  "w": 932,
+  "h": 419,
+  "kind": "mammal",
+  "facing": "left",
+  "ground": 0.95,
+  "tail": [
+   0.7,
+   1
+  ],
+  "head": [
+   0,
+   0.18
+  ],
+  "mouth": [
+   0.01,
+   0.45
+  ],
+  "realLengthM": 0.7,
+  "note": "Plesiadapis: primate relative, not a monkey; length with tail",
+  "credit": "c06/early_primate"
+ },
+ "pakicetus": {
+  "file": "pakicetus.png",
+  "w": 718,
+  "h": 240,
+  "kind": "mammal",
+  "facing": "right",
+  "ground": 0.95,
+  "tail": [
+   0,
+   0.3
+  ],
+  "head": [
+   0.82,
+   1
+  ],
+  "mouth": [
+   0.995,
+   0.4
+  ],
+  "realLengthM": 1.5,
+  "note": "early whale ancestor, wolf-sized (hedge)",
+  "credit": "c06/pakicetus"
+ },
+ "ambulocetus": {
+  "file": "ambulocetus.png",
+  "w": 683,
+  "h": 241,
+  "kind": "marine",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": [
+   0,
+   0.25
+  ],
+  "head": [
+   0.8,
+   1
+  ],
+  "mouth": [
+   0.995,
+   0.8
+  ],
+  "realLengthM": 3,
+  "note": "walking-whale, swimming pose",
+  "credit": "c06/ambulocetus"
+ },
+ "rodhocetus": {
+  "file": "rodhocetus.png",
+  "w": 675,
+  "h": 290,
+  "kind": "marine",
+  "facing": "left",
+  "ground": 0.5,
+  "tail": [
+   0.8,
+   1
+  ],
+  "head": [
+   0,
+   0.2
+  ],
+  "mouth": [
+   0.02,
+   0.8
+  ],
+  "realLengthM": 3,
+  "note": "early whale with tiny hind legs",
+  "credit": "c06/rodhocetus"
+ },
+ "basilosaurus": {
+  "file": "basilosaurus.png",
+  "w": 687,
+  "h": 222,
+  "kind": "marine",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": [
+   0,
+   0.3
+  ],
+  "head": [
+   0.8,
+   1
+  ],
+  "mouth": [
+   0.995,
+   0.78
+  ],
+  "realLengthM": 15,
+  "note": "old elongated restoration; real size hedged 15-18 m",
+  "credit": "c06/basilosaurus"
+ },
+ "blue_whale": {
+  "file": "blue_whale.png",
+  "w": 1087,
+  "h": 166,
+  "kind": "marine",
+  "facing": "right",
+  "ground": 0.5,
+  "tail": [
+   0,
+   0.15
+  ],
+  "head": [
+   0.85,
+   1
+  ],
+  "mouth": [
+   0.99,
+   0.6
+  ],
+  "realLengthM": 25,
+  "note": "NOAA pencil drawing; real size up to 30 m",
+  "credit": "c06/blue_whale"
+ },
+ "woolly_mammoth": {
+  "file": "woolly_mammoth.png",
+  "w": 1276,
+  "h": 963,
+  "kind": "mammal",
+  "facing": "left",
+  "ground": 0.97,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": 4,
+  "note": "museum model, 3/4 front view, tusks span the left; realLengthM approx image width",
+  "credit": "c06/woolly_mammoth"
+ },
+ "woolly_rhino": {
+  "file": "woolly_rhino.png",
+  "w": 1400,
+  "h": 802,
+  "kind": "mammal",
+  "facing": "left",
+  "ground": 0.97,
+  "tail": [
+   0.9,
+   1
+  ],
+  "head": [
+   0,
+   0.3
+  ],
+  "mouth": [
+   0.04,
+   0.8
+  ],
+  "realLengthM": 3.5,
+  "credit": "c06/woolly_rhino"
+ },
+ "smilodon": {
+  "file": "smilodon.png",
+  "w": 1400,
+  "h": 856,
+  "kind": "mammal",
+  "facing": "right",
+  "ground": 0.97,
+  "tail": [
+   0,
+   0.1
+  ],
+  "head": [
+   0.8,
+   1
+  ],
+  "mouth": [
+   0.99,
+   0.55
+  ],
+  "realLengthM": 1.7,
+  "note": "short-tailed big cat with long upper canines",
+  "credit": "c06/smilodon"
+ },
+ "megatherium": {
+  "file": "megatherium.png",
+  "w": 700,
+  "h": 1037,
+  "kind": "mammal",
+  "facing": "right",
+  "ground": 0.97,
+  "tail": null,
+  "head": null,
+  "mouth": null,
+  "realLengthM": 3,
+  "note": "giant ground sloth sitting upright; realLengthM = image height (standing about 3-4 m)",
+  "credit": "c06/megatherium"
+ }
+}

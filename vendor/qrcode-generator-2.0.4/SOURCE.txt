@@ -1,0 +1,11 @@
+qrcode-generator 2.0.4 (Kazuhiko Arase), MIT licence (package.json "license": "MIT";
+the file header of qrcode.mjs states "Licensed under the MIT license").
+
+Vendored file: qrcode.mjs = package/dist/qrcode.mjs, byte-for-byte, unmodified.
+Downloaded 2026-10-12 at build time from the npm registry:
+  https://registry.npmjs.org/qrcode-generator/-/qrcode-generator-2.0.4.tgz
+  shasum (sha1)  e8b3f30922577eba52078aa9c0d5a2a74fe1fd94  (matches registry dist.shasum)
+  integrity      sha512-mZSiP6RnbHl4xL2Ap5HfkjLnmxfKcPWpWe/c+5XxCuetEenqmNFf1FH/ftXPCtFG5/TDobjsjz6sSNL0Sr8Z9g==
+The npm tarball ships no LICENSE file; LICENSE here is the standard MIT text with the
+copyright line from the qrcode.mjs header. Upstream: https://github.com/kazuhikoarase/qrcode-generator
+Used by js/ui/tablet.js (offline QR for the LAN tablet URL). Never loaded from a CDN.

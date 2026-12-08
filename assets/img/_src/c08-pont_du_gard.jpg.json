@@ -1,0 +1,15 @@
+{
+  "id": "c08/pont_du_gard",
+  "title": "Cầu máng Pông đu Ga",
+  "author": "Benh LIEU SONG",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg",
+  "changes": "",
+  "templates": [
+    "int:license-header",
+    "self|cc-by-sa-3.0"
+  ],
+  "file_title": "File:Pont du Gard BLS.jpg",
+  "src_file": "c08-pont_du_gard.jpg"
+}

@@ -1,0 +1,116 @@
+{
+  "chapter": "c04",
+  "title": "Lên đất liền",
+  "era": "500 triệu năm trước",
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "-8%",
+  "scenes": [
+    {
+      "id": "c04s01",
+      "title": "Cá có hàm",
+      "era": "Thời đại của cá, khoảng 420 đến 360 triệu năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Chúng ta đang ở thời đại của cá. Từ rất lâu trước đó, những con cá đầu tiên chưa có hàm. Miệng chúng chỉ là một cái lỗ tròn. Chúng hút bùn đáy biển để kiếm ăn, thân bọc giáp xương, như Arandaspis.",
+          "say": "Chúng ta đang ở thời đại của cá. Từ rất lâu trước đó, những con cá đầu tiên chưa có hàm. Miệng chúng chỉ là một cái lỗ tròn. Chúng hút bùn đáy biển để kiếm ăn, thân bọc giáp xương, như A-ran-đát-xpis."
+        },
+        {
+          "id": "b2",
+          "text": "Rồi một thay đổi lớn xảy ra. Các nhà khoa học cho rằng những chiếc xương gần mang của cá dần biến thành hàm. Có hàm, cá có thể cắn, nghiền và bắt con mồi lớn hơn. Biển cả bắt đầu náo nhiệt!"
+        },
+        {
+          "id": "b3",
+          "text": "Và đây là Dunkleosteus, ông vua giáp xương! Nó không có răng, mà có những tấm xương sắc như lưỡi dao. Nó dài cỡ một chiếc ô tô. Nó đớp một cái, và đàn cá nhỏ hoảng hốt bơi tán loạn.",
+          "say": "Và đây là Đan-kli-ô-xtê-ớt, ông vua giáp xương! Nó không có răng, mà có những tấm xương sắc như lưỡi dao. Nó dài cỡ một chiếc ô tô. Nó đớp một cái, và đàn cá nhỏ hoảng hốt bơi tán loạn."
+        },
+        {
+          "id": "b4",
+          "text": "Dưới biển lúc ấy còn có cả cá mập, thân thon, bơi vun vút giữa đàn cá. Em có biết không? Cá mập xuất hiện trước cả cây cối! Còn trên bờ, cây cối đang bắt đầu xanh tươi, và có ai đó sắp bò lên bờ!"
+        }
+      ]
+    },
+    {
+      "id": "c04s02",
+      "title": "Cá bò lên bờ",
+      "era": "Khoảng 375 triệu năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Bây giờ ta nhìn lên bờ. Bờ biển đã xanh rồi, với rêu và những cây nhỏ. Dưới tán lá, những con cuốn chiếu và côn trùng đầu tiên đang bò lổm ngổm trên đất liền."
+        },
+        {
+          "id": "b2",
+          "text": "Gần bờ có những đầm nước nông, ấm áp. Ở đó có loài cá vây thùy. Vây của chúng khỏe, có xương chắc, giống như cánh tay nhỏ. Chúng dùng vây chống xuống đáy bùn."
+        },
+        {
+          "id": "b3",
+          "text": "Và đây là Tiktaalik, một con cá lạ lùng! Nó có cổ, có phổi để thở không khí, và đôi vây khỏe như cánh tay. Nó chống mình lên, thò đầu khỏi mặt nước. Em có biết không? Nó chống người lên giống như em tập chống đẩy vậy!",
+          "say": "Và đây là Tíc-ta-a-lích, một con cá lạ lùng! Nó có cổ, có phổi để thở không khí, và đôi vây khỏe như cánh tay. Nó chống mình lên, thò đầu khỏi mặt nước. Em có biết không? Nó chống người lên giống như em tập chống đẩy vậy!"
+        },
+        {
+          "id": "b4",
+          "text": "Qua hàng triệu năm, vây dần dần biến thành chân. Từ Tiktaalik đến Acanthostega và Ichthyostega, những động vật bốn chân đầu tiên. Chúng có chân và ngón, nhưng vẫn sống nhiều trong nước. Con cháu của chúng sau này sẽ ra khắp đất liền!",
+          "say": "Qua hàng triệu năm, vây dần dần biến thành chân. Từ Tíc-ta-a-lích đến A-can-thô-xtê-ga và Ích-ti-ô-xtê-ga, những động vật bốn chân đầu tiên. Chúng có chân và ngón, nhưng vẫn sống nhiều trong nước. Con cháu của chúng sau này sẽ ra khắp đất liền!"
+        }
+      ]
+    },
+    {
+      "id": "c04s03",
+      "title": "Rừng than đá",
+      "era": "Kỷ Than đá, khoảng 359 đến 299 triệu năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Chào mừng đến kỷ Than đá! Khắp nơi là rừng đầm lầy ẩm ướt, hơi nước bốc lên mù mịt. Những cây vảy khổng lồ như Lepidodendron cao khoảng 30 mét, thân có hoa văn hình thoi. Quanh chúng là cỏ tháp bút và dương xỉ.",
+          "say": "Chào mừng đến kỷ Than đá! Khắp nơi là rừng đầm lầy ẩm ướt, hơi nước bốc lên mù mịt. Những cây vảy khổng lồ như Lê-pi-đô-đen-đrôn cao khoảng ba mươi mét, thân có hoa văn hình thoi. Quanh chúng là cỏ tháp bút và dương xỉ."
+        },
+        {
+          "id": "b2",
+          "text": "Các nhà khoa học cho rằng thời ấy không khí có nhiều oxy hơn bây giờ. Nhờ vậy côn trùng lớn lên thật to. Meganeura, một con chuồn chuồn khổng lồ, có đôi cánh dang rộng khoảng 70 cm. Em có biết không? Cánh của nó rộng bằng cánh một chú chim bồ câu!",
+          "say": "Các nhà khoa học cho rằng thời ấy không khí có nhiều oxy hơn bây giờ. Nhờ vậy côn trùng lớn lên thật to. Mê-ga-nê-u-ra, một con chuồn chuồn khổng lồ, có đôi cánh dang rộng khoảng bảy mươi xăng-ti-mét. Em có biết không? Cánh của nó rộng bằng cánh một chú chim bồ câu!"
+        },
+        {
+          "id": "b3",
+          "text": "Dưới đất thì có Arthropleura, một loài cuốn chiếu khổng lồ, dài hơn cả một người lớn cao, hơn hai mét! Nó bò chậm rãi giữa đám dương xỉ. Có lẽ nó ăn lá mục. Đừng sợ, nó không hung dữ đâu.",
+          "say": "Dưới đất thì có Ác-trô-plê-u-ra, một loài cuốn chiếu khổng lồ, dài hơn cả một người lớn cao, hơn hai mét! Nó bò chậm rãi giữa đám dương xỉ. Có lẽ nó ăn lá mục. Đừng sợ, nó không hung dữ đâu."
+        },
+        {
+          "id": "b4",
+          "text": "Cây già đổ xuống đầm lầy, chồng lên nhau, lớp này đến lớp khác. Bùn đất phủ lên và đè xuống suốt hàng triệu năm. Dần dần, những thân cây bị ép chặt và biến thành than đá. Than đá mà con người đốt ngày nay chính là từ những khu rừng cổ xưa ấy!"
+        }
+      ]
+    },
+    {
+      "id": "c04s04",
+      "title": "Đại tuyệt chủng kỷ Permi",
+      "era": "252 triệu năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Bây giờ là kỷ Permi. Khí hậu khô hơn và đất liền rộng lớn. Nhìn kìa, Dimetrodon với chiếc buồm trên lưng! Nhiều người nhầm nó là khủng long, nhưng không phải đâu. Nó là họ hàng xa xưa của loài thú, và sống trước khủng long rất lâu.",
+          "say": "Bây giờ là kỷ Péc-mi. Khí hậu khô hơn và đất liền rộng lớn. Nhìn kìa, Đi-mê-trô-đôn với chiếc buồm trên lưng! Nhiều người nhầm nó là khủng long, nhưng không phải đâu. Nó là họ hàng xa xưa của loài thú, và sống trước khủng long rất lâu."
+        },
+        {
+          "id": "b2",
+          "text": "Nhưng ở vùng Siberia, mặt đất bỗng nứt toác. Những ngọn núi lửa khổng lồ phun ra dòng đá nóng chảy, hết đợt này đến đợt khác. Chúng phun rất, rất lâu, có thể tới hàng trăm nghìn năm. Trời đất đỏ rực.",
+          "say": "Nhưng ở vùng Xi-bê-ri-a, mặt đất bỗng nứt toác. Những ngọn núi lửa khổng lồ phun ra dòng đá nóng chảy, hết đợt này đến đợt khác. Chúng phun rất, rất lâu, có thể tới hàng trăm nghìn năm. Trời đất đỏ rực."
+        },
+        {
+          "id": "b3",
+          "text": "Khói và khí từ núi lửa làm Trái Đất nóng lên. Biển cũng nóng dần, trở nên chua và thiếu oxy. San hô và nhiều sinh vật biển yếu dần, màu sắc nhạt đi."
+        },
+        {
+          "id": "b4",
+          "text": "Đây là cuộc đại tuyệt chủng tồi tệ nhất mà người ta biết. Khoảng 9 trong 10 loài sống dưới biển đã biến mất. Em có biết không? Lần này nhiều loài biến mất hơn cả lần của khủng long, mà em sắp gặp ở chương sau!",
+          "say": "Đây là cuộc đại tuyệt chủng tồi tệ nhất mà người ta biết. Khoảng chín trong mười loài sống dưới biển đã biến mất. Em có biết không? Lần này nhiều loài biến mất hơn cả lần của khủng long, mà em sắp gặp ở chương sau!"
+        },
+        {
+          "id": "b5",
+          "text": "Nhưng sự sống vẫn tìm ra đường. Lystrosaurus, to cỡ một con lợn, có hai chiếc ngà và chỉ ăn thực vật, sống sót và lan ra khắp nơi. Thế giới trống trải ấy là cơ hội cho những kẻ sống sót. Chẳng bao lâu nữa, những con khủng long đầu tiên sẽ xuất hiện!",
+          "say": "Nhưng sự sống vẫn tìm ra đường. Lít-xtrô-sau-rớt, to cỡ một con lợn, có hai chiếc ngà và chỉ ăn thực vật, sống sót và lan ra khắp nơi. Thế giới trống trải ấy là cơ hội cho những kẻ sống sót. Chẳng bao lâu nữa, những con khủng long đầu tiên sẽ xuất hiện!"
+        }
+      ]
+    }
+  ]
+}

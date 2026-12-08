@@ -1,0 +1,185 @@
+{
+  "chapter": "c07",
+  "title": "Tổ tiên loài người",
+  "era": "7 triệu năm trước",
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "-8%",
+  "scenes": [
+    {
+      "id": "c07s01",
+      "title": "Lucy đứng thẳng",
+      "era": "Khoảng 7 đến 3 triệu năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Để biết con người đầu tiên là ai, ta quay về châu Phi xa xưa. Các nhà khoa học cho rằng khoảng 6 đến 7 triệu năm trước, một nhóm động vật tách thành nhiều nhánh. Một nhánh dẫn tới tinh tinh, một nhánh dẫn tới chúng ta. Tinh tinh là anh em họ của ta, không phải ông bà đâu nhé!",
+          "say": "Để biết con người đầu tiên là ai, ta quay về châu Phi xa xưa. Các nhà khoa học cho rằng khoảng sáu đến bảy triệu năm trước, một nhóm động vật tách thành nhiều nhánh. Một nhánh dẫn tới tinh tinh, một nhánh dẫn tới chúng ta. Tinh tinh là anh em họ của ta, không phải ông bà đâu nhé!"
+        },
+        {
+          "id": "b2",
+          "text": "Năm 1974, ở Ê-ti-ô-pi-a, các nhà khoa học tìm thấy nhiều mảnh xương của một họ hàng rất xa của ta. Bà sống cách đây khoảng 3,2 triệu năm. Tối hôm ấy, trại có một bài hát tên là Lucy, nên ai cũng gọi bà là Lucy. Người Ê-ti-ô-pi-a còn gọi bà là Dinkinesh, nghĩa là em thật tuyệt vời.",
+          "say": "Năm một nghìn chín trăm bảy mươi tư, ở Ê-ti-ô-pi-a, các nhà khoa học tìm thấy nhiều mảnh xương của một họ hàng rất xa của ta. Bà sống cách đây khoảng ba phẩy hai triệu năm. Tối hôm ấy, trại có một bài hát tên là Lu-xi, nên ai cũng gọi bà là Lu-xi. Người Ê-ti-ô-pi-a còn gọi bà là Đin-ki-nết, nghĩa là em thật tuyệt vời."
+        },
+        {
+          "id": "b3",
+          "text": "Lucy nhỏ bé, cao khoảng 1,1 mét, cỡ một em nhỏ. Nhưng bà đi bằng hai chân như chúng ta! Các nhà khoa học nhận ra điều đó nhờ xương hông và xương đầu gối. Có lẽ bà vẫn trèo cây để ngủ cho an toàn. Đi thẳng người giúp đôi tay rảnh rang để mang đồ.",
+          "say": "Lu-xi nhỏ bé, cao khoảng một mét mốt, cỡ một em nhỏ. Nhưng bà đi bằng hai chân như chúng ta! Các nhà khoa học nhận ra điều đó nhờ xương hông và xương đầu gối. Có lẽ bà vẫn trèo cây để ngủ cho an toàn. Đi thẳng người giúp đôi tay rảnh rang để mang đồ."
+        },
+        {
+          "id": "b4",
+          "text": "Ở Tanzania, núi lửa phun tro phủ mặt đất. Mưa nhẹ làm tro mềm ra, và có lẽ hai họ hàng của Lucy đi ngang qua, để lại dấu chân. Tro khô cứng như xi măng. Năm 1978, người ta tìm thấy chúng ở Laetoli. Em có biết không? Những dấu chân ấy còn cổ hơn Lucy: khoảng 3,6 triệu năm!",
+          "say": "Ở Tan-da-ni-a, núi lửa phun tro phủ mặt đất. Mưa nhẹ làm tro mềm ra, và có lẽ hai họ hàng của Lu-xi đi ngang qua, để lại dấu chân. Tro khô cứng như xi măng. Năm một nghìn chín trăm bảy mươi tám, người ta tìm thấy chúng ở La-ê-tô-li. Em có biết không? Những dấu chân ấy còn cổ hơn Lu-xi: khoảng ba phẩy sáu triệu năm!"
+        },
+        {
+          "id": "b5",
+          "text": "Gia đình Lucy có lẽ ăn quả, lá, củ và hạt. Họ hái quả, đào củ bằng một cái que, và đập hạt cứng giữa hai hòn đá. Mẹ cõng em bé trên lưng, cả nhóm ở gần nhau cho an toàn. Chiều tối, họ trèo lên cây, và một đêm yên bình trôi qua trên những cành cao.",
+          "say": "Gia đình Lu-xi có lẽ ăn quả, lá, củ và hạt. Họ hái quả, đào củ bằng một cái que, và đập hạt cứng giữa hai hòn đá. Mẹ cõng em bé trên lưng, cả nhóm ở gần nhau cho an toàn. Chiều tối, họ trèo lên cây, và một đêm yên bình trôi qua trên những cành cao."
+        },
+        {
+          "id": "b6",
+          "text": "Gia đình ta ở châu Phi chia thành nhiều nhánh. Lucy đi bằng hai chân. Dấu chân trong tro núi lửa kể lại chuyến đi xưa ấy. Thật kỳ diệu, vài khúc xương và dấu chân mà kể được cả một câu chuyện dài. Về sau, có họ hàng biến hòn đá thường thành món đồ hữu ích. Đó là gì nhỉ?",
+          "say": "Gia đình ta ở châu Phi chia thành nhiều nhánh. Lu-xi đi bằng hai chân. Dấu chân trong tro núi lửa kể lại chuyến đi xưa ấy. Thật kỳ diệu, vài khúc xương và dấu chân mà kể được cả một câu chuyện dài. Về sau, có họ hàng biến hòn đá thường thành món đồ hữu ích. Đó là gì nhỉ?"
+        }
+      ]
+    },
+    {
+      "id": "c07s02",
+      "title": "Công cụ đá",
+      "era": "Khoảng 3,3 đến 1 triệu năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Họ hàng của ta phát hiện một điều thú vị. Đập đá vào đá sẽ tách ra một mảnh mỏng, sắc như dao. Công cụ đá cổ nhất mà ta biết hiện nay có khoảng 3,3 triệu năm, tìm thấy ở Kenya. Chưa ai biết chắc ai đã làm ra chúng. Đá rất sắc, nên em chỉ xem thôi nhé!",
+          "say": "Họ hàng của ta phát hiện một điều thú vị. Đập đá vào đá sẽ tách ra một mảnh mỏng, sắc như dao. Công cụ đá cổ nhất mà ta biết hiện nay có khoảng ba phẩy ba triệu năm, tìm thấy ở Kê-ni-a. Chưa ai biết chắc ai đã làm ra chúng. Đá rất sắc, nên em chỉ xem thôi nhé!"
+        },
+        {
+          "id": "b2",
+          "text": "Khoảng 2,6 triệu năm trước, công cụ đá được dùng nhiều hơn. Các nhà khoa học cho rằng Homo habilis, nghĩa là người khéo léo, đã làm ra chúng. Với mảnh đá sắc, họ cắt cỏ, cạo vỏ cây làm gậy đào, và đập vỡ hạt cứng. Một em nhỏ đứng xem rồi làm theo.",
+          "say": "Khoảng hai phẩy sáu triệu năm trước, công cụ đá được dùng nhiều hơn. Các nhà khoa học cho rằng Hô-mô ha-bi-lít, nghĩa là người khéo léo, đã làm ra chúng. Với mảnh đá sắc, họ cắt cỏ, cạo vỏ cây làm gậy đào, và đập vỡ hạt cứng. Một em nhỏ đứng xem rồi làm theo."
+        },
+        {
+          "id": "b3",
+          "text": "Về sau có Homo erectus, cao lớn, chân dài, rất giỏi đi xa. Gần hồ Turkana ở Kenya, các nhà khoa học tìm thấy xương một cậu bé sống khoảng 1,5 triệu năm trước. Cậu đã cao khoảng 1,6 mét! Các nhà khoa học còn tìm thấy dấu vết của họ ở tận châu Á.",
+          "say": "Về sau có Hô-mô ê-réc-tút, cao lớn, chân dài, rất giỏi đi xa. Gần hồ Tuốc-ca-na ở Kê-ni-a, các nhà khoa học tìm thấy xương một cậu bé sống khoảng một phẩy năm triệu năm trước. Cậu đã cao khoảng một mét sáu! Các nhà khoa học còn tìm thấy dấu vết của họ ở tận châu Á."
+        },
+        {
+          "id": "b4",
+          "text": "Homo erectus nghĩ ra công cụ mới là rìu tay. Họ đẽo cả hai mặt hòn đá cẩn thận thành hình giọt nước. Rìu tay cắt, chặt cành, đào đất và cạo được. Làm một chiếc cần kế hoạch và sự kiên nhẫn. Em có biết không? Người xưa làm rìu tay theo cùng một kiểu suốt hơn 1 triệu năm!",
+          "say": "Hô-mô ê-réc-tút nghĩ ra công cụ mới là rìu tay. Họ đẽo cả hai mặt hòn đá cẩn thận thành hình giọt nước. Rìu tay cắt, chặt cành, đào đất và cạo được. Làm một chiếc cần kế hoạch và sự kiên nhẫn. Em có biết không? Người xưa làm rìu tay theo cùng một kiểu suốt hơn một triệu năm!"
+        },
+        {
+          "id": "b5",
+          "text": "Làm công cụ tốt cần học rất lâu. Có lẽ các em nhỏ ngồi xem người lớn làm, rồi tự thử. Lần đầu mảnh đá vỡ sai chỗ, thì thử lại. Lần sau thành công, người lớn gật đầu. Nhờ vậy bí quyết được truyền từ cha mẹ sang con cháu, và mọi người cùng nhau học hỏi."
+        },
+        {
+          "id": "b6",
+          "text": "Đập đá tạo ra công cụ sắc từ hơn 3 triệu năm trước. Homo erectus đi xa và làm rìu tay đẹp. Các em nhỏ học bằng cách làm theo người lớn. Vậy là đôi bàn tay và cái đầu biết nghĩ giúp họ hàng ta sống tốt hơn. Đêm vẫn lạnh. Thứ gì sẽ mang ánh sáng và hơi ấm nhỉ?",
+          "say": "Đập đá tạo ra công cụ sắc từ hơn ba triệu năm trước. Hô-mô ê-réc-tút đi xa và làm rìu tay đẹp. Các em nhỏ học bằng cách làm theo người lớn. Vậy là đôi bàn tay và cái đầu biết nghĩ giúp họ hàng ta sống tốt hơn. Đêm vẫn lạnh. Thứ gì sẽ mang ánh sáng và hơi ấm nhỉ?"
+        }
+      ]
+    },
+    {
+      "id": "c07s03",
+      "title": "Chinh phục lửa",
+      "era": "Khoảng 1 triệu năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Ngày xưa, lửa tự xuất hiện: sét đánh xuống làm cỏ khô bốc cháy. Thú rừng chạy đi, và người xưa cũng sợ. Các nhà khoa học đoán rằng có một họ hàng dũng cảm đã đứng xa nhìn. Người ấy nhặt cành đang cháy bằng đầu chưa cháy, rồi mang lửa về nhà."
+        },
+        {
+          "id": "b2",
+          "text": "Trong một hang đá ở Nam Phi, người ta tìm thấy tro và xương cháy từ khoảng 1 triệu năm trước. Đó có lẽ là một trong những dấu vết cổ nhất của việc dùng lửa. Giữ lửa không dễ: phải thêm củi suốt đêm, và luôn có người trông lửa. Với họ, ngọn lửa quý như báu vật.",
+          "say": "Trong một hang đá ở Nam Phi, người ta tìm thấy tro và xương cháy từ khoảng một triệu năm trước. Đó có lẽ là một trong những dấu vết cổ nhất của việc dùng lửa. Giữ lửa không dễ: phải thêm củi suốt đêm, và luôn có người trông lửa. Với họ, ngọn lửa quý như báu vật."
+        },
+        {
+          "id": "b3",
+          "text": "Lửa giúp được rất nhiều. Nó sưởi ấm khi trời rét và xua bóng tối đi. Thú dữ cũng không dám lại gần. Củ nướng chín thì mềm và dễ ăn. Một số nhà khoa học cho rằng nhờ vậy cơ thể ta khỏe hơn. Quanh bếp lửa, mọi người ngồi sát nhau, trò chuyện và kể chuyện."
+        },
+        {
+          "id": "b4",
+          "text": "Lâu sau, người xưa học cách tự nhóm lửa. Có lẽ họ xoay nhanh một que gỗ trên tấm ván. Hoặc họ đập một số loại đá cho tia lửa bay vào mồi khô. Lửa rất nguy hiểm, nên chỉ người lớn mới được nhóm lửa. Em có biết không? Trong mọi loài vật, chỉ con người biết tự nhóm lửa!"
+        },
+        {
+          "id": "b5",
+          "text": "Dần dần, lửa đi cùng con người khắp nơi. Khoảng 400.000 năm trước, nhiều nơi đã có bếp lửa; các nhà khảo cổ tìm thấy nhiều bếp lửa cổ. Đêm đến, những đốm lửa nhỏ sáng như sao trên mặt đất. Quanh lửa, các gia đình ăn, nghỉ ngơi và kể chuyện cho nhau nghe.",
+          "say": "Dần dần, lửa đi cùng con người khắp nơi. Khoảng bốn trăm nghìn năm trước, nhiều nơi đã có bếp lửa; các nhà khảo cổ tìm thấy nhiều bếp lửa cổ. Đêm đến, những đốm lửa nhỏ sáng như sao trên mặt đất. Quanh lửa, các gia đình ăn, nghỉ ngơi và kể chuyện cho nhau nghe."
+        },
+        {
+          "id": "b6",
+          "text": "Người xưa mang lửa về và giữ lửa không tắt. Lửa cho họ hơi ấm, ánh sáng và đồ ăn chín. Sau đó họ tự nhóm được lửa, bếp lửa sáng khắp nơi. Điều tuyệt vời là ngọn lửa gắn mọi người lại gần nhau. Rồi ở châu Phi có một loại người giống chúng ta. Họ còn biết vẽ nữa đấy!"
+        }
+      ]
+    },
+    {
+      "id": "c07s04",
+      "title": "Homo sapiens và tranh hang động",
+      "era": "Khoảng 300.000 đến 12.000 năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Khoảng 300.000 năm trước, ở châu Phi, xuất hiện một loại người mới là Homo sapiens, nghĩa là người tinh khôn. Đó chính là loài của chúng ta! Ở Ma-rốc, các nhà khoa học tìm thấy những xương cổ nhất mà ta biết hiện nay của loài mình.",
+          "say": "Khoảng ba trăm nghìn năm trước, ở châu Phi, xuất hiện một loại người mới là Hô-mô xa-pi-en, nghĩa là người tinh khôn. Đó chính là loài của chúng ta! Ở Ma-rốc, các nhà khoa học tìm thấy những xương cổ nhất mà ta biết hiện nay của loài mình."
+        },
+        {
+          "id": "b2",
+          "text": "Cùng lúc ấy, ở châu Âu lạnh giá, sống những họ hàng gần của ta: người Nê-an-đéc-tan. Họ khỏe mạnh, giỏi làm công cụ, và có lẽ chăm sóc lẫn nhau. Khoảng 40.000 năm trước, họ dần biến mất, và các nhà khoa học vẫn tìm hiểu vì sao. Nhiều người ngày nay còn mang một chút gen của họ đấy.",
+          "say": "Cùng lúc ấy, ở châu Âu lạnh giá, sống những họ hàng gần của ta: người Nê-an-đéc-tan. Họ khỏe mạnh, giỏi làm công cụ, và có lẽ chăm sóc lẫn nhau. Khoảng bốn mươi nghìn năm trước, họ dần biến mất, và các nhà khoa học vẫn tìm hiểu vì sao. Nhiều người ngày nay còn mang một chút gen của họ đấy."
+        },
+        {
+          "id": "b3",
+          "text": "Người tinh khôn mang đèn đá đi sâu vào hang. Họ nghiền đất son thành màu đỏ, nghiền than củi thành màu đen. Rồi họ áp bàn tay lên vách đá và thổi màu xung quanh. Bàn tay in lại vẫn còn đó, có lẽ như lời nhắn: tôi đã ở đây. Nhiều hang khác cũng có bàn tay như thế."
+        },
+        {
+          "id": "b4",
+          "text": "Trên vách hang, người xưa vẽ ngựa, bò rừng và hươu thật sống động. Ở Pháp, tranh hang Chauvet khoảng 36.000 năm, tranh hang Lascaux khoảng 17.000 năm. Em có biết không? Tranh hang cổ nhất mà ta biết hiện nay ở In-đô-nê-xi-a, gần Việt Nam, cổ hơn 45.000 năm!",
+          "say": "Trên vách hang, người xưa vẽ ngựa, bò rừng và hươu thật sống động. Ở Pháp, tranh hang Sô-vê khoảng ba mươi sáu nghìn năm, tranh hang Lát-xcô khoảng mười bảy nghìn năm. Em có biết không? Tranh hang cổ nhất mà ta biết hiện nay ở In-đô-nê-xi-a, gần Việt Nam, cổ hơn bốn mươi lăm nghìn năm!"
+        },
+        {
+          "id": "b5",
+          "text": "Người tinh khôn thật khéo tay. Họ khâu áo ấm bằng kim xương, làm sáo xương và thổi nhạc bên bếp lửa. Họ hái cây, và cùng nhau đi săn để tìm đồ ăn. Tối đến, các em nhỏ nhảy múa quanh lửa. Họ thông minh và sáng tạo y như chúng ta."
+        },
+        {
+          "id": "b6",
+          "text": "Người tinh khôn sống ở châu Phi, còn người Nê-an-đéc-tan ở phương bắc. Người xưa in bàn tay và vẽ muông thú lên vách hang. Họ còn khâu áo và làm nhạc. Vậy là từ rất xưa, con người đã biết làm đẹp và kể chuyện bằng tranh. Rồi họ lên đường cho chuyến đi dài nhất. Họ sẽ đi đâu nhỉ?"
+        }
+      ]
+    },
+    {
+      "id": "c07s05",
+      "title": "Rời châu Phi",
+      "era": "Khoảng 70.000 đến 15.000 năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Các nhà khoa học cho rằng khoảng 60.000 đến 70.000 năm trước, từng nhóm người tinh khôn bắt đầu rời châu Phi. Không ai định đi vòng quanh thế giới. Mỗi thế hệ chỉ đi xa thêm một chút, theo thức ăn và nguồn nước. Họ hàng như Homo erectus cũng đã đi xa từ rất lâu trước đó.",
+          "say": "Các nhà khoa học cho rằng khoảng sáu mươi nghìn đến bảy mươi nghìn năm trước, từng nhóm người tinh khôn bắt đầu rời châu Phi. Không ai định đi vòng quanh thế giới. Mỗi thế hệ chỉ đi xa thêm một chút, theo thức ăn và nguồn nước. Họ hàng như Hô-mô ê-réc-tút cũng đã đi xa từ rất lâu trước đó."
+        },
+        {
+          "id": "b2",
+          "text": "Có lẽ nhiều nhóm đi dọc bờ biển, nơi dễ nhặt sò ốc và bắt cá. Hồi ấy là kỷ băng hà, biển thấp hơn, nên nhiều nơi ở Đông Nam Á là đất liền. Một số người đã tới vùng đất nay là Việt Nam. Các nhà khảo cổ tìm thấy dấu vết người xưa trong nhiều hang động ở đó."
+        },
+        {
+          "id": "b3",
+          "text": "Muốn tới châu Úc, người xưa phải vượt biển giữa các hòn đảo. Chắc hẳn họ đã làm bè hoặc thuyền. Hãy tưởng tượng một đêm biển lặng, sao sáng, cả gia đình ngồi trên bè. Em có biết không? Người xưa đã vượt biển tới châu Úc từ khoảng 50.000 năm trước, có thể còn sớm hơn nữa!",
+          "say": "Muốn tới châu Úc, người xưa phải vượt biển giữa các hòn đảo. Chắc hẳn họ đã làm bè hoặc thuyền. Hãy tưởng tượng một đêm biển lặng, sao sáng, cả gia đình ngồi trên bè. Em có biết không? Người xưa đã vượt biển tới châu Úc từ khoảng năm mươi nghìn năm trước, có thể còn sớm hơn nữa!"
+        },
+        {
+          "id": "b4",
+          "text": "Một nhóm khác đi tới châu Âu, khoảng 45.000 năm trước. Nhóm khác đi về phía đông bắc, vào những vùng rất lạnh. Hồi kỷ băng hà, một dải đất nối châu Á với châu Mỹ, gọi là cầu đất Bering. Người xưa đi bộ qua đó và tới châu Mỹ ít nhất khoảng 15.000 năm trước, có thể sớm hơn.",
+          "say": "Một nhóm khác đi tới châu Âu, khoảng bốn mươi lăm nghìn năm trước. Nhóm khác đi về phía đông bắc, vào những vùng rất lạnh. Hồi kỷ băng hà, một dải đất nối châu Á với châu Mỹ, gọi là cầu đất Bê-rinh. Người xưa đi bộ qua đó và tới châu Mỹ ít nhất khoảng mười lăm nghìn năm trước, có thể sớm hơn."
+        },
+        {
+          "id": "b5",
+          "text": "Từng bước một, qua nhiều nghìn năm, người tinh khôn đã tới gần như mọi vùng đất trên Trái Đất. Ngày nay mọi người, dù da, tóc hay tiếng nói khác nhau, đều là một loài: Homo sapiens. Chúng ta có chung những ông bà rất xa ở châu Phi. Cả thế giới là một gia đình lớn.",
+          "say": "Từng bước một, qua nhiều nghìn năm, người tinh khôn đã tới gần như mọi vùng đất trên Trái Đất. Ngày nay mọi người, dù da, tóc hay tiếng nói khác nhau, đều là một loài: Hô-mô xa-pi-en. Chúng ta có chung những ông bà rất xa ở châu Phi. Cả thế giới là một gia đình lớn."
+        },
+        {
+          "id": "b6",
+          "text": "Người tinh khôn rời châu Phi, đi dọc bờ biển sang châu Á. Họ vượt biển tới châu Úc, đi bộ sang châu Mỹ. Mọi người đều là một gia đình lớn. Điều tuyệt vời là ai cũng là họ hàng của em. Khoảng 12.000 năm trước băng tan, người ta bắt đầu trồng cây, dựng làng. Chuyện gì sẽ đến nhỉ?",
+          "say": "Người tinh khôn rời châu Phi, đi dọc bờ biển sang châu Á. Họ vượt biển tới châu Úc, đi bộ sang châu Mỹ. Mọi người đều là một gia đình lớn. Điều tuyệt vời là ai cũng là họ hàng của em. Khoảng mười hai nghìn năm trước băng tan, người ta bắt đầu trồng cây, dựng làng. Chuyện gì sẽ đến nhỉ?"
+        }
+      ]
+    }
+  ]
+}

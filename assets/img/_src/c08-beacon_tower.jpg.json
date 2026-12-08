@@ -1,0 +1,15 @@
+{
+  "id": "c08/beacon_tower",
+  "title": "Tháp phong hỏa trên Vạn Lý Trường Thành",
+  "author": "Ray Cheung",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beacon_tower,_JinShan_Ridge_Great_Wall.jpg",
+  "changes": "",
+  "templates": [
+    "int:license-header",
+    "self|cc-by-sa-4.0"
+  ],
+  "file_title": "File:Beacon tower, JinShan Ridge Great Wall.jpg",
+  "src_file": "c08-beacon_tower.jpg"
+}

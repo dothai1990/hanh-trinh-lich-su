@@ -1,0 +1,32 @@
+<!doctype html>
+<!--
+  index.html — app shell for "Hành Trình Lịch Sử" (spec §2, §3.9; iteration-2 spec §1).
+  Role: single page; js/main.js picks the mode (app router / ?still=1 / ?check=...).
+  Must be served over http (serve.py) — ES modules refuse file://. No CDN, no network.
+  Tablet: manifest.webmanifest + apple-* meta make "Add to Home Screen" open full screen
+  (no service worker: plain http on a LAN IP is not a secure context).
+-->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#05060c">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Lịch Sử">
+  <meta name="format-detection" content="telephone=no">
+  <title>Hành Trình Lịch Sử</title>
+  <link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2305060c'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%23ffb347'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%235fd4ff' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <main id="app"></main>
+  <noscript><p class="noscript">Trang này cần bật JavaScript. Hãy mở bằng tệp <b>play.bat</b>.</p></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

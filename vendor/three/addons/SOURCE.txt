@@ -1,0 +1,22 @@
+three.js r180 example add-ons (Three.js Authors), MIT licence (same licence as ../LICENSE; the
+examples/jsm files carry no per-file @license header upstream).
+
+Downloaded 2026-10-16 from the npm package three@0.180.0 (the exact version of ../three.core.js:
+REVISION '180', and the npm build/three.core.js sha256 eb077d24... equals the vendored file):
+  https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/loaders/GLTFLoader.js
+  https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/utils/BufferGeometryUtils.js
+  https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/utils/SkeletonUtils.js
+
+ONE local change per file (no import map exists in this app, and Safari < 16.4 has none):
+the bare specifier  } from 'three';  was rewritten to  } from '../../three.module.js';
+so the add-ons share the vendored three.js instance that js/core/three3d.js loadThree() imports
+(same absolute URL = same module instance). Nothing else was touched.
+
+                                  upstream sha256                                                   vendored sha256 (after the import rewrite)
+  loaders/GLTFLoader.js           67ac5551fdafa6e349bd80c8f8e5e39c136d6b2fb1ad647db9abb21dc86f9e4a  979269c237f704ffa4a37d3800ec21f237c017e40f8e28b1cd7accf5b2377574
+  utils/BufferGeometryUtils.js    fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751  748066188940e858e5d48985866e84a6e6691fc31776ea59d9d89c1a7f6fe6cd
+  utils/SkeletonUtils.js          0761b1e003917b215d25dd81439d854b36034b5a57ce84c2cfe3b02428d7b253  5265bc14b682b9e67af004b999c5cc897bb54d8ab2dc7b739265ddc98940237a
+
+Used only by js/fx3d/characters.js (dynamic import inside preloadCharacters, so scenes that do not
+use glTF characters never load them). Never loaded from a CDN at runtime. Upgrading three.js means
+re-downloading these three files at the new version and redoing the one-line rewrite.

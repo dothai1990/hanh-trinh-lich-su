@@ -1,0 +1,15 @@
+{
+  "id": "c08/colosseum",
+  "title": "Colosseum ở Rô-ma",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome_and_Roman_forum.jpg",
+  "changes": "",
+  "templates": [
+    "int:license-header",
+    "self|cc-zero"
+  ],
+  "file_title": "File:Colosseum of Rome and Roman forum.jpg",
+  "src_file": "c08-colosseum.jpg"
+}

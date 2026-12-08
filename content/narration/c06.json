@@ -1,0 +1,113 @@
+{
+  "chapter": "c06",
+  "title": "Thú có vú lên ngôi",
+  "era": "66 triệu năm trước",
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "-8%",
+  "scenes": [
+    {
+      "id": "c06s01",
+      "title": "Sau thảm họa",
+      "era": "Khoảng 66 đến 50 triệu năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Bụi đã lắng xuống. Mặt Trời lại chiếu sáng trên mặt đất xám xịt, khoảng 66 triệu năm trước. Những cây dương xỉ mọc lại trước tiên. Rồi những chú thú nhỏ có lông, bé như con chuột, ló ra khỏi hang. Chúng đã sống cạnh khủng long từ lâu, nhưng giờ cả thế giới đang chờ chúng!",
+          "say": "Bụi đã lắng xuống. Mặt Trời lại chiếu sáng trên mặt đất xám xịt, khoảng sáu mươi sáu triệu năm trước. Những cây dương xỉ mọc lại trước tiên. Rồi những chú thú nhỏ có lông, bé như con chuột, ló ra khỏi hang. Chúng đã sống cạnh khủng long từ lâu, nhưng giờ cả thế giới đang chờ chúng!"
+        },
+        {
+          "id": "b2",
+          "text": "Khi khủng long lớn không còn nữa, loài thú có cả thế giới để sống. Các nhà khoa học cho rằng chúng lớn lên khá nhanh. Sau vài trăm nghìn năm, đã có con to cỡ con mèo. Sau chưa đến 1 triệu năm, có con to cỡ con chó lớn. Sau khoảng 10 triệu năm, có con to cỡ con bò!",
+          "say": "Khi khủng long lớn không còn nữa, loài thú có cả thế giới để sống. Các nhà khoa học cho rằng chúng lớn lên khá nhanh. Sau vài trăm nghìn năm, đã có con to cỡ con mèo. Sau chưa đến một triệu năm, có con to cỡ con chó lớn. Sau khoảng mười triệu năm, có con to cỡ con bò!"
+        },
+        {
+          "id": "b3",
+          "text": "Lúc ấy Trái Đất ấm hơn bây giờ rất nhiều. Các nhà khoa học cho rằng rừng xanh mọc cả gần cực. Trên cành cây có những con linh trưởng nhỏ, mắt to, tay biết nắm cành. Chúng là họ hàng rất xa của loài khỉ và của chúng ta! Chiều xuống, một chú dơi bay ra khỏi hốc cây."
+        },
+        {
+          "id": "b4",
+          "text": "Từ bụi rậm, một chú ngựa tí hon bước ra. Nó tên là Eohippus, nghĩa là ngựa bình minh, và nó nhấm nháp lá mềm trong rừng. Qua hàng triệu năm, chân ngựa dần chỉ còn một móng như ngựa ngày nay. Em có biết không? Con ngựa đầu tiên chỉ to cỡ con cáo, và chân trước có tới 4 ngón!",
+          "say": "Từ bụi rậm, một chú ngựa tí hon bước ra. Nó tên là Ê-ô-híp-pút, nghĩa là ngựa bình minh, và nó nhấm nháp lá mềm trong rừng. Qua hàng triệu năm, chân ngựa dần chỉ còn một móng như ngựa ngày nay. Em có biết không? Con ngựa đầu tiên chỉ to cỡ con cáo, và chân trước có tới bốn ngón!"
+        },
+        {
+          "id": "b5",
+          "text": "Một con chim khổng lồ bước tới! Nó là Gastornis, cao khoảng 2 mét, bằng cái cửa ra vào, và không biết bay. Người ta từng nghĩ nó đi săn, nay nhiều nhà khoa học cho rằng nó ăn hạt và quả. Nó bước chậm rãi giữa khu rừng ấm, chẳng vội vàng gì.",
+          "say": "Một con chim khổng lồ bước tới! Nó là Ga-xtoóc-nít, cao khoảng hai mét, bằng cái cửa ra vào, và không biết bay. Người ta từng nghĩ nó đi săn, nay nhiều nhà khoa học cho rằng nó ăn hạt và quả. Nó bước chậm rãi giữa khu rừng ấm, chẳng vội vàng gì."
+        },
+        {
+          "id": "b6",
+          "text": "Sau thảm họa, những chú thú nhỏ ló ra khỏi hang và lớn lên khá nhanh. Trong rừng ấm có linh trưởng nhỏ, ngựa tí hon và cả chim khổng lồ. Vậy là một thời đại mới đã mở ra cho loài thú. Bên bờ nước xa kia, một con thú có lông sắp làm việc bất ngờ: trở về biển!"
+        }
+      ]
+    },
+    {
+      "id": "c06s02",
+      "title": "Cá voi trở về biển",
+      "era": "Khoảng 50 đến 35 triệu năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Ta đến bên một dòng sông, nay là nước Pakistan, khoảng 50 triệu năm trước. Một con thú bốn chân, to cỡ con chó, lội xuống nước tìm thức ăn. Nó tên là Pakicetus. Các nhà khoa học tìm thấy xương tai của nó, và xương tai ấy giống xương tai cá voi! Đó là một manh mối lớn.",
+          "say": "Ta đến bên một dòng sông, nay là nước Pa-ki-xtan, khoảng năm mươi triệu năm trước. Một con thú bốn chân, to cỡ con chó, lội xuống nước tìm thức ăn. Nó tên là Pa-ki-xê-tút. Các nhà khoa học tìm thấy xương tai của nó, và xương tai ấy giống xương tai cá voi! Đó là một manh mối lớn."
+        },
+        {
+          "id": "b2",
+          "text": "Ít lâu sau, khoảng 49 triệu năm trước, có Ambulocetus, nghĩa là cá voi biết đi. Nó dài khoảng 3 mét, thân hình giống cá sấu. Nó đi được trên cạn, và bơi giỏi nhờ đôi chân sau to có màng. Nó nằm im dưới nước, chỉ lộ đôi mắt, nhìn đàn cá bơi qua.",
+          "say": "Ít lâu sau, khoảng bốn mươi chín triệu năm trước, có Am-bu-lô-xê-tút, nghĩa là cá voi biết đi. Nó dài khoảng ba mét, thân hình giống cá sấu. Nó đi được trên cạn, và bơi giỏi nhờ đôi chân sau to có màng. Nó nằm im dưới nước, chỉ lộ đôi mắt, nhìn đàn cá bơi qua."
+        },
+        {
+          "id": "b3",
+          "text": "Đời này nối đời khác, chân sau nhỏ dần còn đuôi thì khỏe dần. Rồi có Basilosaurus, sống ở biển khoảng 40 triệu năm trước. Nó dài khoảng 15 đến 18 mét, dài hơn cả một chiếc xe buýt! Hai chân sau của nó bé xíu, bé đến mức không thể đi được nữa.",
+          "say": "Đời này nối đời khác, chân sau nhỏ dần còn đuôi thì khỏe dần. Rồi có Ba-xi-lô-sau-rớt, sống ở biển khoảng bốn mươi triệu năm trước. Nó dài khoảng mười lăm đến mười tám mét, dài hơn cả một chiếc xe buýt! Hai chân sau của nó bé xíu, bé đến mức không thể đi được nữa."
+        },
+        {
+          "id": "b4",
+          "text": "Cứ thế, chân trước thành chân chèo, đuôi thành vây đuôi to. Lỗ mũi cũng dời dần lên đỉnh đầu, để cá voi thở mà không cần ngẩng đầu. Từ con thú đi trên cạn đã thành cá voi! Em có biết không? Họ hàng gần nhất còn sống của cá voi là con hà mã!"
+        },
+        {
+          "id": "b5",
+          "text": "Cá voi xanh là con vật lớn nhất mà người ta từng biết, lớn hơn cả khủng long! Nó dài khoảng 30 mét, hơn hai chiếc xe buýt. Cá voi không phải là cá: chúng thở bằng không khí và cho con bú sữa.",
+          "say": "Cá voi xanh là con vật lớn nhất mà người ta từng biết, lớn hơn cả khủng long! Nó dài khoảng ba mươi mét, hơn hai chiếc xe buýt. Cá voi không phải là cá: chúng thở bằng không khí và cho con bú sữa."
+        },
+        {
+          "id": "b6",
+          "text": "Một con thú bốn chân lội xuống sông tìm thức ăn, rồi đời này nối đời khác. Chân sau nhỏ dần, chân trước thành chân chèo, đuôi thành vây đuôi to. Thật kỳ diệu khi cơ thể đổi thay từng chút một qua hàng triệu năm! Còn ở phương bắc, Trái Đất đang chậm rãi lạnh đi. Chuyện gì sẽ đến nhỉ?"
+        }
+      ]
+    },
+    {
+      "id": "c06s03",
+      "title": "Kỷ băng hà và voi ma mút",
+      "era": "Khoảng 2,6 triệu đến 11.700 năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Rồi Trái Đất lạnh dần. Ở phương bắc, những tảng băng khổng lồ phủ lên mặt đất, nhiều nơi dày hơn 3 km. Băng tràn tới rồi lại lùi đi, nhiều lần. Người ta gọi đó là kỷ băng hà. Nhiều nước hóa băng nên biển hạ thấp, và những dải đất mới nổi lên nối các vùng với nhau!",
+          "say": "Rồi Trái Đất lạnh dần. Ở phương bắc, những tảng băng khổng lồ phủ lên mặt đất, nhiều nơi dày hơn ba ki-lô-mét. Băng tràn tới rồi lại lùi đi, nhiều lần. Người ta gọi đó là kỷ băng hà. Nhiều nước hóa băng nên biển hạ thấp, và những dải đất mới nổi lên nối các vùng với nhau!"
+        },
+        {
+          "id": "b2",
+          "text": "Trên thảo nguyên lạnh lẽo, một gia đình voi ma mút lông xoăn bước đi trong tuyết. Bộ lông dày, đôi tai nhỏ và lớp mỡ dưới da giữ ấm cho chúng. Con đầu đàn có lẽ dùng ngà cong, dài tới khoảng 4 mét, để gạt tuyết tìm cỏ. Phía sau, một con tê giác lông dày đang gặm cỏ.",
+          "say": "Trên thảo nguyên lạnh lẽo, một gia đình voi ma mút lông xoăn bước đi trong tuyết. Bộ lông dày, đôi tai nhỏ và lớp mỡ dưới da giữ ấm cho chúng. Con đầu đàn có lẽ dùng ngà cong, dài tới khoảng bốn mét, để gạt tuyết tìm cỏ. Phía sau, một con tê giác lông dày đang gặm cỏ."
+        },
+        {
+          "id": "b3",
+          "text": "Giờ ta sang châu Mỹ. Con lười đất khổng lồ này to cỡ một con voi, họ hàng của những con lười bé xíu ngày nay. Nó đứng bằng hai chân sau để hái lá. Trên tảng đá, hổ răng kiếm ngáp dài, lộ răng nanh dài gần bằng cây bút chì! Dù gọi là hổ, nó không phải hổ thật đâu."
+        },
+        {
+          "id": "b4",
+          "text": "Trong thế giới băng giá ấy cũng có con người. Họ mặc áo lông, đứng trên sườn đồi nhìn đàn voi ma mút từ xa. Người xưa vẽ voi ma mút lên vách hang, từng nét một, bên ánh lửa. Có nơi, họ còn dựng lều bằng xương voi ma mút và da thú, ấm áp bên bếp lửa."
+        },
+        {
+          "id": "b5",
+          "text": "Khoảng 11.700 năm trước, đợt lạnh lớn kết thúc. Voi ma mút thưa dần; các nhà khoa học còn tìm hiểu vì sao. Em có biết không? Những con voi ma mút cuối cùng sống trên đảo Vran-ghen đến khoảng 4.000 năm trước. Lúc ấy, kim tự tháp Ai Cập đã xây xong rồi!",
+          "say": "Khoảng mười một nghìn bảy trăm năm trước, đợt lạnh lớn kết thúc. Voi ma mút thưa dần; các nhà khoa học còn tìm hiểu vì sao. Em có biết không? Những con voi ma mút cuối cùng sống trên đảo Vran-ghen đến khoảng bốn nghìn năm trước. Lúc ấy, kim tự tháp Ai Cập đã xây xong rồi!"
+        },
+        {
+          "id": "b6",
+          "text": "Trái Đất lạnh dần, băng phủ phương bắc. Trong thế giới băng giá ấy có voi ma mút lông xoăn, lười đất và hổ răng kiếm. Con người mặc áo lông, vẽ voi ma mút lên vách hang. Điều tuyệt vời là cả thú lẫn người đều tìm ra cách giữ ấm. Còn con người đầu tiên là ai?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "chapter": "c01",
+  "title": "Vũ trụ ra đời",
+  "era": "13,8 tỷ năm trước",
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "-8%",
+  "scenes": [
+    {
+      "id": "c01s01",
+      "title": "Vụ nổ lớn",
+      "era": "13,8 tỷ năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Em hãy tưởng tượng một màn đêm tối đen. Cách đây 13,8 tỷ năm, chưa có sao, chưa có Mặt Trời, chưa có cả thời gian như bây giờ. Chỉ có một chấm sáng bé xíu đang nhấp nháy. Cả vũ trụ khi ấy nằm gọn trong chấm sáng đó, nhỏ hơn một hạt cát!",
+          "say": "Em hãy tưởng tượng một màn đêm tối đen. Cách đây mười ba phẩy tám tỷ năm, chưa có sao, chưa có Mặt Trời, chưa có cả thời gian như bây giờ. Chỉ có một chấm sáng bé xíu đang nhấp nháy. Cả vũ trụ khi ấy nằm gọn trong chấm sáng đó, nhỏ hơn một hạt cát!"
+        },
+        {
+          "id": "b2",
+          "text": "Bỗng nhiên, bùm! Chấm sáng nở bung ra, nhanh hơn bất cứ thứ gì em từng thấy. Nhưng đó không phải là một quả bom nổ trong không gian đâu nhé. Chính bản thân không gian đã giãn ra, giãn ra thật nhanh. Các nhà khoa học gọi khoảnh khắc ấy là Vụ Nổ Lớn."
+        },
+        {
+          "id": "b3",
+          "text": "Lúc đầu, vũ trụ là một nồi súp lửa nóng bỏng và đặc quánh. Vô số hạt bé tí xíu va vào nhau chan chát, lao đi vun vút. Em có biết không? Khi ấy nóng hơn cả tâm Mặt Trời rất nhiều lần, nóng hơn bất cứ thứ gì bây giờ!"
+        },
+        {
+          "id": "b4",
+          "text": "Nhưng vũ trụ cứ lớn dần và nguội dần. Ánh sáng trắng chói chuyển sang vàng cam, rồi đỏ thẫm. Các hạt trôi ra xa nhau. Vũ trụ vẫn đang giãn ra cho đến tận hôm nay, ngay lúc em nghe câu chuyện này. Vậy những hạt bé xíu ấy sẽ làm gì tiếp theo nhỉ?"
+        }
+      ]
+    },
+    {
+      "id": "c01s02",
+      "title": "Hạt và nguyên tử đầu tiên",
+      "era": "Vài phút đến 380.000 năm sau Vụ Nổ Lớn",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Chỉ sau vài phút, vũ trụ nguội bớt. Một hạt proton đứng một mình đã là hạt nhân hydro. Còn hai proton nắm tay hai neutron thì thành hạt nhân heli. Tách, tách, các hạt dính vào nhau. Hydro và heli là hai chất nhẹ nhất.",
+          "say": "Chỉ sau vài phút, vũ trụ nguội bớt. Một hạt prô-tôn đứng một mình đã là hạt nhân hi-đrô. Còn hai prô-tôn nắm tay hai nơ-tron thì thành hạt nhân heli. Tách, tách, các hạt dính vào nhau. Hi-đrô và heli là hai chất nhẹ nhất."
+        },
+        {
+          "id": "b2",
+          "text": "Rồi 380.000 năm trôi qua. Vũ trụ lúc ấy như một màn sương sáng mờ mịt, ánh sáng không đi xa nổi. Khi đã nguội đủ, các hạt electron nhỏ bé bị hạt nhân giữ lại. Những nguyên tử đầu tiên ra đời! Sương tan đi, và ánh sáng lần đầu tiên được bay đi tự do.",
+          "say": "Rồi ba trăm tám mươi nghìn năm trôi qua. Vũ trụ lúc ấy như một màn sương sáng mờ mịt, ánh sáng không đi xa nổi. Khi đã nguội đủ, các hạt ê-léc-trôn nhỏ bé bị hạt nhân giữ lại. Những nguyên tử đầu tiên ra đời! Sương tan đi, và ánh sáng lần đầu tiên được bay đi tự do."
+        },
+        {
+          "id": "b3",
+          "text": "Ánh sáng đầu tiên ấy vẫn còn bay đến chúng ta, như một tiếng vang xa xôi. Các nhà khoa học đã chụp được nó thành bản đồ đốm đốm này. Em có biết không? Hồi xưa, tivi cũ hay bị nhiễu hạt li ti. Một phần nhỏ những hạt ấy chính là ánh sáng đầu tiên của vũ trụ!"
+        },
+        {
+          "id": "b4",
+          "text": "Sau đó, vũ trụ bước vào Thời kỳ Tối Tăm. Chưa có ngôi sao nào cả. Chỉ có những đám mây khí hydro và heli lặng lẽ trôi trong bóng tối. Nhưng đừng lo, lực hấp dẫn đang âm thầm làm việc, kéo các đám mây lại gần nhau. Em đoán xem, điều kỳ diệu nào sắp xảy ra?",
+          "say": "Sau đó, vũ trụ bước vào Thời kỳ Tối Tăm. Chưa có ngôi sao nào cả. Chỉ có những đám mây khí hi-đrô và heli lặng lẽ trôi trong bóng tối. Nhưng đừng lo, lực hấp dẫn đang âm thầm làm việc, kéo các đám mây lại gần nhau. Em đoán xem, điều kỳ diệu nào sắp xảy ra?"
+        }
+      ]
+    },
+    {
+      "id": "c01s03",
+      "title": "Ngôi sao đầu tiên",
+      "era": "100–200 triệu năm sau Vụ Nổ Lớn",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Hàng triệu năm trôi qua trong im lặng. Lực hấp dẫn, như một bàn tay vô hình, kéo khí lại gần nhau. Em nhìn xem, những đám khí bắt đầu xoáy tròn, đặc dần lên, đặc dần lên."
+        },
+        {
+          "id": "b2",
+          "text": "Một cụm khí lớn nhất bị nén lại, nén lại mãi. Càng nén, trái tim của nó càng nóng. Nó hồng lên, rồi đỏ rực, rồi cam sáng như cục than hồng. Chỉ nóng thêm một chút nữa thôi!"
+        },
+        {
+          "id": "b3",
+          "text": "Và rồi... bùng lên! Sâu bên trong, các nguyên tử hydro bị ép sát nhau và hợp thành heli. Ánh sáng khổng lồ tỏa ra. Đó là phản ứng nhiệt hạch. Ngôi sao đầu tiên bừng sáng, xanh trắng chói lòa! Em có biết không? Những ngôi sao đầu tiên có thể nặng hơn Mặt Trời hàng chục lần.",
+          "say": "Và rồi... bùng lên! Sâu bên trong, các nguyên tử hi-đrô bị ép sát nhau và hợp thành heli. Ánh sáng khổng lồ tỏa ra. Đó là phản ứng nhiệt hạch. Ngôi sao đầu tiên bừng sáng, xanh trắng chói lòa! Em có biết không? Những ngôi sao đầu tiên có thể nặng hơn Mặt Trời hàng chục lần."
+        },
+        {
+          "id": "b4",
+          "text": "Rồi từng ngôi sao bật sáng lên, lấp lánh khắp bầu trời. Một ngôi, hai ngôi, rồi hàng nghìn ngôi. Bình minh của vũ trụ đã đến! Sau bóng tối dài, cuối cùng vũ trụ cũng có ánh sáng. Nhưng các ngôi sao không thích ở một mình đâu. Chúng sẽ rủ nhau làm gì nhỉ?"
+        }
+      ]
+    },
+    {
+      "id": "c01s04",
+      "title": "Thiên hà",
+      "era": "Hàng trăm triệu năm sau Vụ Nổ Lớn",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Các ngôi sao thích đi cùng nhau lắm. Chúng tụ lại thành từng nhóm, quay quanh nhau như những người bạn chơi trò đuổi bắt. Càng nhiều sao rủ nhau thì nhóm càng lớn."
+        },
+        {
+          "id": "b2",
+          "text": "Cuối cùng, hàng tỷ ngôi sao cùng khí và bụi xoay thành một chiếc đĩa khổng lồ. Nó có lõi sáng ở giữa và những cánh tay uốn lượn. Đó là một thiên hà xoắn ốc, đẹp như bông hoa ánh sáng. Dải Ngân Hà của chúng ta cũng có hình dạng như thế."
+        },
+        {
+          "id": "b3",
+          "text": "Nhưng thiên hà đôi khi cũng gặp nhau. Hai thiên hà từ từ lại gần, xuyên qua nhau, hòa vào nhau. Chúng kéo ra những dải sao dài lấp lánh. Đừng lo, giữa các ngôi sao có rất nhiều khoảng trống, nên sao hiếm khi chạm nhau."
+        },
+        {
+          "id": "b4",
+          "text": "Bây giờ, hãy cùng lùi ra thật xa. Và xa nữa. Mỗi đốm sáng nhỏ này không phải một ngôi sao, mà là cả một thiên hà! Đây là ảnh thật do kính viễn vọng Hubble chụp. Em có biết không? Có hàng trăm tỷ thiên hà, có thể còn nhiều hơn.",
+          "say": "Bây giờ, hãy cùng lùi ra thật xa. Và xa nữa. Mỗi đốm sáng nhỏ này không phải một ngôi sao, mà là cả một thiên hà! Đây là ảnh thật do kính viễn vọng Háp-bồ chụp. Em có biết không? Có hàng trăm tỷ thiên hà, có thể còn nhiều hơn."
+        }
+      ]
+    },
+    {
+      "id": "c01s05",
+      "title": "Bụi sao làm nên chúng ta",
+      "era": "Hàng tỷ năm sau Vụ Nổ Lớn",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Bên trong mỗi ngôi sao lớn là một chiếc lò rèn khổng lồ. Nó ép hydro thành heli. Rồi ép heli thành cacbon và oxy, lớp này nằm trong lớp kia như củ hành. Cacbon và oxy chính là những chất có trong cơ thể em đấy!",
+          "say": "Bên trong mỗi ngôi sao lớn là một chiếc lò rèn khổng lồ. Nó ép hi-đrô thành heli. Rồi ép heli thành cacbon và oxy, lớp này nằm trong lớp kia như củ hành. Cacbon và oxy chính là những chất có trong cơ thể em đấy!"
+        },
+        {
+          "id": "b2",
+          "text": "Nhưng ngôi sao nào rồi cũng già đi. Khi nhiên liệu sắp hết, một ngôi sao lớn phình to ra, đỏ rực như quả bóng lửa khổng lồ. Người ta gọi đó là sao khổng lồ đỏ. Em hãy nhìn nó phình to ra, to mãi."
+        },
+        {
+          "id": "b3",
+          "text": "Lõi của nó đã biến thành sắt, và sắt thì không làm ra thêm năng lượng được nữa. Lõi sập xuống chỉ trong chớp mắt, rồi... ầm! Ngôi sao nổ tung thành siêu tân tinh. Em có biết không? Vụ nổ ấy có thể sáng ngang cả một thiên hà trong nhiều tuần liền!"
+        },
+        {
+          "id": "b4",
+          "text": "Vụ nổ vung bụi sao đi khắp không gian. Sắt, oxy, cacbon và nhiều nguyên tố nặng khác được tạo ra trong các ngôi sao và siêu tân tinh. Còn rất nhiều vàng đến từ những vụ va chạm giữa các sao neutron. Vậy nên vàng cũng là bụi sao đấy!",
+          "say": "Vụ nổ vung bụi sao đi khắp không gian. Sắt, oxy, cacbon và nhiều nguyên tố nặng khác được tạo ra trong các ngôi sao và siêu tân tinh. Còn rất nhiều vàng đến từ những vụ va chạm giữa các sao nơ-tron. Vậy nên vàng cũng là bụi sao đấy!"
+        },
+        {
+          "id": "b5",
+          "text": "Hàng tỷ năm sau, bụi sao gom lại thành Mặt Trời, Trái Đất xanh bé nhỏ, và cả chúng ta. Sắt trong máu em, canxi trong xương em, đều từng được nấu trong các ngôi sao. Em được làm từ bụi sao! Tiếp theo, hãy xem Mặt Trời và Trái Đất ra đời thế nào nhé."
+        }
+      ]
+    }
+  ]
+}

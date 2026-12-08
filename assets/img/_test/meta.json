@@ -1,0 +1,25 @@
+{
+  "dino": {
+    "file": "dino.png",
+    "w": 1177,
+    "h": 499,
+    "kind": "dinosaur",
+    "facing": "right",
+    "ground": 0.974,
+    "tail": [
+      0.0,
+      0.34
+    ],
+    "head": [
+      0.8,
+      1.0
+    ],
+    "mouth": [
+      0.994,
+      0.164
+    ],
+    "realLengthM": 6,
+    "credit": null,
+    "note": "Engine test placeholder drawn with Pillow by the T1 engine agent; not a real animal image."
+  }
+}

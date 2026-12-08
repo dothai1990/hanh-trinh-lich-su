@@ -1,0 +1,179 @@
+{
+  "chapter": "c05",
+  "title": "Thời khủng long",
+  "era": "252–66 triệu năm trước",
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "-8%",
+  "scenes": [
+    {
+      "id": "c05s01",
+      "title": "Những con khủng long đầu tiên",
+      "era": "Kỷ Tam Điệp, khoảng 230 triệu năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Chúng ta đang ở kỷ Tam Điệp, khoảng 230 triệu năm trước. Hồi ấy, mọi vùng đất dính liền thành một siêu lục địa khổng lồ tên là Pangea. Phần lớn nơi đây là sa mạc khô nóng, nắng như đổ lửa.",
+          "say": "Chúng ta đang ở kỷ Tam Điệp, khoảng hai trăm ba mươi triệu năm trước. Hồi ấy, mọi vùng đất dính liền thành một siêu lục địa khổng lồ tên là Pan-gê-a. Phần lớn nơi đây là sa mạc khô nóng, nắng như đổ lửa."
+        },
+        {
+          "id": "b2",
+          "text": "Nhìn kìa, có một con vật chạy rất nhanh qua đồng bụi! Nó chạy bằng hai chân sau, thân mình thon, đuôi dài giữ thăng bằng. Đây là một trong những khủng long đầu tiên, như Herrerasaurus, dài cỡ một chiếc ô tô.",
+          "say": "Nhìn kìa, có một con vật chạy rất nhanh qua đồng bụi! Nó chạy bằng hai chân sau, thân mình thon, đuôi dài giữ thăng bằng. Đây là một trong những khủng long đầu tiên, như Hê-rê-ra-xô-rớt, dài cỡ một chiếc ô tô."
+        },
+        {
+          "id": "b3",
+          "text": "Còn đây là Coelophysis, đọc là Xê-lô-phi-xít. Chúng nhỏ nhẹ và nhanh nhẹn, có lẽ còn đi săn thành đàn. Em có biết không? Hồi đó khủng long chưa phải là bá chủ đâu. Chúng chỉ là những con vật bé nhỏ giữa nhiều loài bò sát khác.",
+          "say": "Còn đây là Xê-lô-phi-xít. Chúng nhỏ nhẹ và nhanh nhẹn, có lẽ còn đi săn thành đàn. Em có biết không? Hồi đó khủng long chưa phải là bá chủ đâu. Chúng chỉ là những con vật bé nhỏ giữa nhiều loài bò sát khác."
+        },
+        {
+          "id": "b4",
+          "text": "Nhưng Trái Đất không bao giờ đứng yên. Mặt đất rung lên và nứt toác. Siêu lục địa Pangea bắt đầu tách ra. Các mảnh đất trôi xa nhau rất chậm, chỉ bằng tốc độ móng tay em mọc. Một thời đại mới sắp bắt đầu, kỷ Jura, thời của những người khổng lồ!",
+          "say": "Nhưng Trái Đất không bao giờ đứng yên. Mặt đất rung lên và nứt toác. Siêu lục địa Pan-gê-a bắt đầu tách ra. Các mảnh đất trôi xa nhau rất chậm, chỉ bằng tốc độ móng tay em mọc. Một thời đại mới sắp bắt đầu, kỷ Giu-ra, thời của những người khổng lồ!"
+        }
+      ]
+    },
+    {
+      "id": "c05s02",
+      "title": "Những người khổng lồ kỷ Jura",
+      "era": "Khoảng 150 triệu năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Chào mừng đến kỷ Jura! Không khí ẩm ướt, sương mù lững lờ giữa rừng dương xỉ, cây tuế và cây thông. Chưa có hoa, cũng chưa có cỏ, chỉ có một màu xanh thẫm mát lành. Cả khu rừng như đang thở.",
+          "say": "Chào mừng đến kỷ Giu-ra! Không khí ẩm ướt, sương mù lững lờ giữa rừng dương xỉ, cây tuế và cây thông. Chưa có hoa, cũng chưa có cỏ, chỉ có một màu xanh thẫm mát lành. Cả khu rừng như đang thở."
+        },
+        {
+          "id": "b2",
+          "text": "Rầm... rầm... rầm! Mặt đất rung lên. Brachiosaurus đang bước tới. Cổ nó dài như cần cẩu, vươn lên ăn lá ngọn cây. Em có biết không? Khi ngẩng cổ, đầu nó cao bằng một tòa nhà bốn tầng!",
+          "say": "Rầm... rầm... rầm! Mặt đất rung lên. Bra-ki-ô-sau-rớt đang bước tới. Cổ nó dài như cần cẩu, vươn lên ăn lá ngọn cây. Em có biết không? Khi ngẩng cổ, đầu nó cao bằng một tòa nhà bốn tầng!"
+        },
+        {
+          "id": "b3",
+          "text": "Bên kia là Stegosaurus, với những tấm xương lớn trên lưng. Nó vung cái đuôi đầy gai nhọn. Vút! Đuôi quật qua quật lại để dọa kẻ thù. Cẩn thận, đừng đứng gần đuôi nó nhé!",
+          "say": "Bên kia là Stê-gô-sau-rớt, với những tấm xương lớn trên lưng. Nó vung cái đuôi đầy gai nhọn. Vút! Đuôi quật qua quật lại để dọa kẻ thù. Cẩn thận, đừng đứng gần đuôi nó nhé!"
+        },
+        {
+          "id": "b4",
+          "text": "Nhưng khoan đã, có tiếng động lạ trong rừng. Allosaurus, thợ săn của kỷ Jura, từ từ bước ra. Nó ngẩng đầu và gầm lên thật to! Những con vật có cánh trên trời hoảng hốt bay tán loạn. Chúng là ai nhỉ?",
+          "say": "Nhưng khoan đã, có tiếng động lạ trong rừng. A-lô-sau-rớt, thợ săn của kỷ Giu-ra, từ từ bước ra. Nó ngẩng đầu và gầm lên thật to! Những con vật có cánh trên trời hoảng hốt bay tán loạn. Chúng là ai nhỉ?"
+        }
+      ]
+    },
+    {
+      "id": "c05s03",
+      "title": "Bầu trời và biển cả",
+      "era": "Suốt thời đại khủng long",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Em hãy ngẩng lên bầu trời nào! Pteranodon đang lượn trên biển, đôi cánh dang rộng khoảng 6 mét. Chúng là loài bò sát biết bay. Nhưng chúng không phải khủng long đâu nhé!",
+          "say": "Em hãy ngẩng lên bầu trời nào! Tê-ra-nô-đôn đang lượn trên biển, đôi cánh dang rộng khoảng sáu mét. Chúng là loài bò sát biết bay. Nhưng chúng không phải khủng long đâu nhé!"
+        },
+        {
+          "id": "b2",
+          "text": "Giờ chúng ta lặn xuống biển. Nắng xuyên xuống nước thành những dải sáng xanh, bong bóng nổi lên lấp lánh. Đàn Ichthyosaurus bơi vút qua, thân thon như cá heo. Em có biết không? Mẹ chúng đẻ con ngay trong nước, giống cá heo. Chúng cũng không phải khủng long.",
+          "say": "Giờ chúng ta lặn xuống biển. Nắng xuyên xuống nước thành những dải sáng xanh, bong bóng nổi lên lấp lánh. Đàn Ích-ti-ô-sau-rớt bơi vút qua, thân thon như cá heo. Em có biết không? Mẹ chúng đẻ con ngay trong nước, giống cá heo. Chúng cũng không phải khủng long."
+        },
+        {
+          "id": "b3",
+          "text": "Một bóng dài lướt qua. Đó là Elasmosaurus, bò sát biển có cái cổ dài chừng 7 mét! Nó chèo bốn chiếc chân như mái chèo, lặng lẽ bơi giữa đàn cá.",
+          "say": "Một bóng dài lướt qua. Đó là E-lát-mô-sau-rớt, bò sát biển có cái cổ dài chừng bảy mét! Nó chèo bốn chiếc chân như mái chèo, lặng lẽ bơi giữa đàn cá."
+        },
+        {
+          "id": "b4",
+          "text": "Nhưng cẩn thận! Trong làn nước xanh, Mosasaurus, thằn lằn biển khổng lồ, lao tới! Đàn cá hoảng hốt tản ra khắp nơi, nước tung trắng xóa. Mosasaurus là họ hàng của thằn lằn và rắn, không phải khủng long. Còn khủng long thật sự đang chờ ta ở đất liền!",
+          "say": "Nhưng cẩn thận! Trong làn nước xanh, Mô-za-sau-rớt, thằn lằn biển khổng lồ, lao tới! Đàn cá hoảng hốt tản ra khắp nơi, nước tung trắng xóa. Mô-za-sau-rớt là họ hàng của thằn lằn và rắn, không phải khủng long. Còn khủng long thật sự đang chờ ta ở đất liền!"
+        }
+      ]
+    },
+    {
+      "id": "c05s04",
+      "title": "Bạo chúa T-rex",
+      "era": "Kỷ Phấn Trắng, khoảng 68 triệu năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Chúng ta đã đến cuối kỷ Phấn Trắng, khoảng 68 triệu năm trước. Trên đồng bằng, những bông hoa đã nở rộ! Một đàn Triceratops, mỗi con có ba chiếc sừng, đang thong thả gặm cây cỏ thấp.",
+          "say": "Chúng ta đã đến cuối kỷ Phấn Trắng, khoảng sáu mươi tám triệu năm trước. Trên đồng bằng, những bông hoa đã nở rộ! Một đàn Tờ-rai-xe-ra-tóp, mỗi con có ba chiếc sừng, đang thong thả gặm cây cỏ thấp."
+        },
+        {
+          "id": "b2",
+          "text": "Thịch... thịch... thịch... thịch! Mặt nước trong vũng gợn sóng, mặt đất rung lên. Ai đang đến vậy? Là T-rex, tên đầy đủ là Tyrannosaurus rex, nghĩa là thằn lằn bạo chúa! Đàn Triceratops ngừng ăn, ngẩng đầu lên.",
+          "say": "Thịch... thịch... thịch... thịch! Mặt nước trong vũng gợn sóng, mặt đất rung lên. Ai đang đến vậy? Là Ti-réc, tên đầy đủ là Ti-ran-nô-sau-rớt Réc, nghĩa là thằn lằn bạo chúa! Đàn Tờ-rai-xe-ra-tóp ngừng ăn, ngẩng đầu lên."
+        },
+        {
+          "id": "b3",
+          "text": "T-rex ngửa cổ lên và gầm một tiếng thật dài! Cả mặt đất như rung chuyển. Đàn chim giật mình bay vụt khỏi cây. Bạo chúa đang tìm bữa ăn của mình.",
+          "say": "Ti-réc ngửa cổ lên và gầm một tiếng thật dài! Cả mặt đất như rung chuyển. Đàn chim giật mình bay vụt khỏi cây. Bạo chúa đang tìm bữa ăn của mình."
+        },
+        {
+          "id": "b4",
+          "text": "Nhưng Triceratops không bỏ chạy. Nó cúi thấp đầu, ba chiếc sừng chĩa thẳng về phía trước. Hai bên đứng nhìn nhau thật căng thẳng. Cuối cùng, T-rex lùi lại và quay đi tìm bữa ăn dễ hơn. Hôm nay, Triceratops thắng!",
+          "say": "Nhưng Tờ-rai-xe-ra-tóp không bỏ chạy. Nó cúi thấp đầu, ba chiếc sừng chĩa thẳng về phía trước. Hai bên đứng nhìn nhau thật căng thẳng. Cuối cùng, Ti-réc lùi lại và quay đi tìm bữa ăn dễ hơn. Hôm nay, Tờ-rai-xe-ra-tóp thắng!"
+        },
+        {
+          "id": "b5",
+          "text": "Em có biết không? T-rex dài khoảng 12 mét, nặng khoảng 8 đến 9 tấn. Răng của nó to cỡ quả chuối! Cú cắn của nó mạnh nhất trong các loài vật sống trên cạn mà chúng ta biết. Em hãy so với chiếc xe buýt và bạn nhỏ này nhé!",
+          "say": "Em có biết không? Ti-réc dài khoảng mười hai mét, nặng khoảng tám đến chín tấn. Răng của nó to cỡ quả chuối! Cú cắn của nó mạnh nhất trong các loài vật sống trên cạn mà chúng ta biết. Em hãy so với chiếc xe buýt và bạn nhỏ này nhé!"
+        }
+      ]
+    },
+    {
+      "id": "c05s05",
+      "title": "Khủng long hóa thành chim",
+      "era": "Từ 150 triệu năm trước đến nay",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Em có biết không? Velociraptor ngoài đời thật chỉ to cỡ con gà tây và phủ đầy lông vũ. Không phải da trơn như trong phim đâu! Nhiều khủng long nhỏ có lông, như Microraptor, thậm chí còn có tới bốn cánh.",
+          "say": "Em có biết không? Ve-lô-xi-rap-tơ ngoài đời thật chỉ to cỡ con gà tây và phủ đầy lông vũ. Không phải da trơn như trong phim đâu! Nhiều khủng long nhỏ có lông, như Mai-crô-rap-tơ, thậm chí còn có tới bốn cánh."
+        },
+        {
+          "id": "b2",
+          "text": "Đây là Archaeopteryx, đọc là A-kê-óp-tê-rích, sống cách đây khoảng 150 triệu năm. Nó có cánh phủ đầy lông vũ như chim. Nhưng miệng lại có răng, cánh có móng vuốt, và đuôi dài có xương như khủng long. Nó vừa giống chim, vừa giống khủng long.",
+          "say": "Đây là A-kê-óp-tê-rích, sống cách đây khoảng một trăm năm mươi triệu năm. Nó có cánh phủ đầy lông vũ như chim. Nhưng miệng lại có răng, cánh có móng vuốt, và đuôi dài có xương như khủng long. Nó vừa giống chim, vừa giống khủng long."
+        },
+        {
+          "id": "b3",
+          "text": "Hãy xem câu chuyện qua từng khung hình nhé. Đầu tiên là khủng long nhỏ có lông. Rồi đến Archaeopteryx. Sau đó lông vũ dài ra, đuôi ngắn lại, răng mất đi, xương nhẹ dần. Qua hàng chục triệu năm, một con chim hiện đại xuất hiện!",
+          "say": "Hãy xem câu chuyện qua từng khung hình nhé. Đầu tiên là khủng long nhỏ có lông. Rồi đến A-kê-óp-tê-rích. Sau đó lông vũ dài ra, đuôi ngắn lại, răng mất đi, xương nhẹ dần. Qua hàng chục triệu năm, một con chim hiện đại xuất hiện!"
+        },
+        {
+          "id": "b4",
+          "text": "Và đây là điều bất ngờ nhất: chim chính là khủng long còn sống đến hôm nay! Khi các khủng long khác biến mất, một nhánh nhỏ có lông vũ và biết bay vẫn sống sót. Con gà trong sân nhà em là họ hàng của T-rex đấy! Nhưng vì sao các khủng long khác lại biến mất?",
+          "say": "Và đây là điều bất ngờ nhất: chim chính là khủng long còn sống đến hôm nay! Khi các khủng long khác biến mất, một nhánh nhỏ có lông vũ và biết bay vẫn sống sót. Con gà trong sân nhà em là họ hàng của Ti-réc đấy! Nhưng vì sao các khủng long khác lại biến mất?"
+        }
+      ]
+    },
+    {
+      "id": "c05s06",
+      "title": "Thiên thạch và cuộc đại tuyệt chủng",
+      "era": "66 triệu năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Một buổi chiều yên ả cách đây 66 triệu năm. Mặt Trời đỏ ối sắp lặn. Bỗng một chấm sáng lạ hiện lên trên bầu trời, to dần, to dần. Đó là một thiên thạch rộng khoảng 10 km, to như một ngọn núi, đang lao về phía Trái Đất.",
+          "say": "Một buổi chiều yên ả cách đây sáu mươi sáu triệu năm. Mặt Trời đỏ ối sắp lặn. Bỗng một chấm sáng lạ hiện lên trên bầu trời, to dần, to dần. Đó là một thiên thạch rộng khoảng mười ki-lô-mét, to như một ngọn núi, đang lao về phía Trái Đất."
+        },
+        {
+          "id": "b2",
+          "text": "Ầm! Thiên thạch đâm xuống vùng Yucatán, nay thuộc nước Mexico. Một luồng sáng chói lòa bùng lên, sóng xung kích quét đi, đất đá bắn tung lên trời. Mặt đất rung chuyển dữ dội. Đó là một cú va chạm khổng lồ.",
+          "say": "Ầm! Thiên thạch đâm xuống vùng Du-ca-tan, nay thuộc nước Mê-hi-cô. Một luồng sáng chói lòa bùng lên, sóng xung kích quét đi, đất đá bắn tung lên trời. Mặt đất rung chuyển dữ dội. Đó là một cú va chạm khổng lồ."
+        },
+        {
+          "id": "b3",
+          "text": "Lửa cháy lan khắp nơi, sóng thần cao ngất tràn vào bờ. Bụi và tro bay lên che kín Mặt Trời. Trời tối sầm và lạnh đi suốt nhiều năm. Cây cối thiếu ánh nắng nên héo dần, thức ăn trở nên khan hiếm."
+        },
+        {
+          "id": "b4",
+          "text": "Rất nhiều loài không sống nổi. Khoảng ba phần tư số loài trên Trái Đất đã biến mất. Trong đó có các khủng long không biết bay. Em có biết không? Hố thiên thạch ấy vẫn còn nằm dưới đất và biển ở Mexico, rộng khoảng 180 km!",
+          "say": "Rất nhiều loài không sống nổi. Khoảng ba phần tư số loài trên Trái Đất đã biến mất. Trong đó có các khủng long không biết bay. Em có biết không? Hố thiên thạch ấy vẫn còn nằm dưới đất và biển ở Mê-hi-cô, rộng khoảng một trăm tám mươi ki-lô-mét!"
+        },
+        {
+          "id": "b5",
+          "text": "Nhưng sự sống không biến mất. Dưới lòng đất, những con thú nhỏ có lông, chỉ to cỡ con chuột, trú trong hang nên sống sót. Rồi bầu trời lại sáng. Một chú thú nhỏ ló đầu ra khỏi hang, ngửi gió, đón bình minh. Thời của loài thú sắp bắt đầu!"
+        }
+      ]
+    }
+  ]
+}

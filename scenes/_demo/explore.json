@@ -1,0 +1,30 @@
+{
+  "chapter": "_demo",
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "-8%",
+  "_note": "Engine test fixture (iteration 3), not real content. Same shape as content/explore/cXX.json.",
+  "scenes": [
+    {
+      "id": "_demox1",
+      "parent": "_demo",
+      "title": "Đào xương khủng long thử nghiệm",
+      "icon": "🦴",
+      "target": "dino",
+      "cards": ["test_dino"],
+      "beats": [
+        { "id": "b1", "text": "Dưới lớp cát có gì nhỉ? Em lau cát đi để tìm xương nhé. Đây chỉ là cảnh kiểm tra." },
+        { "id": "b2", "text": "Chú khủng long thử nghiệm đứng dậy và vẫy đuôi. Em có biết không? Cảnh này chỉ để kiểm tra máy." }
+      ]
+    },
+    {
+      "id": "_demox2",
+      "parent": "_demo",
+      "title": "Vòng sao thử nghiệm",
+      "icon": "✨",
+      "cards": ["test_flyer"],
+      "beats": [
+        { "id": "b1", "text": "Năm đốm sáng xoay vòng tròn. Đây là cảnh kiểm tra thứ hai." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c08/pantheon_dome",
+  "title": "Mái vòm đền Pantheon",
+  "author": "T. Le Berre",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Interior_oculus_of_the_Rome_Pantheon.jpg",
+  "changes": "",
+  "templates": [
+    "int:license-header",
+    "self|cc-by-sa-4.0"
+  ],
+  "file_title": "File:Interior oculus of the Rome Pantheon.jpg",
+  "src_file": "c08-pantheon_dome.jpg"
+}

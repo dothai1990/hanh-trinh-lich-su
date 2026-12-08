@@ -1,0 +1,184 @@
+{
+  "chapter": "c08",
+  "title": "Văn minh cổ đại",
+  "era": "12.000 năm trước",
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "-8%",
+  "scenes": [
+    {
+      "id": "c08s01",
+      "title": "Nông nghiệp",
+      "era": "Khoảng 12.000 đến 9.000 năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Băng tan rồi, Trái Đất ấm dần lên. Khoảng 12.000 năm trước, ở vùng đồi phía tây châu Á, lúa mì và lúa mạch dại mọc khắp nơi. Dải đất cong ấy được gọi là vùng Lưỡi liềm Màu mỡ. Người xưa gặt hạt bằng liềm đá, rồi mang về nhà trong những chiếc giỏ.",
+          "say": "Băng tan rồi, Trái Đất ấm dần lên. Khoảng mười hai nghìn năm trước, ở vùng đồi phía tây châu Á, lúa mì và lúa mạch dại mọc khắp nơi. Dải đất cong ấy được gọi là vùng Lưỡi liềm Màu mỡ. Người xưa gặt hạt bằng liềm đá, rồi mang về nhà trong những chiếc giỏ."
+        },
+        {
+          "id": "b2",
+          "text": "Rồi người ta nhận ra một điều kỳ diệu: hạt rơi xuống đất sẽ mọc thành cây mới. Họ giữ lại những hạt tốt nhất, gieo xuống và kiên nhẫn chờ đến mùa gặt. Hạt lúa được xay thành bột để nướng bánh mỏng. Các nhà khảo cổ cho rằng đó là lúc con người bắt đầu biết trồng trọt."
+        },
+        {
+          "id": "b3",
+          "text": "Con người còn làm bạn với muông thú. Khoảng 10.000 năm trước, người ta bắt đầu nuôi dê và cừu trong chuồng đá để lấy sữa và len. Có lẽ bò rừng, loài em từng thấy trong tranh hang động, cũng dần thành bò nuôi. Chú chó thì đã là bạn của người từ trước đó nữa.",
+          "say": "Con người còn làm bạn với muông thú. Khoảng mười nghìn năm trước, người ta bắt đầu nuôi dê và cừu trong chuồng đá để lấy sữa và len. Có lẽ bò rừng, loài em từng thấy trong tranh hang động, cũng dần thành bò nuôi. Chú chó thì đã là bạn của người từ trước đó nữa."
+        },
+        {
+          "id": "b4",
+          "text": "Có ruộng và đàn gia súc, người ta ở yên một chỗ và dựng nhà bền chắc. Làng lớn dần thành những thị trấn đầu tiên, như Giê-ri-cô với tháp đá cổ. Em có biết không? Ở làng Cha-tan Hơ-yúc, khoảng 9.000 năm trước, nhà sát vách nhau và không có cửa. Người ta trèo lên mái rồi leo thang xuống nhà!",
+          "say": "Có ruộng và đàn gia súc, người ta ở yên một chỗ và dựng nhà bền chắc. Làng lớn dần thành những thị trấn đầu tiên, như Giê-ri-cô với tháp đá cổ. Em có biết không? Ở làng Cha-tan Hơ-yúc, khoảng chín nghìn năm trước, nhà sát vách nhau và không có cửa. Người ta trèo lên mái rồi leo thang xuống nhà!"
+        },
+        {
+          "id": "b5",
+          "text": "Không chỉ ở Tây Á. Ở nhiều nơi, người xưa tự học cách trồng cây: kê, ngô, khoai môn và chuối. Bên sông Dương Tử, khoảng 9.000 năm trước, người ta bắt đầu trồng lúa gạo. Về sau, cây lúa cũng có mặt trên đất Việt.",
+          "say": "Không chỉ ở Tây Á. Ở nhiều nơi, người xưa tự học cách trồng cây: kê, ngô, khoai môn và chuối. Bên sông Dương Tử, khoảng chín nghìn năm trước, người ta bắt đầu trồng lúa gạo. Về sau, cây lúa cũng có mặt trên đất Việt."
+        },
+        {
+          "id": "b6",
+          "text": "Băng tan, người xưa học gieo hạt và gặt lúa. Họ nuôi dê, cừu, bò và dựng làng đầu tiên. Nhiều nơi còn trồng cả lúa gạo. Vậy là con người không phải đi mãi để tìm thức ăn nữa. Làng lớn dần thành thành phố, và có thật nhiều thứ phải nhớ. Họ làm cách nào để nhớ hết nhỉ?"
+        }
+      ]
+    },
+    {
+      "id": "c08s02",
+      "title": "Chữ viết Lưỡng Hà",
+      "era": "Khoảng 6.000 đến 5.000 năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Giữa sông Ti-gơ-rơ và sông Ơ-phơ-rát có một vùng đất gọi là Lưỡng Hà, nay thuộc I-rắc. Khoảng 6.000 năm trước, người xưa đào kênh dẫn nước vào ruộng, nên mùa màng bội thu. Làng lớn dần thành một trong những thành phố đầu tiên, như U-rúc, với ngôi đền cao giữa phố.",
+          "say": "Giữa sông Ti-gơ-rơ và sông Ơ-phơ-rát có một vùng đất gọi là Lưỡng Hà, nay thuộc I-rắc. Khoảng sáu nghìn năm trước, người xưa đào kênh dẫn nước vào ruộng, nên mùa màng bội thu. Làng lớn dần thành một trong những thành phố đầu tiên, như U-rúc, với ngôi đền cao giữa phố."
+        },
+        {
+          "id": "b2",
+          "text": "Trong thành phố, kho chứa rất nhiều lúa mạch và cừu. Làm sao nhớ được có bao nhiêu? Các nhà khảo cổ cho rằng người ta bắt đầu bằng những thẻ đất sét nhỏ. Sau đó họ ấn hình bông lúa và những dấu tròn lên tấm đất sét mềm để ghi số."
+        },
+        {
+          "id": "b3",
+          "text": "Người xưa viết bằng một cây sậy vót nhọn trên đất sét ướt. Mỗi lần ấn xuống, cây sậy để lại một nét như cái nêm, nên gọi là chữ hình nêm. Các em nhỏ đến trường học chữ, chép đi chép lại các dấu, như em tập viết chữ. Rồi tấm đất sét được phơi khô dưới nắng."
+        },
+        {
+          "id": "b4",
+          "text": "Khoảng 5.500 năm trước, người xưa bắt đầu dùng bánh xe. Có lẽ lúc đầu để nặn đồ gốm, rồi sau đó để làm xe chở hàng. Hai con lừa kéo chiếc xe có bánh gỗ nguyên tấm, chở được nhiều hơn sức một người. Ở Xlô-ven-ni-a, người ta còn tìm thấy chiếc bánh xe gỗ cổ nhất, khoảng 5.000 năm trước.",
+          "say": "Khoảng năm nghìn năm trăm năm trước, người xưa bắt đầu dùng bánh xe. Có lẽ lúc đầu để nặn đồ gốm, rồi sau đó để làm xe chở hàng. Hai con lừa kéo chiếc xe có bánh gỗ nguyên tấm, chở được nhiều hơn sức một người. Ở Xlô-ven-ni-a, người ta còn tìm thấy chiếc bánh xe gỗ cổ nhất, khoảng năm nghìn năm trước."
+        },
+        {
+          "id": "b5",
+          "text": "Đất sét giữ chữ rất lâu. Các nhà khảo cổ tìm thấy hàng trăm nghìn tấm đất sét ghi thư từ, chuyện kể và bài học. Em có biết không? Người Lưỡng Hà xưa thích đếm theo nhóm 60. Ngày nay, 1 giờ có 60 phút và 1 phút có 60 giây, và cách chia ấy bắt nguồn từ đó!",
+          "say": "Đất sét giữ chữ rất lâu. Các nhà khảo cổ tìm thấy hàng trăm nghìn tấm đất sét ghi thư từ, chuyện kể và bài học. Em có biết không? Người Lưỡng Hà xưa thích đếm theo nhóm sáu mươi. Ngày nay, một giờ có sáu mươi phút và một phút có sáu mươi giây, và cách chia ấy bắt nguồn từ đó!"
+        },
+        {
+          "id": "b6",
+          "text": "Giữa hai dòng sông, người xưa dựng thành phố, đếm bằng đất sét rồi viết chữ hình nêm. Họ cũng biết dùng bánh xe. Điều tuyệt vời là nhờ chữ viết trên đất sét, người xưa vẫn kể chuyện được cho chúng ta. Bên một dòng sông khác, người ta sắp xây những ngọn núi bằng đá. Đó là gì nhỉ?"
+        }
+      ]
+    },
+    {
+      "id": "c08s03",
+      "title": "Kim tự tháp Ai Cập",
+      "era": "Khoảng 4.500 năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Ai Cập phần lớn là sa mạc, nhưng có sông Nin chảy qua. Mỗi mùa hè, nước sông dâng lên, tràn ra ruộng, rồi rút đi và để lại lớp bùn đen màu mỡ. Người Ai Cập gọi xứ sở mình là Kê-mét, nghĩa là đất đen. Nhờ đó họ trồng lúa mì và cây lanh."
+        },
+        {
+          "id": "b2",
+          "text": "Khoảng 4.500 năm trước, người Ai Cập xây kim tự tháp cho vua Khufu từ hơn 2 triệu khối đá. Có lẽ họ kéo đá trên xe trượt, đổ nước lên cát cho dễ trượt. Em có biết không? Kim tự tháp lớn nhất cao khoảng 146 m. Suốt gần 4.000 năm, không công trình nào của con người cao hơn nó!",
+          "say": "Khoảng bốn nghìn năm trăm năm trước, người Ai Cập xây kim tự tháp cho vua Khu-phu từ hơn hai triệu khối đá. Có lẽ họ kéo đá trên xe trượt, đổ nước lên cát cho dễ trượt. Em có biết không? Kim tự tháp lớn nhất cao khoảng một trăm bốn mươi sáu mét. Suốt gần bốn nghìn năm, không công trình nào của con người cao hơn nó!"
+        },
+        {
+          "id": "b3",
+          "text": "Các nhà khảo cổ tìm thấy làng của những người thợ gần kim tự tháp. Họ cho rằng đó không phải nô lệ như nhiều người từng nghĩ. Đó là thợ khéo tay và nông dân, được trả công bằng bánh mì, rau và cá. Họ làm việc theo từng đội có tên riêng, và được chăm sóc khi ốm."
+        },
+        {
+          "id": "b4",
+          "text": "Người Ai Cập cũng tự nghĩ ra chữ viết, khoảng 5.000 năm trước. Chữ tượng hình gồm hàng trăm hình nhỏ: chim, mắt, nước, người. Có hình chỉ một vật, có hình chỉ một âm thanh. Người thợ chép viết bằng bút lau trên giấy pa-pi-rút, làm từ cây mọc ven sông. Tên nhà vua được viết trong một khung tròn dài.",
+          "say": "Người Ai Cập cũng tự nghĩ ra chữ viết, khoảng năm nghìn năm trước. Chữ tượng hình gồm hàng trăm hình nhỏ: chim, mắt, nước, người. Có hình chỉ một vật, có hình chỉ một âm thanh. Người thợ chép viết bằng bút lau trên giấy pa-pi-rút, làm từ cây mọc ven sông. Tên nhà vua được viết trong một khung tròn dài."
+        },
+        {
+          "id": "b5",
+          "text": "Rất lâu sau, không ai đọc được chữ tượng hình nữa. Năm 1799, người ta tìm thấy phiến đá Rosetta. Trên đó ghi cùng một thông điệp bằng ba loại chữ, có cả chữ Hy Lạp cổ. Nhờ biết chữ Hy Lạp, nhà nghiên cứu người Pháp Săm-pô-li-ông đọc được chữ tượng hình vào năm 1822. Phiến đá nay ở Luân Đôn.",
+          "say": "Rất lâu sau, không ai đọc được chữ tượng hình nữa. Năm một nghìn bảy trăm chín mươi chín, người ta tìm thấy phiến đá Rô-dét-ta. Trên đó ghi cùng một thông điệp bằng ba loại chữ, có cả chữ Hy Lạp cổ. Nhờ biết chữ Hy Lạp, nhà nghiên cứu người Pháp Săm-pô-li-ông đọc được chữ tượng hình vào năm một nghìn tám trăm hai mươi hai. Phiến đá nay ở Luân Đôn."
+        },
+        {
+          "id": "b6",
+          "text": "Nhờ sông Nin, những đội thợ được trả công xây nên kim tự tháp từ hàng triệu khối đá. Chữ tượng hình được đọc lại nhờ phiến đá Rosetta. Thật kỳ diệu, những khối đá ấy đã đứng đó hơn 4.000 năm. Bên kia biển, người Hy Lạp sắp tổ chức một ngày hội thể thao. Em đoán đó là gì?",
+          "say": "Nhờ sông Nin, những đội thợ được trả công xây nên kim tự tháp từ hàng triệu khối đá. Chữ tượng hình được đọc lại nhờ phiến đá Rô-dét-ta. Thật kỳ diệu, những khối đá ấy đã đứng đó hơn bốn nghìn năm. Bên kia biển, người Hy Lạp sắp tổ chức một ngày hội thể thao. Em đoán đó là gì?"
+        }
+      ]
+    },
+    {
+      "id": "c08s04",
+      "title": "Hy Lạp – La Mã",
+      "era": "Khoảng 2.800 đến 1.900 năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Ở Ô-lim-pi-a, nước Hy Lạp, cứ 4 năm người ta lại tổ chức một hội thể thao lớn. Theo truyền thống, hội bắt đầu khoảng 2.800 năm trước. Các vận động viên chạy thi, khán giả hò reo hai bên đường chạy. Người thắng được đội vòng lá ô-liu. Ngày nay, Thế vận hội Ô-lim-píc mang tên từ đó.",
+          "say": "Ở Ô-lim-pi-a, nước Hy Lạp, cứ bốn năm người ta lại tổ chức một hội thể thao lớn. Theo truyền thống, hội bắt đầu khoảng hai nghìn tám trăm năm trước. Các vận động viên chạy thi, khán giả hò reo hai bên đường chạy. Người thắng được đội vòng lá ô-liu. Ngày nay, Thế vận hội Ô-lim-píc mang tên từ đó."
+        },
+        {
+          "id": "b2",
+          "text": "Người Hy Lạp rất thích xem kịch. Họ xây nhà hát ngoài trời ngay trên sườn đồi, cho hàng nghìn người cùng xem. Diễn viên đội mặt nạ lớn, lúc vui, lúc buồn. Người ta nói rằng ở nhà hát Ê-pi-đau-rốt, ngồi hàng trên cùng vẫn nghe rõ tiếng nói nhỏ trên sân khấu."
+        },
+        {
+          "id": "b3",
+          "text": "Ở thành phố A-ten, người Hy Lạp xây đền Parthenon trên một ngọn đồi cao, khoảng 2.450 năm trước. Đền làm bằng đá cẩm thạch trắng. Người Hy Lạp xưa tin rằng nữ thần A-tê-na che chở cho thành phố. Thợ dùng dây thừng và cần cẩu gỗ để nâng từng khối đá lên cao.",
+          "say": "Ở thành phố A-ten, người Hy Lạp xây đền Pác-tê-nông trên một ngọn đồi cao, khoảng hai nghìn bốn trăm năm mươi năm trước. Đền làm bằng đá cẩm thạch trắng. Người Hy Lạp xưa tin rằng nữ thần A-tê-na che chở cho thành phố. Thợ dùng dây thừng và cần cẩu gỗ để nâng từng khối đá lên cao."
+        },
+        {
+          "id": "b4",
+          "text": "Người La Mã làm con đường đá nhiều lớp, để xe và người đi xa cả khi trời mưa. Nhiều đường do chính người lính làm. Họ còn xây cầu dẫn nước đưa nước sạch về thành phố. Em có biết không? Con đường Áp-pi-a đã hơn 2.300 năm tuổi, vậy mà ngày nay người ta vẫn đi bộ trên đó!",
+          "say": "Người La Mã làm con đường đá nhiều lớp, để xe và người đi xa cả khi trời mưa. Nhiều đường do chính người lính làm. Họ còn xây cầu dẫn nước đưa nước sạch về thành phố. Em có biết không? Con đường Áp-pi-a đã hơn hai nghìn ba trăm năm tuổi, vậy mà ngày nay người ta vẫn đi bộ trên đó!"
+        },
+        {
+          "id": "b5",
+          "text": "Khoảng 1.950 năm trước, người La Mã xây ở Rô-ma một công trình tròn khổng lồ tên là Colosseum. Khoảng 50.000 người có thể đến xem những buổi biểu diễn lớn. Lối vào có đánh số, như tấm vé ngày nay, và có mái vải che nắng. Nhờ bê tông La Mã và các vòm cuốn, công trình đứng vững rất lâu.",
+          "say": "Khoảng một nghìn chín trăm năm mươi năm trước, người La Mã xây ở Rô-ma một công trình tròn khổng lồ tên là Cô-lô-xê-um. Khoảng năm mươi nghìn người có thể đến xem những buổi biểu diễn lớn. Lối vào có đánh số, như tấm vé ngày nay, và có mái vải che nắng. Nhờ bê tông La Mã và các vòm cuốn, công trình đứng vững rất lâu."
+        },
+        {
+          "id": "b6",
+          "text": "Người Hy Lạp có Ô-lim-píc, nhà hát ngoài trời và đền Parthenon. Người La Mã có đường, cầu dẫn nước và Colosseum khổng lồ. Điều thú vị là nhiều thứ người xưa nghĩ ra, ngày nay ta vẫn dùng. Ở rất xa về phía đông, người ta đang xây một bức tường thật dài. Nó dài bao nhiêu nhỉ?",
+          "say": "Người Hy Lạp có Ô-lim-píc, nhà hát ngoài trời và đền Pác-tê-nông. Người La Mã có đường, cầu dẫn nước và Cô-lô-xê-um khổng lồ. Điều thú vị là nhiều thứ người xưa nghĩ ra, ngày nay ta vẫn dùng. Ở rất xa về phía đông, người ta đang xây một bức tường thật dài. Nó dài bao nhiêu nhỉ?"
+        }
+      ]
+    },
+    {
+      "id": "c08s05",
+      "title": "Vạn Lý Trường Thành",
+      "era": "Từ khoảng 2.700 năm trước đến 400 năm trước",
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Vạn Lý Trường Thành không phải một bức tường duy nhất. Đó là nhiều đoạn tường do nhiều nước và nhiều triều đại ở Trung Quốc xây qua khoảng 2.000 năm. Người ta xây để canh giữ vùng đất phía bắc. Tên gọi nghĩa là bức tường dài vạn dặm, tức là rất, rất dài.",
+          "say": "Vạn Lý Trường Thành không phải một bức tường duy nhất. Đó là nhiều đoạn tường do nhiều nước và nhiều triều đại ở Trung Quốc xây qua khoảng hai nghìn năm. Người ta xây để canh giữ vùng đất phía bắc. Tên gọi nghĩa là bức tường dài vạn dặm, tức là rất, rất dài."
+        },
+        {
+          "id": "b2",
+          "text": "Khoảng 2.200 năm trước, vua nước Tần nối các nước thành một, và xưng là Tần Thủy Hoàng. Ông cho nối dài các đoạn tường cũ. Thợ nện đất từng lớp giữa hai tấm ván gỗ, cho đến khi cứng như đá. Việc ấy nặng nhọc, ở xa nhà. Ông cũng cho dùng chung chữ viết, tiền và cách đo.",
+          "say": "Khoảng hai nghìn hai trăm năm trước, vua nước Tần nối các nước thành một, và xưng là Tần Thủy Hoàng. Ông cho nối dài các đoạn tường cũ. Thợ nện đất từng lớp giữa hai tấm ván gỗ, cho đến khi cứng như đá. Việc ấy nặng nhọc, ở xa nhà. Ông cũng cho dùng chung chữ viết, tiền và cách đo."
+        },
+        {
+          "id": "b3",
+          "text": "Dọc bức tường có nhiều tháp canh. Người ta kể rằng khi thấy điều quan trọng ở xa, người gác thắp lửa báo tin trên tháp. Ban ngày là khói, ban đêm là lửa. Tháp bên cạnh làm y như vậy, nên tin đi rất nhanh, không cần điện thoại. Cổng trong tường còn cho thương nhân và lạc đà đi qua."
+        },
+        {
+          "id": "b4",
+          "text": "Cộng tất cả các đoạn, bức tường có thể dài hơn 20.000 km, theo một cuộc đo đạc. Nhưng nó chỉ rộng vài mét. Em có biết không? Nhiều người tưởng nhìn thấy được Vạn Lý Trường Thành từ Mặt Trăng, nhưng không phải đâu! Ngay cả từ trên quỹ đạo, các nhà du hành cũng rất khó thấy nó.",
+          "say": "Cộng tất cả các đoạn, bức tường có thể dài hơn hai mươi nghìn ki-lô-mét, theo một cuộc đo đạc. Nhưng nó chỉ rộng vài mét. Em có biết không? Nhiều người tưởng nhìn thấy được Vạn Lý Trường Thành từ Mặt Trăng, nhưng không phải đâu! Ngay cả từ trên quỹ đạo, các nhà du hành cũng rất khó thấy nó."
+        },
+        {
+          "id": "b5",
+          "text": "Ngày nay, mỗi năm có hàng triệu người đi bộ trên Vạn Lý Trường Thành. Một đoạn nổi tiếng là Mộ Điền Dụ, gần Bắc Kinh, nơi tường đã được sửa lại. Nơi này được UNESCO công nhận là Di sản thế giới từ năm 1987. Đứng đó, em có thể tưởng tượng bao người đã xây nên nó, từng viên đá.",
+          "say": "Ngày nay, mỗi năm có hàng triệu người đi bộ trên Vạn Lý Trường Thành. Một đoạn nổi tiếng là Mộ Điền Dụ, gần Bắc Kinh, nơi tường đã được sửa lại. Nơi này được U-nét-xcô công nhận là Di sản thế giới từ năm một nghìn chín trăm tám mươi bảy. Đứng đó, em có thể tưởng tượng bao người đã xây nên nó, từng viên đá."
+        },
+        {
+          "id": "b6",
+          "text": "Nhiều triều đại đã xây Vạn Lý Trường Thành, từ đất nện đến gạch. Tháp canh truyền tin bằng khói. Nó rất dài, nhưng không thể thấy từ Mặt Trăng. Vậy là nhiều thế hệ cùng nhau làm nên công trình kỳ vĩ. Cũng thời xa xưa ấy, bên sông Hồng, ông cha ta dựng nước. Cùng về đất Việt nhé!"
+        }
+      ]
+    }
+  ]
+}
